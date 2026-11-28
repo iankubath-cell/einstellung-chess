@@ -1,0 +1,115 @@
+{
+ "script_version": "0.2",
+ "gate_ok": true,
+ "gate_failures": [],
+ "positions": [
+  {
+   "id": "lp-0",
+   "fen": "1RK1k3/p7/p1p5/P6p/PN4P1/P2P1P1p/1p2pp1Q/8 w - - 0 1",
+   "pieces": 19,
+   "core_w": 7,
+   "n_cores": 1,
+   "has_pawns_in_core": true,
+   "counts": {
+    "corner|INVALID": 4,
+    "corner|DUEL": 4
+   },
+   "not_duel": [],
+   "identity_ok": true,
+   "verdict": "TRANSLATION_INVARIANT"
+  },
+  {
+   "id": "lp-1",
+   "fen": "8/4p1p1/1K2pp1p/3PQ1Rp/k6P/3PpPPp/4NP2/8 w - - 0 1",
+   "pieces": 19,
+   "core_w": 5,
+   "n_cores": 1,
+   "has_pawns_in_core": true,
+   "counts": {
+    "corner|PAWN_STEP_CHANGED": 4,
+    "edge|PAWN_STEP_CHANGED": 8,
+    "edge|DUEL": 2,
+    "interior|NOT_DUEL": 4,
+    "edge|NOT_DUEL": 2,
+    "interior|PAWN_STEP_CHANGED": 4,
+    "corner|INVALID": 4,
+    "edge|INVALID": 4
+   },
+   "not_duel": [
+    [
+     "interior",
+     "no_quiet_mate_in_2",
+     "8/8/2K2p2/4PQ2/1k6/4Pp2/5N2/8 w - - 0 1"
+    ],
+    [
+     "interior",
+     "no_quiet_mate_in_2",
+     "8/8/3K2p1/5PQ1/2k5/5Pp1/6N1/8 w - - 0 1"
+    ],
+    [
+     "edge",
+     "no_quiet_mate_in_2",
+     "8/8/4K2p/6PQ/3k4/6Pp/7N/8 w - - 0 1"
+    ],
+    [
+     "edge",
+     "no_quiet_mate_in_2",
+     "8/8/p2K4/QP6/4k3/pP6/N7/8 w - - 0 1"
+    ],
+    [
+     "interior",
+     "no_quiet_mate_in_2",
+     "8/8/1p2K3/1QP5/5k2/1pP5/1N6/8 w - - 0 1"
+    ],
+    [
+     "interior",
+     "no_quiet_mate_in_2",
+     "8/8/2p2K2/2QP4/6k1/2pP4/2N5/8 w - - 0 1"
+    ]
+   ],
+   "identity_ok": true,
+   "verdict": "TRANSLATION_SENSITIVE"
+  },
+  {
+   "id": "lp-2",
+   "fen": "8/K7/3R2p1/k4pPp/3PpP2/2NP1ppP/2Pp1PNp/8 w - - 0 1",
+   "pieces": 20,
+   "core_w": 6,
+   "n_cores": 1,
+   "has_pawns_in_core": true,
+   "counts": {
+    "corner|INVALID": 4,
+    "edge|INVALID": 2,
+    "edge|DUEL": 2,
+    "interior|NOT_DUEL": 2,
+    "edge|NOT_DUEL": 2,
+    "corner|PAWN_STEP_CHANGED": 4,
+    "edge|PAWN_STEP_CHANGED": 2
+   },
+   "not_duel": [
+    [
+     "interior",
+     "no_quiet_mate_in_2",
+     "8/1K6/4R3/1k4p1/4PpP1/3NP1p1/3Pp1P1/8 w - - 0 1"
+    ],
+    [
+     "edge",
+     "no_quiet_mate_in_2",
+     "8/2K5/5R2/2k4p/5PpP/4NP1p/4Pp1P/8 w - - 0 1"
+    ],
+    [
+     "edge",
+     "no_quiet_mate_in_2",
+     "8/5K2/2R5/p4k2/PpP5/p1PN4/P1pP4/8 w - - 0 1"
+    ],
+    [
+     "interior",
+     "no_quiet_mate_in_2",
+     "8/6K1/3R4/1p4k1/1PpP4/1p1PN3/1P1pP3/8 w - - 0 1"
+    ]
+   ],
+   "identity_ok": true,
+   "verdict": "TRANSLATION_SENSITIVE"
+  }
+ ]
+}
