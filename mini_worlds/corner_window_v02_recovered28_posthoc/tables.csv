@@ -1,0 +1,10 @@
+table,class,duel,tested
+A_pooled,corner,5,22
+A_pooled,edge,8,47
+A_pooled,interior,2,21
+B_without_rec-03,corner,2,19
+B_without_rec-03,edge,4,43
+B_without_rec-03,interior,1,20
+C_distinct_cores,corner,3,12
+C_distinct_cores,edge,3,13
+C_distinct_cores,interior,2,5
