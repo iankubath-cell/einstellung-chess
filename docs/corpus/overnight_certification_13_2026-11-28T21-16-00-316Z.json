@@ -1,0 +1,658 @@
+{
+  "kind": "einstellung-overnight-certification",
+  "schema_version": "1.0.0",
+  "certified_at": "2026-11-28T21:16:00.316Z",
+  "verifier_version": "duel-solver/1.0.0",
+  "gate": {
+    "name": "strict duel gate",
+    "statement": "Quiet fastest first move mating in two; no checking first move mating in two; a slower checking first move mating in three; stalemate never counted as a win. Every legal white first move and every legal black defence is enumerated.",
+    "limits": {
+      "maxMateMoves": 3,
+      "nodeBudget": 400000,
+      "timeBudgetMs": 20000
+    }
+  },
+  "summary": {
+    "candidates": 13,
+    "certified": 13,
+    "rejected": 0,
+    "key_disagreements": 0,
+    "statement": "Certified records passed the gate on this run, independently of the keys the batch stored. A rejection is reported with its code and reason and is not a claim that the position is worthless, only that it did not pass here."
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "scope": "the records array, serialised as JSON.stringify(records) with no whitespace, in the order listed",
+    "checksum": "770e84c463b83d6524529f44a67378b2289fbec50ff41d69feac7b4a2528e30a"
+  },
+  "records": [
+    {
+      "fen": "5k2/8/3R4/rB6/b1Q5/4K3/8/2n3N1 w - - 0 1",
+      "source": {
+        "run_id": "6b0a2398518073518e942290",
+        "run_seed": 203066252,
+        "run_index": 1,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Rd7",
+        "quiet_keys": [
+          "Rd7"
+        ],
+        "check_key": "Qc8+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Rd7",
+        "keys": [
+          "Rd7"
+        ]
+      },
+      "slower": {
+        "primary": "Qc8+",
+        "mateIn": 3,
+        "longestDefence": "Kg7",
+        "moves": [
+          "Qc8+",
+          "Kg7",
+          "Qc7+",
+          "Kf8",
+          "Rd8#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 49207,
+      "ms": 723
+    },
+    {
+      "fen": "1B6/n4R2/5b2/5K2/2Q5/8/1n6/6kB w - - 0 1",
+      "source": {
+        "run_id": "6b0a2398518073518e942290",
+        "run_seed": 203066252,
+        "run_index": 1,
+        "example_index": 2
+      },
+      "stored": {
+        "quiet_key": "Qe2",
+        "quiet_keys": [
+          "Qe2"
+        ],
+        "check_key": "Rg7+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qe2",
+        "keys": [
+          "Qe2"
+        ]
+      },
+      "slower": {
+        "primary": "Rg7+",
+        "mateIn": 3,
+        "longestDefence": "Bxg7",
+        "moves": [
+          "Rg7+",
+          "Bxg7",
+          "Qe2",
+          "Nc8",
+          "Qg2#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 52261,
+      "ms": 786
+    },
+    {
+      "fen": "kB6/4K3/8/8/8/B6R/2Q1n3/5n2 w - - 0 1",
+      "source": {
+        "run_id": "6b0a2398518073518e942290",
+        "run_seed": 203066252,
+        "run_index": 1,
+        "example_index": 3
+      },
+      "stored": {
+        "quiet_key": "Qc7",
+        "quiet_keys": [
+          "Qc7"
+        ],
+        "check_key": "Qa4+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qc7",
+        "keys": [
+          "Qc7"
+        ]
+      },
+      "slower": {
+        "primary": "Qa4+",
+        "mateIn": 3,
+        "longestDefence": "Kxb8",
+        "moves": [
+          "Qa4+",
+          "Kxb8",
+          "Rb3+",
+          "Kc8",
+          "Qc6#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 83340,
+      "ms": 878
+    },
+    {
+      "fen": "3Q2N1/5B1r/8/7n/8/4R3/8/1K3k2 w - - 0 1",
+      "source": {
+        "run_id": "6b0a2398518073518e942290",
+        "run_seed": 203066252,
+        "run_index": 1,
+        "example_index": 4
+      },
+      "stored": {
+        "quiet_key": "Qd2",
+        "quiet_keys": [
+          "Qd2"
+        ],
+        "check_key": "Qd1+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qd2",
+        "keys": [
+          "Qd2"
+        ]
+      },
+      "slower": {
+        "primary": "Qd1+",
+        "mateIn": 3,
+        "longestDefence": "Kf2",
+        "moves": [
+          "Qd1+",
+          "Kf2",
+          "Qd2+",
+          "Kg1",
+          "Re1#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 57786,
+      "ms": 707
+    },
+    {
+      "fen": "8/8/3R4/5R2/3N4/6K1/6n1/kb1Q4 w - - 0 1",
+      "source": {
+        "run_id": "6b0a2398518073518e942290",
+        "run_seed": 203066252,
+        "run_index": 1,
+        "example_index": 5
+      },
+      "stored": {
+        "quiet_key": "Qc1",
+        "quiet_keys": [
+          "Qc1",
+          "Rb6",
+          "Rb5",
+          "Rf2"
+        ],
+        "check_key": "Qa4+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qc1",
+        "keys": [
+          "Qc1",
+          "Rb6",
+          "Rb5",
+          "Rf2"
+        ]
+      },
+      "slower": {
+        "primary": "Qa4+",
+        "mateIn": 3,
+        "longestDefence": "Kb2",
+        "moves": [
+          "Qa4+",
+          "Kb2",
+          "Rb5+",
+          "Kc3",
+          "Ne2#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 57817,
+      "ms": 609
+    },
+    {
+      "fen": "8/3n3R/8/n7/8/1N1k4/1R6/2Q2K2 w - - 0 1",
+      "source": {
+        "run_id": "6b0a404b661d7335080851e3",
+        "run_seed": 417851021,
+        "run_index": 3,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Qf4",
+        "quiet_keys": [
+          "Qf4",
+          "Rh4"
+        ],
+        "check_key": "Qc2+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qf4",
+        "keys": [
+          "Qf4",
+          "Rh4"
+        ]
+      },
+      "slower": {
+        "primary": "Qc2+",
+        "mateIn": 3,
+        "longestDefence": "Ke3",
+        "moves": [
+          "Qc2+",
+          "Ke3",
+          "Rh4",
+          "Nb8",
+          "Qc3#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 55664,
+      "ms": 712
+    },
+    {
+      "fen": "5K2/N7/8/2RQ4/4N3/8/3n4/1n1k4 w - - 0 1",
+      "source": {
+        "run_id": "6b0a404b661d7335080851e3",
+        "run_seed": 417851021,
+        "run_index": 3,
+        "example_index": 2
+      },
+      "stored": {
+        "quiet_key": "Qd3",
+        "quiet_keys": [
+          "Qd3"
+        ],
+        "check_key": "Qh5+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qd3",
+        "keys": [
+          "Qd3"
+        ]
+      },
+      "slower": {
+        "primary": "Qh5+",
+        "mateIn": 3,
+        "longestDefence": "Nf3",
+        "moves": [
+          "Qh5+",
+          "Nf3",
+          "Qxf3+",
+          "Ke1",
+          "Rc1#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 56040,
+      "ms": 565
+    },
+    {
+      "fen": "8/5R2/5R2/Nn4Q1/8/8/8/K3k2r w - - 0 1",
+      "source": {
+        "run_id": "6b0a4e6b4fdcb1a9ed64a237",
+        "run_seed": 37022545,
+        "run_index": 4,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Rf2",
+        "quiet_keys": [
+          "Rf2"
+        ],
+        "check_key": "Re6+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Rf2",
+        "keys": [
+          "Rf2"
+        ]
+      },
+      "slower": {
+        "primary": "Re6+",
+        "mateIn": 3,
+        "longestDefence": "Kd1",
+        "moves": [
+          "Re6+",
+          "Kd1",
+          "Rf2",
+          "Na7",
+          "Qd2#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 86256,
+      "ms": 1294
+    },
+    {
+      "fen": "3Q4/1B6/8/7k/4K3/b7/1n5r/7R w - - 0 1",
+      "source": {
+        "run_id": "6b0a4e6b4fdcb1a9ed64a237",
+        "run_seed": 37022545,
+        "run_index": 4,
+        "example_index": 2
+      },
+      "stored": {
+        "quiet_key": "Kf5",
+        "quiet_keys": [
+          "Kf5"
+        ],
+        "check_key": "Rxh2+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Kf5",
+        "keys": [
+          "Kf5"
+        ]
+      },
+      "slower": {
+        "primary": "Rxh2+",
+        "mateIn": 3,
+        "longestDefence": "Kg6",
+        "moves": [
+          "Rxh2+",
+          "Kg6",
+          "Rg2+",
+          "Kf7",
+          "Bd5#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 25791,
+      "ms": 421
+    },
+    {
+      "fen": "8/8/8/2Q5/1n3B2/1k1N4/n2K4/R7 w - - 0 1",
+      "source": {
+        "run_id": "6b0a5c8b69e388fea634d44a",
+        "run_seed": 559634439,
+        "run_index": 5,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Qb5",
+        "quiet_keys": [
+          "Qb5",
+          "Bd6"
+        ],
+        "check_key": "Rb1+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qb5",
+        "keys": [
+          "Qb5",
+          "Bd6"
+        ]
+      },
+      "slower": {
+        "primary": "Rb1+",
+        "mateIn": 3,
+        "longestDefence": "Ka4",
+        "moves": [
+          "Rb1+",
+          "Ka4",
+          "Rxb4+",
+          "Ka3",
+          "Qa7#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 43803,
+      "ms": 443
+    },
+    {
+      "fen": "8/1k6/2NB4/8/QB6/5K2/1b6/7n w - - 0 1",
+      "source": {
+        "run_id": "6b0a6aa30c3cadd84e37d9f5",
+        "run_seed": 770951466,
+        "run_index": 6,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Nb8",
+        "quiet_keys": [
+          "Nb8"
+        ],
+        "check_key": "Qb5+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Nb8",
+        "keys": [
+          "Nb8"
+        ]
+      },
+      "slower": {
+        "primary": "Qb5+",
+        "mateIn": 3,
+        "longestDefence": "Kc8",
+        "moves": [
+          "Qb5+",
+          "Kc8",
+          "Na7+",
+          "Kd8",
+          "Ba5#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 52820,
+      "ms": 625
+    },
+    {
+      "fen": "n7/7n/5R2/5B2/8/B7/Q7/K3k3 w - - 0 1",
+      "source": {
+        "run_id": "6b0a78ac559474d5a12bcfdb",
+        "run_seed": 139386929,
+        "run_index": 7,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Bd3",
+        "quiet_keys": [
+          "Bd3",
+          "Bg4",
+          "Rc6",
+          "Rh6"
+        ],
+        "check_key": "Bb4+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Bd3",
+        "keys": [
+          "Bd3",
+          "Bg4",
+          "Rc6",
+          "Rh6"
+        ]
+      },
+      "slower": {
+        "primary": "Bb4+",
+        "mateIn": 3,
+        "longestDefence": "Kf1",
+        "moves": [
+          "Bb4+",
+          "Kf1",
+          "Bh3+",
+          "Kg1",
+          "Rf1#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 52868,
+      "ms": 685
+    },
+    {
+      "fen": "6K1/3R3B/k7/8/N4Q2/8/3n1n2/8 w - - 0 1",
+      "source": {
+        "run_id": "6b0a86aac191940cff1290b3",
+        "run_seed": 40106471,
+        "run_index": 8,
+        "example_index": 1
+      },
+      "stored": {
+        "quiet_key": "Qb4",
+        "quiet_keys": [
+          "Qb4",
+          "Qb8"
+        ],
+        "check_key": "Qd6+",
+        "slower_mate_in": 3,
+        "horizon": 3
+      },
+      "certified": true,
+      "outcome": "verified",
+      "code": null,
+      "reason": null,
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "quiet": {
+        "primary": "Qb4",
+        "keys": [
+          "Qb4",
+          "Qb8"
+        ]
+      },
+      "slower": {
+        "primary": "Qd6+",
+        "mateIn": 3,
+        "longestDefence": "Kb5",
+        "moves": [
+          "Qd6+",
+          "Kb5",
+          "Qb6+",
+          "Kc4",
+          "Rd4#"
+        ]
+      },
+      "agrees": true,
+      "nodes": 106636,
+      "ms": 1222
+    }
+  ]
+}
