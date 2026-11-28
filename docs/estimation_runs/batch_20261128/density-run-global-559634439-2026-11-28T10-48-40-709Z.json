@@ -1,0 +1,357 @@
+{
+  "mode": "global",
+  "seed": 559634439,
+  "samples": 1000000,
+  "procedure": [
+    "Pieces on the board, both kings included, drawn uniformly from {8,9,10,11,12}.",
+    "Attackers (White non-king pieces) drawn uniformly from the feasible subset of {2,3,4}; defenders (Black non-king pieces) are the remainder, always at least one.",
+    "Piece types for each side drawn without replacement from that side’s legal pool {Q,R,R,B,B,N,N}, so the material caps always hold.",
+    "Both kings and every piece are placed on squares drawn uniformly without replacement from the 64 squares.",
+    "Rejected and resampled: adjacent kings, Black in check with White to move, and any placement that fails validation. Rejected placements are diagnostics and are excluded from the rate.",
+    "No pawns, no castling rights, no en passant. White to move.",
+    "Overnight batch run: one continuous draw stream from draw 0 under seed 559634439, verified in 81 bounded server chunks. The recorded hash is FNV-1a over the ordered chunk hashes.",
+    "Cost is reported in search nodes rather than milliseconds: the batch runtime freezes its clock inside a synchronous verification loop, so elapsed time cannot be measured there. This run spent 45570778 nodes.",
+    "Stopped at draw 7812 on the run's wall-clock ceiling, so the run is reported truncated at 7813 verified draws rather than its requested 1000000."
+  ],
+  "seeds": [],
+  "pool": [],
+  "comparison": [],
+  "settings": {
+    "limits": {
+      "maxMateMoves": 3,
+      "nodeBudget": 120000,
+      "timeBudgetMs": 800
+    },
+    "floor": 0,
+    "run_minutes": 60,
+    "run_index": 5,
+    "run_count": 8
+  },
+  "allocation": "uniform",
+  "floor": 0,
+  "startDraw": 0,
+  "limits": {
+    "maxMateMoves": 3,
+    "nodeBudget": 120000,
+    "timeBudgetMs": 800
+  },
+  "population": {
+    "estimate": 10250815206874.797,
+    "low": 1809615834097.7495,
+    "high": 14588540374640464000,
+    "strata": 5,
+    "note": "N = Σ |U_n| · v_n · p_n over piece counts. |U_n| is the exact labelled size of that stratum, v_n the validity fraction this run measured, p_n the draw-level density within it. Only strata the run touched contribute. Counts the stated family only: pawnless, 8–12 pieces, White to move."
+  },
+  "worstCase": {
+    "drawShare": 0.00012799180852425445,
+    "population": 10250815206874.797,
+    "note": "Every unproven draw counted as a duel. This is the ceiling the sample can be hiding, not an estimate."
+  },
+  "categories": {
+    "duel": 1,
+    "mate1_exists": 105,
+    "no_quiet_mate2": 7705,
+    "loud2_tie": 1,
+    "no_slower_check": 1,
+    "unproven": 0,
+    "invalid": 6817
+  },
+  "counts": {
+    "attempts": 601563,
+    "draws": 7813,
+    "invalid": 6817,
+    "duplicates": 0,
+    "unique": 7813,
+    "unprovenDraws": 0,
+    "unprovenUnique": 0,
+    "truncated": true,
+    "streamDraws": 7813,
+    "resumedFrom": 0,
+    "anyMate": {
+      "none": 7484,
+      "mate1": 105,
+      "mate2": 111,
+      "mate3": 113,
+      "unknown": 0
+    },
+    "chunks": 81
+  },
+  "drawStats": {
+    "k": 1,
+    "n": 7813,
+    "p": 0.00012799180852425445,
+    "low": 0.00002259347315821525,
+    "high": 0.0007247160284184829
+  },
+  "uniqueStats": {
+    "k": 1,
+    "n": 7813,
+    "p": 0.00012799180852425445,
+    "low": 0.00002259347315821525,
+    "high": 0.0007247160284184829
+  },
+  "strata": [
+    {
+      "pieces": 8,
+      "attempts": 2890,
+      "valid": 1577,
+      "validShare": 0.5456747404844291,
+      "universe": 29624855947868160,
+      "validUniverse": 16165535581241554,
+      "draws": 1577,
+      "drawMatches": 1,
+      "drawInterval": {
+        "k": 1,
+        "n": 1577,
+        "p": 0.0006341154090044388,
+        "low": 0.00011194283202083468,
+        "high": 0.00358330405419471
+      },
+      "population": 10250815206874.797,
+      "populationLow": 1809615834097.7495,
+      "populationHigh": 57926029186491.7,
+      "unique": 1577,
+      "uniqueMatches": 1,
+      "uniqueInterval": {
+        "k": 1,
+        "n": 1577,
+        "p": 0.0006341154090044388,
+        "low": 0.00011194283202083468,
+        "high": 0.00358330405419471
+      },
+      "worstShare": 0.0006341154090044388,
+      "worstPopulation": 10250815206874.797
+    },
+    {
+      "pieces": 9,
+      "attempts": 2973,
+      "valid": 1619,
+      "validShare": 0.5445677766565759,
+      "universe": 1286718140868249600,
+      "validUniverse": 700705237156305400,
+      "draws": 1619,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 1619,
+        "p": 0,
+        "low": 0,
+        "high": 0.002367205770421463
+      },
+      "population": 0,
+      "populationLow": 0,
+      "populationHigh": 1658713480760946,
+      "unique": 1619,
+      "uniqueMatches": 0,
+      "uniqueInterval": {
+        "k": 0,
+        "n": 1619,
+        "p": 0,
+        "low": 0,
+        "high": 0.002367205770421463
+      },
+      "worstShare": 0,
+      "worstPopulation": 0
+    },
+    {
+      "pieces": 10,
+      "attempts": 2895,
+      "valid": 1594,
+      "validShare": 0.5506044905008636,
+      "universe": 39094994386865900000,
+      "validUniverse": 21525879465514420000,
+      "draws": 1594,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 1594,
+        "p": 0,
+        "low": 0,
+        "high": 0.002404243324244405
+      },
+      "population": 0,
+      "populationLow": 0,
+      "populationHigh": 51753452003452760,
+      "unique": 1594,
+      "uniqueMatches": 0,
+      "uniqueInterval": {
+        "k": 0,
+        "n": 1594,
+        "p": 0,
+        "low": 0,
+        "high": 0.002404243324244405
+      },
+      "worstShare": 0,
+      "worstPopulation": 0
+    },
+    {
+      "pieces": 11,
+      "attempts": 2954,
+      "valid": 1589,
+      "validShare": 0.5379146919431279,
+      "universe": 805123276318619600000,
+      "validUniverse": 433087639157172140000,
+      "draws": 1589,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 1589,
+        "p": 0,
+        "low": 0,
+        "high": 0.0024117903500260164
+      },
+      "population": 0,
+      "populationLow": 0,
+      "populationHigh": 1044516588834817300,
+      "unique": 1589,
+      "uniqueMatches": 0,
+      "uniqueInterval": {
+        "k": 0,
+        "n": 1589,
+        "p": 0,
+        "low": 0,
+        "high": 0.0024117903500260164
+      },
+      "worstShare": 0,
+      "worstPopulation": 0
+    },
+    {
+      "pieces": 12,
+      "attempts": 2918,
+      "valid": 1434,
+      "validShare": 0.4914324880054832,
+      "universe": 1.0274597386844872e+22,
+      "validUniverse": 5.049270957071812e+21,
+      "draws": 1434,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 1434,
+        "p": 0,
+        "low": 0,
+        "high": 0.002671782482854857
+      },
+      "population": 0,
+      "populationLow": 0,
+      "populationHigh": 13490553694292247000,
+      "unique": 1434,
+      "uniqueMatches": 0,
+      "uniqueInterval": {
+        "k": 0,
+        "n": 1434,
+        "p": 0,
+        "low": 0,
+        "high": 0.002671782482854857
+      },
+      "worstShare": 0,
+      "worstPopulation": 0
+    }
+  ],
+  "timing": {
+    "totalMs": 0,
+    "classifyMs": 0,
+    "classified": 7813,
+    "nodes": 45570778,
+    "avgMs": 0
+  },
+  "examples": [
+    {
+      "fen": "8/8/8/2Q5/1n3B2/1k1N4/n2K4/R7 w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Qb5",
+        "keys": [
+          "Qb5",
+          "Bd6"
+        ],
+        "defences": [
+          {
+            "defence": "Ka3",
+            "mate": "Qxb4#"
+          },
+          {
+            "defence": "Nc3",
+            "mate": "Qxb4#"
+          },
+          {
+            "defence": "Nc1",
+            "mate": "Qxb4#"
+          }
+        ]
+      },
+      "net": {
+        "bucket": "net_attack",
+        "label": "Net attack",
+        "key": "Qb5",
+        "piece": "Q",
+        "from": "c5",
+        "to": "b5",
+        "zone": [
+          "c3",
+          "a3",
+          "b4",
+          "b2",
+          "c4",
+          "c2",
+          "a4",
+          "a2"
+        ],
+        "newlyCovered": [
+          "a4"
+        ],
+        "coveredInZone": [
+          "c3",
+          "b4",
+          "b2",
+          "c4",
+          "c2",
+          "a4",
+          "a2"
+        ],
+        "participants": [
+          "b4",
+          "a2"
+        ],
+        "attackedInNet": [
+          "b4"
+        ],
+        "attackedMaterial": [
+          "b4"
+        ],
+        "legacyBucket": "direct attack"
+      },
+      "slowerLine": {
+        "primary": "Rb1+",
+        "keys": [
+          "Rb1+",
+          "Nc1+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Ka4",
+        "moves": [
+          "Rb1+",
+          "Ka4",
+          "Rxb4+",
+          "Ka3",
+          "Qa7#"
+        ]
+      },
+      "roots": 51,
+      "nodes": 43803,
+      "memoHits": 758,
+      "wallClockMs": 0
+    }
+  ],
+  "unproven": [],
+  "probe": null,
+  "drawHash": "2b460571",
+  "samplerVersion": "estimate-sampler/1.2.0",
+  "verifierVersion": "duel-solver/1.0.0",
+  "startedAt": "2026-11-28T04:46:02.884Z",
+  "finishedAt": "2026-11-28T05:46:09.335Z"
+}

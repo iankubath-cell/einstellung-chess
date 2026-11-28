@@ -1,0 +1,377 @@
+{
+  "mode": "local-light",
+  "seed": 20261124,
+  "samples": 1000,
+  "procedure": [
+    "Seed pool: 5 verified duels of 8-9 pieces, each stored as a ResearchRecord holding its full proof. Pool size 5, below the 6-member target: the 30,000-draw guard fired and the pool was not padded with unverified material.",
+    "One perturbation per draw, chosen uniformly among: relocate any piece to an empty square; add a White piece within two squares of the Black king; remove a non-king piece.",
+    "The seed for each draw is drawn uniformly from the 5 pool members.",
+    "Rejected and resampled when the result is invalid (adjacent kings, Black in check, illegal material, finished position).",
+    "This estimates density around light verified nets. It is not a density over all positions, and a 5-seed pool is a narrow base: the interval reflects draw noise only, not pool-selection noise."
+  ],
+  "seeds": [
+    "3B3N/8/8/8/2R5/2bK4/3b1k2/3Q4 w - - 0 1",
+    "n6r/1n2N3/1N5k/8/Q7/2R5/8/6K1 w - - 0 1",
+    "2B5/1N5k/n3KR2/3Q4/8/n7/8/8 w - - 0 1",
+    "1n6/8/3b4/8/2Q5/2N2k2/N4B2/7K w - - 0 1",
+    "7k/1Q2K3/5N2/8/6n1/8/4n2B/7R w - - 0 1"
+  ],
+  "pool": [
+    {
+      "fen": "3B3N/8/8/8/2R5/2bK4/3b1k2/3Q4 w - - 0 1",
+      "pieces": 8,
+      "record_id": "6b01f59254ae3dfa68169566",
+      "quiet": "Rg4",
+      "slower": "Qe2+",
+      "defences": 15,
+      "origin": "supplied; also the 4,500-draw global run hit (seed 20261121)"
+    },
+    {
+      "fen": "n6r/1n2N3/1N5k/8/Q7/2R5/8/6K1 w - - 0 1",
+      "pieces": 9,
+      "record_id": "6b01f5940fa12ea61da22770",
+      "quiet": "Qg4",
+      "slower": "Qf4+",
+      "defences": 14,
+      "origin": "global scan seed 20261123, draw 1271"
+    },
+    {
+      "fen": "2B5/1N5k/n3KR2/3Q4/8/n7/8/8 w - - 0 1",
+      "pieces": 8,
+      "record_id": "6b01f5969acc1f9b15401109",
+      "quiet": "Kf7",
+      "slower": "Qd3+",
+      "defences": 9,
+      "origin": "global scan seed 20261123, draw 1629"
+    },
+    {
+      "fen": "1n6/8/3b4/8/2Q5/2N2k2/N4B2/7K w - - 0 1",
+      "pieces": 8,
+      "record_id": "6b01f5975380d2f3cb6923e5",
+      "quiet": "Be1",
+      "slower": "Qe2+",
+      "defences": 14,
+      "origin": "global scan seed 20261123, draw 1642"
+    },
+    {
+      "fen": "7k/1Q2K3/5N2/8/6n1/8/4n2B/7R w - - 0 1",
+      "pieces": 8,
+      "record_id": "6b01f598a4310b98a149883a",
+      "quiet": "Kf8",
+      "slower": "Qa8+",
+      "defences": 12,
+      "origin": "global scan seed 20261123, draw 2287"
+    }
+  ],
+  "comparison": [
+    {
+      "band": "7",
+      "light": {
+        "draws": 237,
+        "duels": 133,
+        "p": 0.561
+      },
+      "heavy": null,
+      "matched": false
+    },
+    {
+      "band": "8",
+      "light": {
+        "draws": 425,
+        "duels": 171,
+        "p": 0.402
+      },
+      "heavy": null,
+      "matched": false
+    },
+    {
+      "band": "9",
+      "light": {
+        "draws": 208,
+        "duels": 53,
+        "p": 0.255
+      },
+      "heavy": null,
+      "matched": false
+    },
+    {
+      "band": "10",
+      "light": {
+        "draws": 14,
+        "duels": 0,
+        "p": 0
+      },
+      "heavy": null,
+      "matched": false
+    },
+    {
+      "band": "18",
+      "light": null,
+      "heavy": {
+        "draws": 13,
+        "duels": 10,
+        "p": 0.769
+      },
+      "matched": false
+    },
+    {
+      "band": "19",
+      "light": null,
+      "heavy": {
+        "draws": 62,
+        "duels": 43,
+        "p": 0.694
+      },
+      "matched": false
+    },
+    {
+      "band": "20",
+      "light": null,
+      "heavy": {
+        "draws": 53,
+        "duels": 29,
+        "p": 0.547
+      },
+      "matched": false
+    },
+    {
+      "band": "24",
+      "light": null,
+      "heavy": {
+        "draws": 16,
+        "duels": 10,
+        "p": 0.625
+      },
+      "matched": false
+    },
+    {
+      "band": "25",
+      "light": null,
+      "heavy": {
+        "draws": 56,
+        "duels": 24,
+        "p": 0.429
+      },
+      "matched": false
+    },
+    {
+      "band": "overall",
+      "light": {
+        "p": 0.404,
+        "low": 0.372,
+        "high": 0.436
+      },
+      "heavy": {
+        "p": 0.58,
+        "low": 0.511,
+        "high": 0.646
+      },
+      "matched": false,
+      "note": "Disjoint material ranges (light 7-10, heavy 18-25). No band can be matched, so this contrast is unadjusted for material."
+    },
+    {
+      "band": "within-light gradient",
+      "light": {
+        "p7": 0.561,
+        "p8": 0.402,
+        "p9": 0.255,
+        "p10": 0
+      },
+      "heavy": null,
+      "matched": true,
+      "note": "Net-proximity held roughly constant (all pool members are duels) while material varies: density falls monotonically with piece count. The heavy run sits at 58% on 18-25 pieces, far above the light gradient extrapolated. Material alone therefore does not explain the heavy density; the heavy nets are individually more robust to perturbation."
+    }
+  ],
+  "settings": {
+    "maxMateMoves": 3,
+    "nodeBudget": 400000,
+    "timeBudgetMs": 2500,
+    "chunks": 9,
+    "poolSize": 5,
+    "poolTarget": 6,
+    "guard": "30,000 uniform global draws",
+    "correction": "Strata unique-duel column corrected: 8-piece stratum recorded 97 instead of 107 (a hand-addition slip when aggregating nine chunk rows). The top-level 156 was correct; the ten were never missing, only mis-summed. Each stratum now carries uniqueUnproven and uniqueScored so unique minus unproven closes on the row, and every interval uses the unproven-excluded denominator."
+  },
+  "categories": {
+    "duel": 156,
+    "no_quiet_mate2": 175,
+    "mate1_exists": 35,
+    "loud2_tie": 39,
+    "no_slower_check": 29,
+    "unproven": 9
+  },
+  "counts": {
+    "attempts": 0,
+    "draws": 912,
+    "invalid": 0,
+    "duplicates": 469,
+    "unique": 443,
+    "unprovenDraws": 28,
+    "unprovenUnique": 9,
+    "truncated": true,
+    "requested": 1000,
+    "streamDraws": 1354,
+    "segments": [
+      [
+        1,
+        110
+      ],
+      [
+        251,
+        362
+      ],
+      [
+        501,
+        613
+      ],
+      [
+        751,
+        871
+      ],
+      [
+        872,
+        959
+      ],
+      [
+        972,
+        1060
+      ],
+      [
+        1072,
+        1171
+      ],
+      [
+        1172,
+        1267
+      ],
+      [
+        1272,
+        1354
+      ]
+    ]
+  },
+  "drawStats": {
+    "k": 357,
+    "n": 884,
+    "p": 0.40384615384615385,
+    "low": 0.3719838346702349,
+    "high": 0.4365405687819124
+  },
+  "uniqueStats": {
+    "k": 156,
+    "n": 434,
+    "p": 0.35944700460829493,
+    "low": 0.3157171414754907,
+    "high": 0.4056432774522676
+  },
+  "strata": [
+    {
+      "pieces": 7,
+      "draws": 237,
+      "drawMatches": 133,
+      "drawUnproven": 0,
+      "drawInterval": {
+        "k": 133,
+        "n": 237,
+        "p": 0.5611814345991561,
+        "low": 0.4975243742452271,
+        "high": 0.6228867175262942
+      },
+      "unique": 20,
+      "uniqueUnproven": 0,
+      "uniqueScored": 20,
+      "uniqueMatches": 13,
+      "uniqueInterval": {
+        "k": 13,
+        "n": 20,
+        "p": 0.65,
+        "low": 0.43285051021946463,
+        "high": 0.8188104521320554
+      }
+    },
+    {
+      "pieces": 8,
+      "draws": 435,
+      "drawMatches": 171,
+      "drawUnproven": 10,
+      "drawInterval": {
+        "k": 171,
+        "n": 425,
+        "p": 0.4023529411764706,
+        "low": 0.35680707515243715,
+        "high": 0.4496482687321114
+      },
+      "unique": 282,
+      "uniqueUnproven": 1,
+      "uniqueScored": 281,
+      "uniqueMatches": 107,
+      "uniqueInterval": {
+        "k": 107,
+        "n": 281,
+        "p": 0.3807829181494662,
+        "low": 0.32597623911226,
+        "high": 0.43880530965028036
+      }
+    },
+    {
+      "pieces": 9,
+      "draws": 224,
+      "drawMatches": 53,
+      "drawUnproven": 16,
+      "drawInterval": {
+        "k": 53,
+        "n": 208,
+        "p": 0.2548076923076923,
+        "low": 0.2004057592615656,
+        "high": 0.3181024091057428
+      },
+      "unique": 132,
+      "uniqueUnproven": 7,
+      "uniqueScored": 125,
+      "uniqueMatches": 36,
+      "uniqueInterval": {
+        "k": 36,
+        "n": 125,
+        "p": 0.288,
+        "low": 0.21587365721299623,
+        "high": 0.3727685204687463
+      }
+    },
+    {
+      "pieces": 10,
+      "draws": 16,
+      "drawMatches": 0,
+      "drawUnproven": 2,
+      "drawInterval": {
+        "k": 0,
+        "n": 14,
+        "p": 0,
+        "low": 0,
+        "high": 0.21531701192718142
+      },
+      "unique": 9,
+      "uniqueUnproven": 1,
+      "uniqueScored": 8,
+      "uniqueMatches": 0,
+      "uniqueInterval": {
+        "k": 0,
+        "n": 8,
+        "p": 0,
+        "low": 0,
+        "high": 0.3244156195108769
+      }
+    }
+  ],
+  "timing": {
+    "totalMs": 932397,
+    "classifyMs": 932397,
+    "classified": 912,
+    "avgMs": 1022
+  },
+  "examples": [],
+  "probe": null,
+  "samplerVersion": "estimate-sampler/1.0.0",
+  "verifierVersion": "duel-solver/1.0.0",
+  "startedAt": "2026-11-21T19:33:02.002Z",
+  "finishedAt": "2026-11-21T19:48:52.003Z"
+}

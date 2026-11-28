@@ -1,0 +1,428 @@
+{
+  "mode": "local",
+  "seed": 777001,
+  "samples": 1000,
+  "procedure": [
+    "Seeds: the three verified library positions (Library 1, 2 and 3).",
+    "One perturbation per draw, chosen uniformly among: relocate any piece to an empty square; add a White piece within two squares of the Black king; remove a non-king piece.",
+    "Rejected and resampled when the result is invalid (adjacent kings, Black in check, illegal material, finished position).",
+    "This estimates density around known nets. It is not a density over all positions, and clustered seeds make the interval optimistic.",
+    "Horizon 3 white moves; any-mate tag records the shortest forced mate found."
+  ],
+  "settings": {
+    "maxMateMoves": 3,
+    "nodeBudget": 400000,
+    "timeBudgetMs": 2500,
+    "seeds": [
+      "Library 1",
+      "Library 2",
+      "Library 3"
+    ],
+    "anyMateTag": "shortest forced mate across every legal White first move, independent of quiet/loud shape",
+    "duplicatesSkipped": 409,
+    "materialNote": "Seed nets are 18-25 pieces, so the local universe is denser in material than the 8-12 piece global strata."
+  },
+  "categories": {
+    "duel": 577,
+    "mate1_exists": 54,
+    "no_quiet_mate2": 229,
+    "loud2_tie": 100,
+    "no_slower_check": 40,
+    "unproven": 0
+  },
+  "counts": {
+    "draws": 1000,
+    "invalid": 505,
+    "duplicates": 409,
+    "unique": 591,
+    "unprovenDraws": 0,
+    "anyMate": {
+      "none": 70,
+      "mate1": 54,
+      "mate2": 779,
+      "mate3": 97,
+      "unknown": 0
+    },
+    "anyMateTotal": 930,
+    "uniqueCategories": {
+      "duel": 311,
+      "no_slower_check": 26,
+      "no_quiet_mate2": 155,
+      "loud2_tie": 63,
+      "mate1_exists": 36
+    },
+    "conditionalDenominator": 930
+  },
+  "drawStats": {
+    "k": 577,
+    "n": 1000,
+    "p": 0.577,
+    "low": 0.546141922650669,
+    "high": 0.6072687349670269
+  },
+  "uniqueStats": {
+    "k": 311,
+    "n": 591,
+    "p": 0.5262267343485617,
+    "low": 0.48593088273455626,
+    "high": 0.5661838315019733
+  },
+  "strata": [
+    {
+      "pieces": 18,
+      "draws": 128,
+      "drawMatches": 96,
+      "drawInterval": {
+        "k": 96,
+        "n": 128,
+        "p": 0.75,
+        "low": 0.668442772812453,
+        "high": 0.816988229238493
+      },
+      "anyMate": 112
+    },
+    {
+      "pieces": 19,
+      "draws": 342,
+      "drawMatches": 225,
+      "drawInterval": {
+        "k": 225,
+        "n": 342,
+        "p": 0.6578947368421053,
+        "low": 0.6061094572529961,
+        "high": 0.7061722347123429
+      },
+      "anyMate": 317
+    },
+    {
+      "pieces": 20,
+      "draws": 239,
+      "drawMatches": 116,
+      "drawInterval": {
+        "k": 116,
+        "n": 239,
+        "p": 0.48535564853556484,
+        "low": 0.4227263358025848,
+        "high": 0.5484482899616994
+      },
+      "anyMate": 236
+    },
+    {
+      "pieces": 24,
+      "draws": 105,
+      "drawMatches": 57,
+      "drawInterval": {
+        "k": 57,
+        "n": 105,
+        "p": 0.5428571428571428,
+        "low": 0.44774271222406536,
+        "high": 0.6349462596396338
+      },
+      "anyMate": 95
+    },
+    {
+      "pieces": 25,
+      "draws": 186,
+      "drawMatches": 83,
+      "drawInterval": {
+        "k": 83,
+        "n": 186,
+        "p": 0.44623655913978494,
+        "low": 0.3766021883667029,
+        "high": 0.5180468242838437
+      },
+      "anyMate": 170
+    }
+  ],
+  "timing": {
+    "classifyMs": 135961,
+    "classified": 591,
+    "avgMs": 230
+  },
+  "examples": [
+    {
+      "fen": "1n6/kp2N2p/p2Q3P/2N3PK/8/8/P1PP1PP1/2B2B1R w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Qc7",
+        "keys": [
+          "Qc7"
+        ],
+        "defences": [
+          {
+            "defence": "Nd7",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Nc6",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Ka8",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "a5",
+            "mate": "Qxb7#"
+          }
+        ]
+      },
+      "slowerLine": {
+        "primary": "Nc8+",
+        "keys": [
+          "Nc8+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Ka8",
+        "moves": [
+          "Nc8+",
+          "Ka8",
+          "Qc7",
+          "Nd7",
+          "Qxb7#"
+        ]
+      },
+      "roots": 55,
+      "nodes": 109968,
+      "memoHits": 604,
+      "wallClockMs": 336
+    },
+    {
+      "fen": "k6n/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N2N1B2 w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Qa6",
+        "keys": [
+          "Qa6",
+          "Qc6",
+          "Qc7",
+          "Qd5",
+          "Qd7"
+        ],
+        "defences": [
+          {
+            "defence": "Kb8",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Ng6",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Nf7",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Nd8",
+            "mate": "Qxa7#"
+          },
+          {
+            "defence": "Nd6",
+            "mate": "Qxa7#"
+          },
+          {
+            "defence": "Nc5",
+            "mate": "Re8#"
+          },
+          {
+            "defence": "Na5",
+            "mate": "Re8#"
+          }
+        ]
+      },
+      "slowerLine": {
+        "primary": "Re8+",
+        "keys": [
+          "Re8+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Nd8",
+        "moves": [
+          "Re8+",
+          "Nd8",
+          "Rxd8+",
+          "Kb7",
+          "Rb8#"
+        ]
+      },
+      "roots": 50,
+      "nodes": 52160,
+      "memoHits": 492,
+      "wallClockMs": 157
+    },
+    {
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/1B6/8/P1PP1PPP/5B1R w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Qc7",
+        "keys": [
+          "Qc7"
+        ],
+        "defences": [
+          {
+            "defence": "Nd7",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Nc6",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Ka8",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "a5",
+            "mate": "Qxb7#"
+          }
+        ]
+      },
+      "slowerLine": {
+        "primary": "Nc8+",
+        "keys": [
+          "Nc8+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Ka8",
+        "moves": [
+          "Nc8+",
+          "Ka8",
+          "Qc7",
+          "Nd7",
+          "Qxb7#"
+        ]
+      },
+      "roots": 54,
+      "nodes": 103369,
+      "memoHits": 725,
+      "wallClockMs": 298
+    },
+    {
+      "fen": "1n6/kp2N2p/p2Q4/2N4K/8/8/P1PP1PPP/2B2B1R w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Qc7",
+        "keys": [
+          "Qc7"
+        ],
+        "defences": [
+          {
+            "defence": "Nd7",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Nc6",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Ka8",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "h6",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "a5",
+            "mate": "Qxb7#"
+          }
+        ]
+      },
+      "slowerLine": {
+        "primary": "Nc8+",
+        "keys": [
+          "Nc8+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Ka8",
+        "moves": [
+          "Nc8+",
+          "Ka8",
+          "Qc7",
+          "Nd7",
+          "Qxb7#"
+        ]
+      },
+      "roots": 55,
+      "nodes": 116102,
+      "memoHits": 606,
+      "wallClockMs": 325
+    },
+    {
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/2P5/8/P1PP1P1P/2B2B1R w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Qc7",
+        "keys": [
+          "Qc7"
+        ],
+        "defences": [
+          {
+            "defence": "Nd7",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Nc6",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "Ka8",
+            "mate": "Qxb7#"
+          },
+          {
+            "defence": "a5",
+            "mate": "Qxb7#"
+          }
+        ]
+      },
+      "slowerLine": {
+        "primary": "Nc8+",
+        "keys": [
+          "Nc8+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Ka8",
+        "moves": [
+          "Nc8+",
+          "Ka8",
+          "Qc7",
+          "Nd7",
+          "Qxb7#"
+        ]
+      },
+      "roots": 49,
+      "nodes": 71358,
+      "memoHits": 598,
+      "wallClockMs": 196
+    }
+  ],
+  "samplerVersion": "estimate-sampler/1.0.0",
+  "verifierVersion": "duel-solver/1.0.0",
+  "startedAt": "2026-11-21T11:11:41.748Z",
+  "finishedAt": "2026-11-21T11:11:41.748Z"
+}

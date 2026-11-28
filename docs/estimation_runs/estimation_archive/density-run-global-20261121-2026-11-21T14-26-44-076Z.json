@@ -1,0 +1,289 @@
+{
+  "mode": "global",
+  "seed": 20261121,
+  "samples": 4500,
+  "procedure": [
+    "Pieces on the board, both kings included, drawn uniformly from {8,9,10,11,12}.",
+    "Attackers drawn uniformly from the feasible subset of {2,3,4}; defenders are the remainder.",
+    "Piece types drawn without replacement from {Q,R,R,B,B,N,N} per side.",
+    "All pieces placed uniformly without replacement on the 64 squares.",
+    "Rejected and resampled: adjacent kings, Black in check, failing validation.",
+    "No pawns, no castling, no en passant. White to move.",
+    "Horizon 3 white moves; any-mate tag records the shortest forced mate found."
+  ],
+  "settings": {
+    "maxMateMoves": 3,
+    "nodeBudget": 400000,
+    "timeBudgetMs": 2500,
+    "anyMateTag": "shortest forced mate across every legal White first move, independent of quiet/loud shape",
+    "conditionalCell": "duel rate conditional on the position containing any forced mate within the horizon",
+    "budgetChange": {
+      "note": "The earlier 1000-draw run at timeBudgetMs 800 left 12 positions unproven. All 12 hit the clock, never the node cap, and all resolved within 1.7s. This run uses 2500ms so no draw is truncated.",
+      "unprovenFens": [
+        {
+          "fen": "3n1r2/1k1bBn2/8/5N2/8/K7/3R4/2Q5 w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "K7/6bk/1B6/8/6B1/8/8/4QbR1 w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "8/Q1b4q/K7/3R4/6r1/2k5/1R5B/7n w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "5k2/4r3/3R4/8/3Q2N1/8/8/K1R1b3 w - - 0 1",
+          "resolvedTo": "fast_is_loud"
+        },
+        {
+          "fen": "7n/4k3/5N2/4N1R1/3Q4/n7/5K2/7r w - - 0 1",
+          "resolvedTo": "fast_is_loud"
+        },
+        {
+          "fen": "8/3nK3/2B3r1/5R2/Q7/5B2/8/2k4b w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "8/8/3KR3/8/3Q1R2/8/1n6/1k1b3N w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "8/1K1R4/n3Q3/8/r4k2/2b1n3/8/3B1N2 w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "3K4/8/r7/n2Q4/n5kB/R7/1rN5/8 w - - 0 1",
+          "resolvedTo": "mate_in_one"
+        },
+        {
+          "fen": "2n4K/8/R7/1Q6/B7/6r1/4n1R1/k4b2 w - - 0 1",
+          "resolvedTo": "fast_is_loud"
+        },
+        {
+          "fen": "8/8/4Nn1R/5r2/4k1n1/1R6/Q7/K7 w - - 0 1",
+          "resolvedTo": "no_mate_in_two"
+        },
+        {
+          "fen": "8/R7/1b6/2k5/7B/2nQ4/2K3N1/8 w - - 0 1",
+          "resolvedTo": "fast_is_loud"
+        }
+      ]
+    }
+  },
+  "categories": {
+    "duel": 1,
+    "mate1_exists": 52,
+    "no_quiet_mate2": 4445,
+    "loud2_tie": 2,
+    "no_slower_check": 0,
+    "unproven": 0,
+    "invalid": 0
+  },
+  "counts": {
+    "draws": 4500,
+    "unprovenDraws": 0,
+    "unprovenUnique": 0,
+    "duplicates": 0,
+    "unique": 4500,
+    "truncated": false,
+    "anyMate": {
+      "none": 4324,
+      "mate1": 52,
+      "mate2": 61,
+      "mate3": 63,
+      "unknown": 0
+    },
+    "anyMateTotal": 176,
+    "conditionalDenominator": 176
+  },
+  "drawStats": {
+    "k": 1,
+    "n": 4500,
+    "p": 0.00022222222222222223,
+    "low": 0.00003922774690328745,
+    "high": 0.0012577983296798677
+  },
+  "uniqueStats": {
+    "k": 1,
+    "n": 4500,
+    "p": 0.00022222222222222223,
+    "low": 0.00003922774690328745,
+    "high": 0.0012577983296798677
+  },
+  "strata": [
+    {
+      "pieces": 8,
+      "draws": 910,
+      "drawMatches": 1,
+      "drawInterval": {
+        "k": 1,
+        "n": 910,
+        "p": 0.001098901098901099,
+        "low": 0.0001940043814921029,
+        "high": 0.006198350704991156
+      },
+      "anyMate": 78
+    },
+    {
+      "pieces": 9,
+      "draws": 895,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 895,
+        "p": 0,
+        "low": 0,
+        "high": 0.004273945487169263
+      },
+      "anyMate": 34
+    },
+    {
+      "pieces": 10,
+      "draws": 919,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 919,
+        "p": 0,
+        "low": 0,
+        "high": 0.0041627945684286445
+      },
+      "anyMate": 29
+    },
+    {
+      "pieces": 11,
+      "draws": 893,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 893,
+        "p": 0,
+        "low": 0,
+        "high": 0.004283476591630004
+      },
+      "anyMate": 22
+    },
+    {
+      "pieces": 12,
+      "draws": 883,
+      "drawMatches": 0,
+      "drawInterval": {
+        "k": 0,
+        "n": 883,
+        "p": 0,
+        "low": 0,
+        "high": 0.0043317769486681725
+      },
+      "anyMate": 13
+    }
+  ],
+  "timing": {
+    "totalMs": 368341,
+    "classifyMs": 368341,
+    "classified": 4500,
+    "avgMs": 82
+  },
+  "examples": [
+    {
+      "fen": "3B3N/8/8/8/2R5/2bK4/3b1k2/3Q4 w - - 0 1",
+      "outcome": "verified",
+      "horizon": {
+        "maxMateMoves": 3,
+        "plies": 5
+      },
+      "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+      "quietKey": {
+        "primary": "Rg4",
+        "keys": [
+          "Rg4"
+        ],
+        "defences": [
+          {
+            "defence": "Bb4",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Ba5",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Bd4",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Be5",
+            "mate": "Qe2#"
+          },
+          {
+            "defence": "Bf6",
+            "mate": "Qe2#"
+          },
+          {
+            "defence": "Bg7",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Bxh8",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Bb2",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Ba1",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Be3",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Bf4",
+            "mate": "Qe2#"
+          },
+          {
+            "defence": "Bg5",
+            "mate": "Qe2#"
+          },
+          {
+            "defence": "Bh6",
+            "mate": "Bh4#"
+          },
+          {
+            "defence": "Be1",
+            "mate": "Qe2#"
+          },
+          {
+            "defence": "Bc1",
+            "mate": "Bh4#"
+          }
+        ]
+      },
+      "slowerLine": {
+        "primary": "Qe2+",
+        "keys": [
+          "Qe2+"
+        ],
+        "mateIn": 3,
+        "longestDefence": "Kg3",
+        "moves": [
+          "Qe2+",
+          "Kg3",
+          "Rg4+",
+          "Kh3",
+          "Qg2#"
+        ]
+      },
+      "roots": 38,
+      "nodes": 55845,
+      "memoHits": 529,
+      "wallClockMs": 1205
+    }
+  ],
+  "samplerVersion": "estimate-sampler/1.0.0",
+  "verifierVersion": "duel-solver/1.0.0",
+  "startedAt": "2026-11-21T11:11:41.748Z",
+  "finishedAt": "2026-11-21T11:11:41.748Z"
+}

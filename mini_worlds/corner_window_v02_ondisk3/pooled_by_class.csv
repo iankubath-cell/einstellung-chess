@@ -1,0 +1,11 @@
+class,bbox_h,bbox_w,DUEL,NOT_DUEL,UNKNOWN,INVALID,PAWN_STEP_CHANGED,survival_rate_of_tested
+corner,5,5,0,0,0,4,4,
+corner,6,6,0,0,0,4,4,
+corner,7,7,4,0,0,4,0,1.0000
+edge,5,5,2,2,0,4,8,0.5000
+edge,6,6,2,2,0,2,2,0.5000
+interior,5,5,0,4,0,0,4,0.0000
+interior,6,6,0,2,0,0,0,0.0000
+corner,ALL,ALL,4,0,0,12,8,1.0000
+edge,ALL,ALL,4,4,0,6,10,0.5000
+interior,ALL,ALL,0,6,0,0,4,0.0000
