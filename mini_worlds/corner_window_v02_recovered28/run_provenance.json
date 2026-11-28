@@ -1,0 +1,30 @@
+{
+ "script": "C:\\Users\\44777\\einstellung-chess\\corner_window_v02.py",
+ "script_sha256_raw": "6d391dcec50cb4e4561b4640d39720bd7233869e9ce127d40e9d28212cf02b4d",
+ "script_sha256_lf": "dacd746d0fd7399957f0056869d1389d0ed29c0eed35437c1c20dbf699ef8d18",
+ "v1_script_sha256_raw": "0f493ded8617feb390dbfe5c973e0f3e206c34daed5a200036f35fe74b3d60c5",
+ "v1_script_sha256_lf": "f367fdb620e3dabbde325007f9892761f59ad76fd6def60a0f3f820c960b5439",
+ "oracle": "C:\\Users\\44777\\einstellung-chess\\oracle.py",
+ "oracle_sha256_raw": "c89dbbaf58e401b02e4c4c3c527800cbcd80af0351b89f58aee745030c00ec36",
+ "oracle_sha256_lf": "772a3a1d314f52564d40262ba489ada2813fd4111c0f608ab98a6c8e1c85ed56",
+ "input": "C:\\Users\\44777\\einstellung-chess\\duels_recovered28.json",
+ "input_sha256_raw": "ace15d1adcec10b29ad06b48e10236c8d6b3a4e3feba6eb142cb25cc6e0aba5c",
+ "input_sha256_lf": "068c4b1d8efae6c02d0296f37a8aae467ef204609f32c6ef105985bb9cf96f78",
+ "budget": 5000000,
+ "workers": 4,
+ "python": "3.14.5",
+ "python_chess": "1.11.2",
+ "platform": "Windows-11-10.0.26100-SP0",
+ "seconds": 146.7,
+ "gate_ok": true,
+ "command": [
+  "corner_window_v02.py",
+  "duels_recovered28.json",
+  "--oracle",
+  "oracle.py",
+  "--outdir",
+  "mini_worlds\\corner_window_v02_recovered28",
+  "--workers",
+  "4"
+ ]
+}
