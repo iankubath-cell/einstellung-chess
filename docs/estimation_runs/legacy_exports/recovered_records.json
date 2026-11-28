@@ -1,0 +1,2223 @@
+[
+ {
+  "fen": "1RK1k3/p7/p1p5/P6p/PN4P1/P2P1P1p/1p2pp1Q/8 w - - 0 1",
+  "outcome": "verified",
+  "horizon": 3,
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defenceCount": 17,
+   "defences": [
+    {
+     "defence": "Kf8",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "c5",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "h4",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "hxg4",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "h2",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "b1=N",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "b1=B",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "b1=R",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "b1=Q",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "e1=N",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "e1=B",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "e1=R",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "e1=Q",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "f1=N",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "f1=B",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "f1=R",
+     "mate": "Kb7#"
+    },
+    {
+     "defence": "f1=Q",
+     "mate": "Kb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qe5+",
+   "key": "Qe5+",
+   "defenceCount": 2,
+   "defences": [
+    {
+     "defence": "Kf8",
+     "then": "Rb7",
+     "mate": "Qe8#"
+    },
+    {
+     "defence": "Kf7",
+     "then": "Rb7+",
+     "mate": "Qh8#"
+    }
+   ],
+   "representative": {
+    "first": "Qe5+",
+    "defence": "Kf8",
+    "key": "Rb7",
+    "mate": "Qe8#"
+   },
+   "moves": [
+    "Qe5+",
+    "Kf8",
+    "Rb7",
+    "Kg8",
+    "Qe8#"
+   ]
+  },
+  "net": {
+   "bucket": "zone_coverage",
+   "newlyCovered": [
+    "e7",
+    "f7"
+   ],
+   "participants": [],
+   "attackedMaterial": [
+    "a7",
+    "c6"
+   ],
+   "attackedInNet": []
+  },
+  "net_bucket": "zone_coverage",
+  "nodes": 23153,
+  "roots": null,
+  "wallClockMs": 258,
+  "note": "Constructed by the cage-first composer. Quiet key adds zone control while attacking no piece inside the mating configuration.",
+  "provenance": "light_pool,constructed,constructed_remapped"
+ },
+ {
+  "fen": "1n4qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Rd8",
+   "keys": [
+    "Rd8"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Na6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Qf8",
+     "mate": "Rxf8#"
+    },
+    {
+     "defence": "Qe8",
+     "mate": "Rxe8#"
+    },
+    {
+     "defence": "Qxd8",
+     "mate": "Qxd8#"
+    },
+    {
+     "defence": "a6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "gxh6",
+     "mate": "Qf6#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nxf7+",
+   "keys": [
+    "Nxf7+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Qxf7",
+   "moves": [
+    "Nxf7+",
+    "Qxf7",
+    "Rd8+",
+    "Qe8",
+    "Rxe8#"
+   ]
+  },
+  "roots": 51,
+  "nodes": 71497,
+  "memoHits": 645,
+  "wallClockMs": 744,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "1n6/8/3b4/8/2Q5/2N2k2/N4B2/7K w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Be1",
+   "keys": [
+    "Be1"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Na6",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Bc7",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Be7",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Bf8",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Be5",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Bf4",
+     "mate": "Qe2#"
+    },
+    {
+     "defence": "Bg3",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Bh2",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Bc5",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Bb4",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Ba3",
+     "mate": "Qe4#"
+    },
+    {
+     "defence": "Ke3",
+     "mate": "Qe4#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qe2+",
+   "keys": [
+    "Qe2+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Kf4",
+   "moves": [
+    "Qe2+",
+    "Kf4",
+    "Bh4",
+    "Nd7",
+    "Qe4#"
+   ]
+  },
+  "roots": 40,
+  "nodes": 28720,
+  "memoHits": 401,
+  "wallClockMs": 603,
+  "provenance": "nov21_light,nov21_light"
+ },
+ {
+  "fen": "1n6/kp2N2p/3Q3P/2N4K/8/5p2/P1PP1PPP/2B2B1R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Na6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ka8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "fxg2",
+     "mate": "Qxb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nc8+",
+   "keys": [
+    "Nc8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Ka8",
+   "moves": [
+    "Nc8+",
+    "Ka8",
+    "Qc7",
+    "Nd7",
+    "Qxb7#"
+   ]
+  },
+  "roots": 52,
+  "nodes": 87519,
+  "memoHits": 733,
+  "wallClockMs": 910,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "1n6/kp2N2p/p2Q3P/2N4K/4P3/8/P1PP1P1P/2B2B1R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ka8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Qxb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nc8+",
+   "keys": [
+    "Nc8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Ka8",
+   "moves": [
+    "Nc8+",
+    "Ka8",
+    "Qc7",
+    "Nd7",
+    "Qxb7#"
+   ]
+  },
+  "roots": 53,
+  "nodes": 103412,
+  "memoHits": 557,
+  "wallClockMs": 1029,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/6P1/P1PP1PP1/2B2B1R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ka8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Qxb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nc8+",
+   "keys": [
+    "Nc8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Ka8",
+   "moves": [
+    "Nc8+",
+    "Ka8",
+    "Qc7",
+    "Nd7",
+    "Qxb7#"
+   ]
+  },
+  "roots": 52,
+  "nodes": 99873,
+  "memoHits": 546,
+  "wallClockMs": 989,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1P2PPP/2B2B1R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ka8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Qxb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nc8+",
+   "keys": [
+    "Nc8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Ka8",
+   "moves": [
+    "Nc8+",
+    "Ka8",
+    "Qc7",
+    "Nd7",
+    "Qxb7#"
+   ]
+  },
+  "roots": 57,
+  "nodes": 122994,
+  "memoHits": 676,
+  "wallClockMs": 1165,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1P1P/2B2B1R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ka8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Qxb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nc8+",
+   "keys": [
+    "Nc8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Ka8",
+   "moves": [
+    "Nc8+",
+    "Ka8",
+    "Qc7",
+    "Nd7",
+    "Qxb7#"
+   ]
+  },
+  "roots": 53,
+  "nodes": 104540,
+  "memoHits": 576,
+  "wallClockMs": 1028,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "1n6/kp2N3/p2Q3P/2N4K/3p4/8/P1PP1PPP/2B2B1R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qc7",
+   "keys": [
+    "Qc7"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ka8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "d3",
+     "mate": "Qxb7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nc8+",
+   "keys": [
+    "Nc8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Ka8",
+   "moves": [
+    "Nc8+",
+    "Ka8",
+    "Qc7",
+    "Nd7",
+    "Qxb7#"
+   ]
+  },
+  "roots": 53,
+  "nodes": 111056,
+  "memoHits": 663,
+  "wallClockMs": 1153,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "1nb3qk/1p3ppp/3R3N/5p2/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Rd8",
+   "keys": [
+    "Rd8"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Na6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Be6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Qf8",
+     "mate": "Rxf8#"
+    },
+    {
+     "defence": "Qe8",
+     "mate": "Rxe8#"
+    },
+    {
+     "defence": "Qxd8",
+     "mate": "Qxd8#"
+    },
+    {
+     "defence": "b6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "gxh6",
+     "mate": "Qf6#"
+    },
+    {
+     "defence": "f4",
+     "mate": "Rxg8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nxf7+",
+   "keys": [
+    "Nxf7+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Qxf7",
+   "moves": [
+    "Nxf7+",
+    "Qxf7",
+    "Rd8+",
+    "Qe8",
+    "Rxe8#"
+   ]
+  },
+  "roots": 51,
+  "nodes": 72335,
+  "memoHits": 562,
+  "wallClockMs": 739,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "1nb3qk/pp1R1ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/2B3K1 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Rd8",
+   "keys": [
+    "Rd8"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Na6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Be6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bf5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bg4",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bxh3",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Qf8",
+     "mate": "Rxf8#"
+    },
+    {
+     "defence": "Qe8",
+     "mate": "Rxe8#"
+    },
+    {
+     "defence": "Qxd8",
+     "mate": "Rxd8#"
+    },
+    {
+     "defence": "a6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "gxh6",
+     "mate": "Qf6#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nxf7+",
+   "keys": [
+    "Nxf7+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Qxf7",
+   "moves": [
+    "Nxf7+",
+    "Qxf7",
+    "Rd8+",
+    "Qe8",
+    "Rxe8#"
+   ]
+  },
+  "roots": 53,
+  "nodes": 74633,
+  "memoHits": 1063,
+  "wallClockMs": 751,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "1nb3qk/pp1R1ppp/7N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Rd8",
+   "keys": [
+    "Rd8"
+   ],
+   "defences": [
+    {
+     "defence": "Nd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Nc6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Na6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bd7",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Be6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bf5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bg4",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Bxh3",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "Qf8",
+     "mate": "Rxf8#"
+    },
+    {
+     "defence": "Qe8",
+     "mate": "Rxe8#"
+    },
+    {
+     "defence": "Qxd8",
+     "mate": "Qxd8#"
+    },
+    {
+     "defence": "a6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "a5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "b5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "f5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g6",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "g5",
+     "mate": "Rxg8#"
+    },
+    {
+     "defence": "gxh6",
+     "mate": "Qf6#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Nxf7+",
+   "keys": [
+    "Nxf7+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Qxf7",
+   "moves": [
+    "Nxf7+",
+    "Qxf7",
+    "Rd8+",
+    "Qe8",
+    "Rxe8#"
+   ]
+  },
+  "roots": 49,
+  "nodes": 56297,
+  "memoHits": 775,
+  "wallClockMs": 669,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "2B5/1N5k/n3KR2/3Q4/8/n7/8/8 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Kf7",
+   "keys": [
+    "Kf7"
+   ],
+   "defences": [
+    {
+     "defence": "Kh8",
+     "mate": "Rh6#"
+    },
+    {
+     "defence": "Nb8",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nc7",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nb4",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nb5",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nc4",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nc2",
+     "mate": "Qh5#"
+    },
+    {
+     "defence": "Nb1",
+     "mate": "Qh5#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qd3+",
+   "keys": [
+    "Qd3+",
+    "Qd7+",
+    "Qe4+",
+    "Qf5+",
+    "Qh1+",
+    "Qh5+",
+    "Rf7+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Kg8",
+   "moves": [
+    "Qd3+",
+    "Kg8",
+    "Qg6+",
+    "Kh8",
+    "Rf8#"
+   ]
+  },
+  "roots": 42,
+  "nodes": 67295,
+  "memoHits": 470,
+  "wallClockMs": 1198,
+  "provenance": "nov21_light,nov21_light"
+ },
+ {
+  "fen": "3B3N/8/8/8/2R5/2bK4/3b1k2/3Q4 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Rg4",
+   "keys": [
+    "Rg4"
+   ],
+   "defences": [
+    {
+     "defence": "Bb4",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Ba5",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Bd4",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Be5",
+     "mate": "Qe2#"
+    },
+    {
+     "defence": "Bf6",
+     "mate": "Qe2#"
+    },
+    {
+     "defence": "Bg7",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Bxh8",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Bb2",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Ba1",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Be3",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Bf4",
+     "mate": "Qe2#"
+    },
+    {
+     "defence": "Bg5",
+     "mate": "Qe2#"
+    },
+    {
+     "defence": "Bh6",
+     "mate": "Bh4#"
+    },
+    {
+     "defence": "Be1",
+     "mate": "Qe2#"
+    },
+    {
+     "defence": "Bc1",
+     "mate": "Bh4#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qe2+",
+   "keys": [
+    "Qe2+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Kg3",
+   "moves": [
+    "Qe2+",
+    "Kg3",
+    "Rg4+",
+    "Kh3",
+    "Qg2#"
+   ]
+  },
+  "roots": 38,
+  "nodes": 55845,
+  "memoHits": 529,
+  "wallClockMs": 1242,
+  "provenance": "nov21_light,nov21_light"
+ },
+ {
+  "fen": "7k/1Q2K3/5N2/8/6n1/8/4n2B/7R w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Kf8",
+   "keys": [
+    "Kf8"
+   ],
+   "defences": [
+    {
+     "defence": "Ne5",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nxf6",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nh6",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nxh2",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nf2",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Ne3",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nc3",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nd4",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nf4",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Ng3",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Ng1",
+     "mate": "Qg7#"
+    },
+    {
+     "defence": "Nc1",
+     "mate": "Qg7#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qa8+",
+   "keys": [
+    "Qa8+",
+    "Qb8+",
+    "Qc8+",
+    "Be5+",
+    "Bf4+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Kg7",
+   "moves": [
+    "Qa8+",
+    "Kg7",
+    "Qg8+",
+    "Kh6",
+    "Bf4#"
+   ]
+  },
+  "roots": 47,
+  "nodes": 70480,
+  "memoHits": 501,
+  "wallClockMs": 1124,
+  "provenance": "nov21_light,nov21_light"
+ },
+ {
+  "fen": "8/4p1p1/1K2pp1p/3PQ1Rp/k6P/3PpPPp/4NP2/8 w - - 0 1",
+  "outcome": "verified",
+  "horizon": 3,
+  "quietKey": {
+   "primary": "Qb2",
+   "keys": [
+    "Qb2"
+   ],
+   "defenceCount": 8,
+   "defences": [
+    {
+     "defence": "g6",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "e5",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "exd5",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "f5",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "fxg5",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "hxg5",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "exf2",
+     "mate": "Nc3#"
+    },
+    {
+     "defence": "h2",
+     "mate": "Nc3#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qa1+",
+   "key": "Qa1+",
+   "defenceCount": 2,
+   "defences": [
+    {
+     "defence": "Kb4",
+     "then": "Nd4",
+     "mate": "Qa5#"
+    },
+    {
+     "defence": "Kb3",
+     "then": "Nd4+",
+     "mate": "Qa5#"
+    }
+   ],
+   "representative": {
+    "first": "Qa1+",
+    "defence": "Kb4",
+    "key": "Nd4",
+    "mate": "Qa5#"
+   },
+   "moves": [
+    "Qa1+",
+    "Kb4",
+    "Nd4",
+    "g6",
+    "Qa5#"
+   ]
+  },
+  "net": {
+   "bucket": "zone_coverage",
+   "newlyCovered": [
+    "b4",
+    "a3",
+    "b3"
+   ],
+   "participants": [],
+   "attackedMaterial": [
+    "f6"
+   ],
+   "attackedInNet": []
+  },
+  "net_bucket": "zone_coverage",
+  "nodes": 37424,
+  "roots": null,
+  "wallClockMs": 293,
+  "note": "Constructed by the cage-first composer. Quiet key adds zone control while attacking no piece inside the mating configuration.",
+  "provenance": "light_pool,constructed,constructed_remapped"
+ },
+ {
+  "fen": "8/K7/3R2p1/k4pPp/3PpP2/2NP1ppP/2Pp1PNp/8 w - - 0 1",
+  "outcome": "verified",
+  "horizon": 3,
+  "quietKey": {
+   "primary": "Rb6",
+   "keys": [
+    "Rb6"
+   ],
+   "defenceCount": 13,
+   "defences": [
+    {
+     "defence": "h4",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "e3",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "exd3",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "fxg2",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "gxf2",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "d1=N",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "d1=B",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "d1=R",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "d1=Q",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "h1=N",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "h1=B",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "h1=R",
+     "mate": "Rb5#"
+    },
+    {
+     "defence": "h1=Q",
+     "mate": "Rb5#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Ra6+",
+   "key": "Ra6+",
+   "defenceCount": 1,
+   "defences": [
+    {
+     "defence": "Kb4",
+     "then": "Nd5+",
+     "mate": "c4#"
+    }
+   ],
+   "representative": {
+    "first": "Ra6+",
+    "defence": "Kb4",
+    "key": "Nd5+",
+    "mate": "c4#"
+   },
+   "moves": [
+    "Ra6+",
+    "Kb4",
+    "Nd5+",
+    "Kb5",
+    "c4#"
+   ]
+  },
+  "net": {
+   "bucket": "zone_coverage",
+   "newlyCovered": [
+    "b4"
+   ],
+   "participants": [],
+   "attackedMaterial": [
+    "g6"
+   ],
+   "attackedInNet": []
+  },
+  "net_bucket": "zone_coverage",
+  "nodes": 27472,
+  "roots": null,
+  "wallClockMs": 216,
+  "note": "Constructed by the cage-first composer. Quiet key adds zone control while attacking no piece inside the mating configuration.",
+  "provenance": "light_pool,constructed,constructed_remapped"
+ },
+ {
+  "fen": "k6n/pn2R2N/3QR3/8/8/2K5/PPPPPPPP/N1B2B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 51,
+  "nodes": 53862,
+  "memoHits": 547,
+  "wallClockMs": 511,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "k6n/pn2R3/3Q4/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 52,
+  "nodes": 42601,
+  "memoHits": 496,
+  "wallClockMs": 427,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/2B5/8/2K5/PPPPPPPP/N1BN4 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nxc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 53,
+  "nodes": 71614,
+  "memoHits": 607,
+  "wallClockMs": 821,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/8/4N3/2K5/PPPPPPPP/N1B2B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 50,
+  "nodes": 50707,
+  "memoHits": 429,
+  "wallClockMs": 540,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/8/5P2/2K5/1PPPPPPP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 46,
+  "nodes": 42500,
+  "memoHits": 407,
+  "wallClockMs": 448,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/8/8/1PK5/PP1PPPPP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 49,
+  "nodes": 49809,
+  "memoHits": 466,
+  "wallClockMs": 486,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/8/8/2K1P3/PPPPP1PP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 46,
+  "nodes": 41134,
+  "memoHits": 385,
+  "wallClockMs": 430,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/8/8/2K5/PP1PPPPP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 52,
+  "nodes": 59246,
+  "memoHits": 553,
+  "wallClockMs": 592,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "k6n/pn2R3/3QR3/8/P7/2K5/PPPP1PPP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Ng6",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nf7",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 55,
+  "nodes": 67628,
+  "memoHits": 615,
+  "wallClockMs": 629,
+  "provenance": "session_17,session_17"
+ },
+ {
+  "fen": "k7/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qa6",
+   "keys": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "defences": [
+    {
+     "defence": "Kb8",
+     "mate": "Qxb7#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qxa7#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Re8#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Re8#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Re8+",
+   "keys": [
+    "Re8+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Nd8",
+   "moves": [
+    "Re8+",
+    "Nd8",
+    "Rxd8+",
+    "Kb7",
+    "Rb8#"
+   ]
+  },
+  "roots": 50,
+  "nodes": 37868,
+  "memoHits": 83,
+  "wallClockMs": 467,
+  "provenance": "session_19,session_19"
+ },
+ {
+  "fen": "n6r/1n2N3/1N5k/8/Q7/2R5/8/6K1 w - - 0 1",
+  "outcome": "verified",
+  "horizon": {
+   "maxMateMoves": 3,
+   "plies": 5
+  },
+  "proofScope": "Proven to 5 plies: every legal white first move classified, every legal black reply enumerated.",
+  "quietKey": {
+   "primary": "Qg4",
+   "keys": [
+    "Qg4"
+   ],
+   "defences": [
+    {
+     "defence": "Nc7",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Nxb6",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Rh7",
+     "mate": "Ng8#"
+    },
+    {
+     "defence": "Rg8",
+     "mate": "Rh3#"
+    },
+    {
+     "defence": "Rf8",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Re8",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Rd8",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Rc8",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Rb8",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Nd8",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Nd6",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Nc5",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Na5",
+     "mate": "Qg6#"
+    },
+    {
+     "defence": "Kh7",
+     "mate": "Qg6#"
+    }
+   ]
+  },
+  "slowerLine": {
+   "primary": "Qf4+",
+   "keys": [
+    "Qf4+"
+   ],
+   "mateIn": 3,
+   "longestDefence": "Kg7",
+   "moves": [
+    "Qf4+",
+    "Kg7",
+    "Rg3+",
+    "Kh7",
+    "Qh4#"
+   ]
+  },
+  "roots": 51,
+  "nodes": 101898,
+  "memoHits": 893,
+  "wallClockMs": 1917,
+  "provenance": "nov21_light,nov21_light"
+ }
+]
