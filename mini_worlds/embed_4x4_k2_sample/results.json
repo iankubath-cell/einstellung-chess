@@ -1,0 +1,80 @@
+{
+ "script_version": "1.0",
+ "small": 4,
+ "k": 2,
+ "mode": "sample",
+ "samples": 100000,
+ "seed": 1,
+ "gate_ok": true,
+ "gate_failures": [],
+ "stageA": {
+  "legal": 27691,
+  "nomate2": 22697,
+  "degenerate": 1082,
+  "mate1": 2015,
+  "loud2+": 875,
+  "nocheck3": 591,
+  "duel+": 431
+ },
+ "n_duels": 431,
+ "embedded_trials": 10775,
+ "categories": {
+  "no_quiet_mate_in_2": 8483,
+  "no_checking_mate_in_3": 1119,
+  "DUEL": 1046,
+  "mate_in_1": 54,
+  "loud_mate_in_2": 73
+ },
+ "pooled_by_offset_class": {
+  "corner": {
+   "trials": 1724,
+   "DUEL": 534,
+   "NOT_DUEL": 1190,
+   "INVALID": 0,
+   "UNKNOWN": 0
+  },
+  "edge": {
+   "trials": 5172,
+   "DUEL": 491,
+   "NOT_DUEL": 4681,
+   "INVALID": 0,
+   "UNKNOWN": 0
+  },
+  "interior": {
+   "trials": 3879,
+   "DUEL": 21,
+   "NOT_DUEL": 3858,
+   "INVALID": 0,
+   "UNKNOWN": 0
+  }
+ },
+ "offset_grid_duel_counts": {
+  "0,0": 149,
+  "0,1": 45,
+  "0,2": 33,
+  "0,3": 36,
+  "0,4": 112,
+  "1,0": 46,
+  "1,1": 2,
+  "1,2": 2,
+  "1,3": 2,
+  "1,4": 31,
+  "2,0": 42,
+  "2,1": 2,
+  "2,2": 2,
+  "2,3": 2,
+  "2,4": 28,
+  "3,0": 48,
+  "3,1": 3,
+  "3,2": 3,
+  "3,3": 3,
+  "3,4": 37,
+  "4,0": 133,
+  "4,1": 52,
+  "4,2": 44,
+  "4,3": 49,
+  "4,4": 140
+ },
+ "stageC_checked": 1078,
+ "stageC_disagreements": 0
+}
