@@ -4,3 +4,5 @@ docs/estimation_runs/** -text
 mini_worlds/corner_window_v02_ondisk5/* -text
 mini_worlds/corner_window_v02_recovered28/* -text
 mini_worlds/corner_window_v02_recovered28_posthoc/* -text 
+mini_worlds/embed_4x4_k1/* -text 
+mini_worlds/embed_5x5_k1/* -text 
