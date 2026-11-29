@@ -1,0 +1,16 @@
+id,class,dr,df,keys_preserved,fen
+rec-01,corner,0,-1,True,RK1k4/8/1p6/6p1/N4P2/2P1P1p1/p2pp1Q1/8 w - - 0 1
+rec-03,corner,0,-2,True,8/8/1b6/8/Q7/N2k4/3B4/5K2 w - - 0 1
+rec-03,edge,0,-1,True,8/8/2b5/8/1Q6/1N2k3/4B3/6K1 w - - 0 1
+rec-03,edge,1,-2,True,8/1b6/8/Q7/N2k4/3B4/5K2/8 w - - 0 1
+rec-03,interior,1,-1,True,8/2b5/8/1Q6/1N2k3/4B3/6K1/8 w - - 0 1
+rec-03,edge,1,0,True,8/3b4/8/2Q5/2N2k2/5B2/7K/8 w - - 0 1
+rec-03,corner,2,-2,True,1b6/8/Q7/N2k4/3B4/5K2/8/8 w - - 0 1
+rec-03,edge,2,-1,True,2b5/8/1Q6/1N2k3/4B3/6K1/8/8 w - - 0 1
+rec-03,corner,2,0,True,3b4/8/2Q5/2N2k2/5B2/7K/8/8 w - - 0 1
+rec-13,corner,-4,0,False,8/8/8/8/8/7k/4KR2/3Q4 w - - 0 1
+rec-13,edge,-3,0,False,8/8/8/8/7k/4KR2/3Q4/8 w - - 0 1
+rec-13,edge,-2,0,False,8/8/8/7k/4KR2/3Q4/8/8 w - - 0 1
+rec-13,edge,-1,0,False,8/8/7k/4KR2/3Q4/8/8/8 w - - 0 1
+rec-14,interior,1,1,True,8/8/8/3R4/3bK3/4b1k1/4Q3/8 w - - 0 1
+rec-20,edge,0,1,True,1k6/1pn2R2/4QR2/3B4/8/3K4/8/8 w - - 0 1

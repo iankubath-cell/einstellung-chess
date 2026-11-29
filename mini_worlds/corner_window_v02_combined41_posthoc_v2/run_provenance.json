@@ -1,0 +1,17 @@
+{
+ "script": "C:\\Users\\44777\\einstellung-chess\\posthoc_v02_retally_v2.py",
+ "script_sha256_raw": "a0559809e74cee05be059c4a69155f883689bb6162e3870708e3c769112d203e",
+ "input": "C:\\Users\\44777\\einstellung-chess\\mini_worlds\\corner_window_v02_combined41\\per_placement.csv",
+ "input_sha256": "1e78ef915fe7f7ca1cf57aaa9748054c5a6da2c396026bdce8d543fd13dd9ec3",
+ "drop": "rec-03",
+ "python": "3.14.5",
+ "python_chess": "1.11.2",
+ "platform": "Windows-11-10.0.26100-SP0",
+ "mirror_disagreements": 0,
+ "command": [
+  "posthoc_v02_retally_v2.py",
+  "mini_worlds\\corner_window_v02_combined41\\per_placement.csv",
+  "--outdir",
+  "mini_worlds\\corner_window_v02_combined41_posthoc_v2"
+ ]
+}
