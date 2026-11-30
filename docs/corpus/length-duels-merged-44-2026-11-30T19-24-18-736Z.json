@@ -1,0 +1,1040 @@
+{
+  "kind": "einstellung-length-duel-library",
+  "schema_version": "1.0.0",
+  "exported_at": "2026-11-30T19:24:18.736Z",
+  "count": 44,
+  "set": {
+    "name": "the merged Length Duel library",
+    "records_here": 44,
+    "unique_by": "board and side — board placement, side to move, castling rights and en passant square",
+    "statement": "Every position the Length Duel page serves, once each. The three hand-authored duels come first, then every audited corpus position not already present by board identity. The eight previously certified records are a subset of the corpus, so they appear as their corpus row and are not repeated."
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "scope": "the records array, serialised as JSON.stringify(records) with no whitespace, in the order listed",
+    "count": 44,
+    "checksum": "be0c901946c3acb8ca982491cad73e7dead1c37ea942ee2af0f94950186acffb"
+  },
+  "conventions": {
+    "id": "l1–l3 for the library duels; the rec-/bat- corpus id for everything else",
+    "provenance": "library — hand-authored in src/data/lengthDuel.js; corpus — an audited row",
+    "corpus_id": "the audited corpus id (rec-* or bat-*), or null for the library duels",
+    "quiet_keys": "SAN — every first move that forces mate in two",
+    "check_keys": "SAN — every first move that forces mate in three",
+    "defences_to_quiet": "how many legal black replies the primary quiet key allows"
+  },
+  "records": [
+    {
+      "id": "l1",
+      "provenance": "library",
+      "source": "src/data/lengthDuel.js",
+      "corpus_id": null,
+      "study_code": "C01",
+      "fen": "1nb3qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd8"
+      ],
+      "quiet_primary": "Rd8",
+      "quiet_moves": 2,
+      "quiet_line": [
+        "Rd8",
+        "Qxd8",
+        "Qxd8#"
+      ],
+      "check_keys": [
+        "Nxf7+"
+      ],
+      "check_primary": "Nxf7+",
+      "check_moves": 3,
+      "check_line": [
+        "Nxf7+",
+        "Qxf7",
+        "Rd8+",
+        "Qe8",
+        "Rxe8#"
+      ],
+      "defences_to_quiet": 20,
+      "claims": [
+        "All 51 legal white first moves were searched to the mate horizon; only Rd8 forces mate in two, and it is neither a check nor a capture.",
+        "After 1.Rd8 every legal black reply was enumerated — twenty of them — and each is mated on move two.",
+        "Nxf7+ has a single legal reply, 1...Qxf7, and White still needs three plies. Mate is forced, one move later.",
+        "1.Qd8 does not force mate: Black’s only refutation is 1...gxh6, removing the knight that guards g8, and White is left without a mate in one. The queen belongs on h4, so the rook has to be the piece that steps to d8."
+      ]
+    },
+    {
+      "id": "l2",
+      "provenance": "library",
+      "source": "src/data/lengthDuel.js",
+      "corpus_id": null,
+      "study_code": "C02",
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1PPP/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "quiet_line": [
+        "Qc7",
+        "Nd7",
+        "Qxb7#"
+      ],
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "check_line": [
+        "Nc8+",
+        "Ka8",
+        "Qc7",
+        "Nd7",
+        "Qxb7#"
+      ],
+      "defences_to_quiet": 4,
+      "claims": [
+        "All legal white first moves were searched to five plies; exactly two force mate at all — 1.Qc7 in two, 1.Nc8+ in three.",
+        "After 1.Qc7 every legal black reply was enumerated — four of them — and each is met by 2.Qxb7#.",
+        "Nc8+ has a single legal reply, 1...Ka8, and White still needs three plies for the mate."
+      ]
+    },
+    {
+      "id": "l3",
+      "provenance": "library",
+      "source": "src/data/lengthDuel.js",
+      "corpus_id": null,
+      "study_code": "C03",
+      "fen": "k6n/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7",
+        "Qd7",
+        "Qd5",
+        "Qc6",
+        "Qa6"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "quiet_line": [
+        "Qc7",
+        "Ng6",
+        "Qc8#"
+      ],
+      "check_keys": [
+        "Re8+",
+        "Rxb7",
+        "Qb4"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "check_line": [
+        "Re8+",
+        "Nd8",
+        "Rxd8+",
+        "Kb7",
+        "Rb8#"
+      ],
+      "defences_to_quiet": 8,
+      "claims": [
+        "Every legal white first move was searched to five plies: the mate-in-two moves are all non-checking, non-capturing queen steps.",
+        "After 1.Qc7 all eight legal black replies were enumerated and each is mated on move two — five by Qc8#, one by Qxa7#, two by Qxb7#.",
+        "Re8+ has a single legal reply, 1...Nd8, and White still needs three plies. Rxb7 and Qb4 also mate, also in three."
+      ]
+    },
+    {
+      "id": "rec-01",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-01",
+      "study_code": null,
+      "fen": "1RK1k3/p7/p1p5/P6p/PN4P1/P2P1P1p/1p2pp1Q/8 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qe5+"
+      ],
+      "check_primary": "Qe5+",
+      "check_moves": 3,
+      "defences_to_quiet": 17
+    },
+    {
+      "id": "rec-02",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-02",
+      "study_code": null,
+      "fen": "1n4qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd8"
+      ],
+      "quiet_primary": "Rd8",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nxf7+"
+      ],
+      "check_primary": "Nxf7+",
+      "check_moves": 3,
+      "defences_to_quiet": 15
+    },
+    {
+      "id": "rec-03",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-03",
+      "study_code": null,
+      "fen": "1n6/8/3b4/8/2Q5/2N2k2/N4B2/7K w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Be1"
+      ],
+      "quiet_primary": "Be1",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qe2+"
+      ],
+      "check_primary": "Qe2+",
+      "check_moves": 3,
+      "defences_to_quiet": 14
+    },
+    {
+      "id": "rec-04",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-04",
+      "study_code": null,
+      "fen": "1n6/kp2N2p/3Q3P/2N4K/8/5p2/P1PP1PPP/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 5
+    },
+    {
+      "id": "rec-05",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-05",
+      "study_code": null,
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/4P3/8/P1PP1P1P/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 4
+    },
+    {
+      "id": "rec-06",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-06",
+      "study_code": null,
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/6P1/P1PP1PP1/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 4
+    },
+    {
+      "id": "rec-07",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-07",
+      "study_code": null,
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1P2PPP/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 4
+    },
+    {
+      "id": "rec-08",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-08",
+      "study_code": null,
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1P1P/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 4
+    },
+    {
+      "id": "rec-09",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-09",
+      "study_code": null,
+      "fen": "1n6/kp2N3/p2Q3P/2N4K/3p4/8/P1PP1PPP/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 5
+    },
+    {
+      "id": "rec-10",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-10",
+      "study_code": null,
+      "fen": "1nb3qk/1p3ppp/3R3N/5p2/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd8"
+      ],
+      "quiet_primary": "Rd8",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nxf7+"
+      ],
+      "check_primary": "Nxf7+",
+      "check_moves": 3,
+      "defences_to_quiet": 15
+    },
+    {
+      "id": "rec-11",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-11",
+      "study_code": null,
+      "fen": "1nb3qk/pp1R1ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/2B3K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd8"
+      ],
+      "quiet_primary": "Rd8",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nxf7+"
+      ],
+      "check_primary": "Nxf7+",
+      "check_moves": 3,
+      "defences_to_quiet": 20
+    },
+    {
+      "id": "rec-12",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-12",
+      "study_code": null,
+      "fen": "1nb3qk/pp1R1ppp/7N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd8"
+      ],
+      "quiet_primary": "Rd8",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Nxf7+"
+      ],
+      "check_primary": "Nxf7+",
+      "check_moves": 3,
+      "defences_to_quiet": 20
+    },
+    {
+      "id": "rec-13",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-13",
+      "study_code": null,
+      "fen": "2B5/1N5k/n3KR2/3Q4/8/n7/8/8 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Kf7"
+      ],
+      "quiet_primary": "Kf7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qd3+",
+        "Qd7+",
+        "Qe4+",
+        "Qf5+",
+        "Qh1+",
+        "Qh5+",
+        "Rf7+"
+      ],
+      "check_primary": "Qd3+",
+      "check_moves": 3,
+      "defences_to_quiet": 9
+    },
+    {
+      "id": "rec-14",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-14",
+      "study_code": null,
+      "fen": "3B3N/8/8/8/2R5/2bK4/3b1k2/3Q4 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rg4"
+      ],
+      "quiet_primary": "Rg4",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qe2+"
+      ],
+      "check_primary": "Qe2+",
+      "check_moves": 3,
+      "defences_to_quiet": 15
+    },
+    {
+      "id": "rec-15",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-15",
+      "study_code": null,
+      "fen": "7k/1Q2K3/5N2/8/6n1/8/4n2B/7R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Kf8"
+      ],
+      "quiet_primary": "Kf8",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qa8+",
+        "Qb8+",
+        "Qc8+",
+        "Be5+",
+        "Bf4+"
+      ],
+      "check_primary": "Qa8+",
+      "check_moves": 3,
+      "defences_to_quiet": 12
+    },
+    {
+      "id": "rec-16",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-16",
+      "study_code": null,
+      "fen": "8/4p1p1/1K2pp1p/3PQ1Rp/k6P/3PpPPp/4NP2/8 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qb2"
+      ],
+      "quiet_primary": "Qb2",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qa1+"
+      ],
+      "check_primary": "Qa1+",
+      "check_moves": 3,
+      "defences_to_quiet": 8
+    },
+    {
+      "id": "rec-17",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-17",
+      "study_code": null,
+      "fen": "8/K7/3R2p1/k4pPp/3PpP2/2NP1ppP/2Pp1PNp/8 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rb6"
+      ],
+      "quiet_primary": "Rb6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Ra6+"
+      ],
+      "check_primary": "Ra6+",
+      "check_moves": 3,
+      "defences_to_quiet": 13
+    },
+    {
+      "id": "rec-18",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-18",
+      "study_code": null,
+      "fen": "k6n/pn2R2N/3QR3/8/8/2K5/PPPPPPPP/N1B2B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-19",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-19",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3Q4/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-20",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-20",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/2B5/8/2K5/PPPPPPPP/N1BN4 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-21",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-21",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/8/4N3/2K5/PPPPPPPP/N1B2B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-22",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-22",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/8/5P2/2K5/1PPPPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-23",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-23",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/8/8/1PK5/PP1PPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-24",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-24",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/8/8/2K1P3/PPPPP1PP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-25",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-25",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/8/8/2K5/PP1PPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-26",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-26",
+      "study_code": null,
+      "fen": "k6n/pn2R3/3QR3/8/P7/2K5/PPPP1PPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 7
+    },
+    {
+      "id": "rec-27",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-27",
+      "study_code": null,
+      "fen": "k7/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qa6",
+        "Qc6",
+        "Qc7",
+        "Qd5",
+        "Qd7"
+      ],
+      "quiet_primary": "Qa6",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re8+"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "defences_to_quiet": 5
+    },
+    {
+      "id": "rec-28",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "rec-28",
+      "study_code": null,
+      "fen": "n6r/1n2N3/1N5k/8/Q7/2R5/8/6K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qg4"
+      ],
+      "quiet_primary": "Qg4",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qf4+"
+      ],
+      "check_primary": "Qf4+",
+      "check_moves": 3,
+      "defences_to_quiet": 14
+    },
+    {
+      "id": "bat-01",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-01",
+      "study_code": null,
+      "fen": "5k2/8/3R4/rB6/b1Q5/4K3/8/2n3N1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd7"
+      ],
+      "quiet_primary": "Rd7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qc8+",
+        "Rf6+"
+      ],
+      "check_primary": "Qc8+",
+      "check_moves": 3,
+      "defences_to_quiet": 13
+    },
+    {
+      "id": "bat-02",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-02",
+      "study_code": null,
+      "fen": "1B6/n4R2/5b2/5K2/2Q5/8/1n6/6kB w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qe2"
+      ],
+      "quiet_primary": "Qe2",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Rg7+"
+      ],
+      "check_primary": "Rg7+",
+      "check_moves": 3,
+      "defences_to_quiet": 17
+    },
+    {
+      "id": "bat-03",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-03",
+      "study_code": null,
+      "fen": "kB6/4K3/8/8/8/B6R/2Q1n3/5n2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qa4+",
+        "Qc6+",
+        "Qe4+"
+      ],
+      "check_primary": "Qa4+",
+      "check_moves": 3,
+      "defences_to_quiet": 10
+    },
+    {
+      "id": "bat-04",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-04",
+      "study_code": null,
+      "fen": "3Q2N1/5B1r/8/7n/8/4R3/8/1K3k2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qd2"
+      ],
+      "quiet_primary": "Qd2",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qd1+"
+      ],
+      "check_primary": "Qd1+",
+      "check_moves": 3,
+      "defences_to_quiet": 9
+    },
+    {
+      "id": "bat-05",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-05",
+      "study_code": null,
+      "fen": "8/8/3R4/5R2/3N4/6K1/6n1/kb1Q4 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc1",
+        "Rb6",
+        "Rb5",
+        "Rf2"
+      ],
+      "quiet_primary": "Qc1",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qa4+",
+        "Ra6+",
+        "Ra5+"
+      ],
+      "check_primary": "Qa4+",
+      "check_moves": 3,
+      "defences_to_quiet": 5
+    },
+    {
+      "id": "bat-06",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-06",
+      "study_code": null,
+      "fen": "8/3n3R/8/n7/8/1N1k4/1R6/2Q2K2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qf4",
+        "Rh4"
+      ],
+      "quiet_primary": "Qf4",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qc2+",
+        "Rxd7+"
+      ],
+      "check_primary": "Qc2+",
+      "check_moves": 3,
+      "defences_to_quiet": 11
+    },
+    {
+      "id": "bat-07",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-07",
+      "study_code": null,
+      "fen": "5K2/N7/8/2RQ4/4N3/8/3n4/1n1k4 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qd3"
+      ],
+      "quiet_primary": "Qd3",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qh5+"
+      ],
+      "check_primary": "Qh5+",
+      "check_moves": 3,
+      "defences_to_quiet": 3
+    },
+    {
+      "id": "bat-08",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-08",
+      "study_code": null,
+      "fen": "8/5R2/5R2/Nn4Q1/8/8/8/K3k2r w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rf2"
+      ],
+      "quiet_primary": "Rf2",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Re6+",
+        "Re7+",
+        "Qe3+"
+      ],
+      "check_primary": "Re6+",
+      "check_moves": 3,
+      "defences_to_quiet": 16
+    },
+    {
+      "id": "bat-09",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-09",
+      "study_code": null,
+      "fen": "3Q4/1B6/8/7k/4K3/b7/1n5r/7R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Kf5"
+      ],
+      "quiet_primary": "Kf5",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Rxh2+"
+      ],
+      "check_primary": "Rxh2+",
+      "check_moves": 3,
+      "defences_to_quiet": 13
+    },
+    {
+      "id": "bat-10",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-10",
+      "study_code": null,
+      "fen": "8/8/8/2Q5/1n3B2/1k1N4/n2K4/R7 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qb5",
+        "Bd6"
+      ],
+      "quiet_primary": "Qb5",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Rb1+",
+        "Nc1+"
+      ],
+      "check_primary": "Rb1+",
+      "check_moves": 3,
+      "defences_to_quiet": 3
+    },
+    {
+      "id": "bat-11",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-11",
+      "study_code": null,
+      "fen": "8/1k6/2NB4/8/QB6/5K2/1b6/7n w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Nb8"
+      ],
+      "quiet_primary": "Nb8",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qb5+",
+        "Na5+",
+        "Nd8+"
+      ],
+      "check_primary": "Qb5+",
+      "check_moves": 3,
+      "defences_to_quiet": 13
+    },
+    {
+      "id": "bat-12",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-12",
+      "study_code": null,
+      "fen": "n7/7n/5R2/5B2/8/B7/Q7/K3k3 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Bd3",
+        "Bg4",
+        "Rc6",
+        "Rh6"
+      ],
+      "quiet_primary": "Bd3",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Bb4+",
+        "Re6+"
+      ],
+      "check_primary": "Bb4+",
+      "check_moves": 3,
+      "defences_to_quiet": 6
+    },
+    {
+      "id": "bat-13",
+      "provenance": "corpus",
+      "source": "corpus audit VerificationRun 6b0b596473eaf58ce8405c4d",
+      "corpus_id": "bat-13",
+      "study_code": null,
+      "fen": "6K1/3R3B/k7/8/N4Q2/8/3n1n2/8 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qb4",
+        "Qb8"
+      ],
+      "quiet_primary": "Qb4",
+      "quiet_moves": 2,
+      "check_keys": [
+        "Qd6+",
+        "Qf6+",
+        "Qh6+",
+        "Bd3+"
+      ],
+      "check_primary": "Qd6+",
+      "check_moves": 3,
+      "defences_to_quiet": 12
+    }
+  ]
+}

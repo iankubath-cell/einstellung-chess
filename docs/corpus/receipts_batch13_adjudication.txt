@@ -1,0 +1,30 @@
+adjudicating 13 record(s) from docs\corpus\batch13_for_adjudication.json
+
+[ 1] PASS     5k2/8/3R4/rB6/b1Q5/4K3/8/2  (0.2s)
+     (info) roots ours 51 vs theirs 51; solver nodes ours 89 vs theirs 49207; defences 13
+[ 2] PASS     1B6/n4R2/5b2/5K2/2Q5/8/1n6  (0.6s)
+     (info) roots ours 52 vs theirs 52; solver nodes ours 361 vs theirs 52261; defences 17
+[ 3] PASS     kB6/4K3/8/8/8/B6R/2Q1n3/5n  (0.2s)
+     (info) roots ours 53 vs theirs 53; solver nodes ours 108 vs theirs 83340; defences 10
+[ 4] PASS     3Q2N1/5B1r/8/7n/8/4R3/8/1K  (0.1s)
+     (info) roots ours 49 vs theirs 49; solver nodes ours 74 vs theirs 57786; defences 9
+[ 5] PASS     8/8/3R4/5R2/3N4/6K1/6n1/kb  (0.2s)
+     (info) roots ours 52 vs theirs 52; solver nodes ours 140 vs theirs 57817; defences 5
+[ 6] PASS     8/3n3R/8/n7/8/1N1k4/1R6/2Q  (0.2s)
+     (info) roots ours 44 vs theirs 44; solver nodes ours 159 vs theirs 55664; defences 11
+[ 7] PASS     5K2/N7/8/2RQ4/4N3/8/3n4/1n  (0.1s)
+     (info) roots ours 43 vs theirs 43; solver nodes ours 53 vs theirs 56040; defences 3
+[ 8] PASS     8/5R2/5R2/Nn4Q1/8/8/8/K3k2  (0.3s)
+     (info) roots ours 46 vs theirs 46; solver nodes ours 207 vs theirs 86256; defences 16
+[ 9] PASS     3Q4/1B6/8/7k/4K3/b7/1n5r/7  (0.1s)
+     (info) roots ours 41 vs theirs 41; solver nodes ours 75 vs theirs 25791; defences 13
+[10] PASS     8/8/8/2Q5/1n3B2/1k1N4/n2K4  (0.2s)
+     (info) roots ours 51 vs theirs 51; solver nodes ours 141 vs theirs 43803; defences 3
+[11] PASS     8/1k6/2NB4/8/QB6/5K2/1b6/7  (0.1s)
+     (info) roots ours 39 vs theirs 39; solver nodes ours 85 vs theirs 52820; defences 13
+[12] PASS     n7/7n/5R2/5B2/8/B7/Q7/K3k3  (0.1s)
+     (info) roots ours 43 vs theirs 43; solver nodes ours 88 vs theirs 52868; defences 6
+[13] PASS     6K1/3R3B/k7/8/N4Q2/8/3n1n2  (0.2s)
+     (info) roots ours 48 vs theirs 48; solver nodes ours 147 vs theirs 106636; defences 12
+
+13/13 PASS, 0 FAIL, 0 UNPROVEN in 2.7s

@@ -1,0 +1,147 @@
+{
+  "kind": "einstellung-length-duel-library-subset",
+  "schema_version": "1.0.0",
+  "exported_at": "2026-11-30T19:23:56.200Z",
+  "count": 3,
+  "set": {
+    "name": "the three pre-existing library duels",
+    "statement": "The hand-authored duels that predate the audited corpus. They carry no rec-/bat- row; their identifiers are l1, l2 and l3, and the study manifest cites them as critical stimuli C01 to C03."
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "scope": "the records array, serialised as JSON.stringify(records) with no whitespace, in the order listed",
+    "count": 3,
+    "checksum": "d6f5901c66f6df77f31fb25ba51a9544cf8d87e59727bd02e9ad2d5ed0342251"
+  },
+  "conventions": {
+    "id": "the library identifier in src/data/lengthDuel.js",
+    "provenance": "library — hand-authored, not drawn from the audited corpus",
+    "corpus_id": "null for these three: they have no corpus audit row",
+    "study_code": "the critical stimulus code the study manifest cites this duel as",
+    "quiet_keys": "SAN — every first move that forces mate in two (the fast, non-checking route)",
+    "check_keys": "SAN — every first move that forces mate in three (the slower checking route)",
+    "quiet_line": "one verified mate-in-two line, White and Black alternating",
+    "defences_to_quiet": "how many legal black replies the quiet route allows",
+    "claims": "the exhaustive-enumeration statements stored with the duel"
+  },
+  "records": [
+    {
+      "id": "l1",
+      "provenance": "library",
+      "source": "src/data/lengthDuel.js",
+      "corpus_id": null,
+      "study_code": "C01",
+      "fen": "1nb3qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Rd8"
+      ],
+      "quiet_primary": "Rd8",
+      "quiet_moves": 2,
+      "quiet_line": [
+        "Rd8",
+        "Qxd8",
+        "Qxd8#"
+      ],
+      "check_keys": [
+        "Nxf7+"
+      ],
+      "check_primary": "Nxf7+",
+      "check_moves": 3,
+      "check_line": [
+        "Nxf7+",
+        "Qxf7",
+        "Rd8+",
+        "Qe8",
+        "Rxe8#"
+      ],
+      "defences_to_quiet": 20,
+      "claims": [
+        "All 51 legal white first moves were searched to the mate horizon; only Rd8 forces mate in two, and it is neither a check nor a capture.",
+        "After 1.Rd8 every legal black reply was enumerated — twenty of them — and each is mated on move two.",
+        "Nxf7+ has a single legal reply, 1...Qxf7, and White still needs three plies. Mate is forced, one move later.",
+        "1.Qd8 does not force mate: Black’s only refutation is 1...gxh6, removing the knight that guards g8, and White is left without a mate in one. The queen belongs on h4, so the rook has to be the piece that steps to d8."
+      ]
+    },
+    {
+      "id": "l2",
+      "provenance": "library",
+      "source": "src/data/lengthDuel.js",
+      "corpus_id": null,
+      "study_code": "C02",
+      "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1PPP/2B2B1R w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "quiet_line": [
+        "Qc7",
+        "Nd7",
+        "Qxb7#"
+      ],
+      "check_keys": [
+        "Nc8+"
+      ],
+      "check_primary": "Nc8+",
+      "check_moves": 3,
+      "check_line": [
+        "Nc8+",
+        "Ka8",
+        "Qc7",
+        "Nd7",
+        "Qxb7#"
+      ],
+      "defences_to_quiet": 4,
+      "claims": [
+        "All legal white first moves were searched to five plies; exactly two force mate at all — 1.Qc7 in two, 1.Nc8+ in three.",
+        "After 1.Qc7 every legal black reply was enumerated — four of them — and each is met by 2.Qxb7#.",
+        "Nc8+ has a single legal reply, 1...Ka8, and White still needs three plies for the mate."
+      ]
+    },
+    {
+      "id": "l3",
+      "provenance": "library",
+      "source": "src/data/lengthDuel.js",
+      "corpus_id": null,
+      "study_code": "C03",
+      "fen": "k6n/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+      "side": "White",
+      "quiet_keys": [
+        "Qc7",
+        "Qd7",
+        "Qd5",
+        "Qc6",
+        "Qa6"
+      ],
+      "quiet_primary": "Qc7",
+      "quiet_moves": 2,
+      "quiet_line": [
+        "Qc7",
+        "Ng6",
+        "Qc8#"
+      ],
+      "check_keys": [
+        "Re8+",
+        "Rxb7",
+        "Qb4"
+      ],
+      "check_primary": "Re8+",
+      "check_moves": 3,
+      "check_line": [
+        "Re8+",
+        "Nd8",
+        "Rxd8+",
+        "Kb7",
+        "Rb8#"
+      ],
+      "defences_to_quiet": 8,
+      "claims": [
+        "Every legal white first move was searched to five plies: the mate-in-two moves are all non-checking, non-capturing queen steps.",
+        "After 1.Qc7 all eight legal black replies were enumerated and each is mated on move two — five by Qc8#, one by Qxa7#, two by Qxb7#.",
+        "Re8+ has a single legal reply, 1...Nd8, and White still needs three plies. Rxb7 and Qb4 also mate, also in three."
+      ]
+    }
+  ]
+}
