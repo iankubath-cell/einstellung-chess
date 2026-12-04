@@ -1,0 +1,23 @@
+{
+ "script": "C:\\Users\\44777\\einstellung-chess\\corpus_solver_check.py",
+ "script_sha256_raw": "5377e811164126a5919fd3f6c33818708e0d6869c410688446ca6ce5adf936b5",
+ "version": "1.0",
+ "oracle": "C:\\Users\\44777\\einstellung-chess\\oracle.py",
+ "oracle_sha256_raw": "c89dbbaf58e401b02e4c4c3c527800cbcd80af0351b89f58aee745030c00ec36",
+ "corner_window_sha256_raw": "0f493ded8617feb390dbfe5c973e0f3e206c34daed5a200036f35fe74b3d60c5",
+ "input": "C:\\Users\\44777\\einstellung-chess\\base44_export_for_checks.json",
+ "input_sha256_raw": "4b821f8dee69519b56ab0cbedd3534e381025c8eac3159bf370eedf41e670c1b",
+ "python": "3.14.5",
+ "python_chess": "1.11.2",
+ "platform": "Windows-11-10.0.26100-SP0",
+ "command": [
+  "C:\\Users\\44777\\einstellung-chess\\corpus_solver_check.py",
+  "base44_export_for_checks.json",
+  "--oracle",
+  "oracle.py",
+  "--outdir",
+  "mini_worlds\\corpus_solver_check_base44export",
+  "--workers",
+  "4"
+ ]
+}

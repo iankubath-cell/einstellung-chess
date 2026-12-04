@@ -1,0 +1,4 @@
+id,oracle_status,oracle_code,mine_status,mine_code,roots,root_disagreements,perft_mine,perft_ref,secs_oracle,secs_mine,problems,fen
+l1,DUEL,,DUEL,,51,0,48302,48302,5.13,0.24,,1nb3qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1
+l2,DUEL,,DUEL,,53,0,15892,15892,7.13,0.63,,1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1PPP/2B2B1R w - - 0 1
+l3,DUEL,,DUEL,,50,0,18652,18652,5.47,0.55,,k6n/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1
