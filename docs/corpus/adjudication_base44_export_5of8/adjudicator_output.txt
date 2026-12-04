@@ -1,0 +1,14 @@
+adjudicating 5 record(s) from docs\corpus\adjudication_base44_export_5of8\base44_export_adjudicator_input.json
+
+[ 1] PASS     7k/1Q2K3/5N2/8/6n1/8/4n2B/  (0.3s)
+     (info) roots ours 47 vs theirs 47; solver nodes ours 173 vs theirs 70480; defences 12
+[ 2] PASS     1n6/8/3b4/8/2Q5/2N2k2/N4B2  (0.1s)
+     (info) roots ours 40 vs theirs 40; solver nodes ours 105 vs theirs 28720; defences 14
+[ 3] PASS     2B5/1N5k/n3KR2/3Q4/8/n7/8/  (0.3s)
+     (info) roots ours 42 vs theirs 42; solver nodes ours 214 vs theirs 67295; defences 9
+[ 4] PASS     n6r/1n2N3/1N5k/8/Q7/2R5/8/  (0.1s)
+     (info) roots ours 51 vs theirs 51; solver nodes ours 100 vs theirs 101898; defences 14
+[ 5] PASS     3B3N/8/8/8/2R5/2bK4/3b1k2/  (0.1s)
+     (info) roots ours 38 vs theirs 38; solver nodes ours 63 vs theirs 55845; defences 15
+
+5/5 PASS, 0 FAIL, 0 UNPROVEN in 0.8s
