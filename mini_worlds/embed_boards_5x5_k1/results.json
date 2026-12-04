@@ -1,0 +1,190 @@
+{
+ "script_version": "1.0",
+ "small": 5,
+ "k": 1,
+ "mode": "exact",
+ "samples": null,
+ "seed": null,
+ "bigs": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  12
+ ],
+ "gate_ok": true,
+ "gate_failures": [],
+ "stageA": {
+  "legal": 58656,
+  "nomate2": 55652,
+  "degenerate": 480,
+  "loud2+": 104,
+  "nocheck3": 1436,
+  "mate1": 752,
+  "duel+": 232
+ },
+ "n_duels": 232,
+ "stageC_checked_on_8x8": 372,
+ "stageC_disagreements": 0,
+ "per_board": {
+  "6": {
+   "offsets": 4,
+   "offsets_by_class": {
+    "corner": 4
+   },
+   "classes": {
+    "corner": {
+     "trials": 928,
+     "duel": 232
+    }
+   },
+   "categories": {
+    "DUEL": 232,
+    "no_quiet_mate_in_2": 544,
+    "no_checking_mate_in_3": 128,
+    "loud_mate_in_2": 24
+   }
+  },
+  "7": {
+   "offsets": 9,
+   "offsets_by_class": {
+    "corner": 4,
+    "edge": 4,
+    "interior": 1
+   },
+   "classes": {
+    "corner": {
+     "trials": 928,
+     "duel": 224
+    },
+    "edge": {
+     "trials": 928,
+     "duel": 24
+    },
+    "interior": {
+     "trials": 232,
+     "duel": 0
+    }
+   },
+   "categories": {
+    "DUEL": 248,
+    "no_quiet_mate_in_2": 1544,
+    "no_checking_mate_in_3": 256,
+    "loud_mate_in_2": 40
+   }
+  },
+  "8": {
+   "offsets": 16,
+   "offsets_by_class": {
+    "corner": 4,
+    "edge": 8,
+    "interior": 4
+   },
+   "classes": {
+    "corner": {
+     "trials": 928,
+     "duel": 224
+    },
+    "edge": {
+     "trials": 1856,
+     "duel": 56
+    },
+    "interior": {
+     "trials": 928,
+     "duel": 0
+    }
+   },
+   "categories": {
+    "DUEL": 280,
+    "no_quiet_mate_in_2": 3016,
+    "no_checking_mate_in_3": 376,
+    "loud_mate_in_2": 40
+   }
+  },
+  "9": {
+   "offsets": 25,
+   "offsets_by_class": {
+    "corner": 4,
+    "edge": 12,
+    "interior": 9
+   },
+   "classes": {
+    "corner": {
+     "trials": 928,
+     "duel": 224
+    },
+    "edge": {
+     "trials": 2784,
+     "duel": 88
+    },
+    "interior": {
+     "trials": 2088,
+     "duel": 0
+    }
+   },
+   "categories": {
+    "DUEL": 312,
+    "no_quiet_mate_in_2": 4952,
+    "no_checking_mate_in_3": 496,
+    "loud_mate_in_2": 40
+   }
+  },
+  "10": {
+   "offsets": 36,
+   "offsets_by_class": {
+    "corner": 4,
+    "edge": 16,
+    "interior": 16
+   },
+   "classes": {
+    "corner": {
+     "trials": 928,
+     "duel": 224
+    },
+    "edge": {
+     "trials": 3712,
+     "duel": 120
+    },
+    "interior": {
+     "trials": 3712,
+     "duel": 0
+    }
+   },
+   "categories": {
+    "DUEL": 344,
+    "no_quiet_mate_in_2": 7352,
+    "no_checking_mate_in_3": 616,
+    "loud_mate_in_2": 40
+   }
+  },
+  "12": {
+   "offsets": 64,
+   "offsets_by_class": {
+    "corner": 4,
+    "edge": 24,
+    "interior": 36
+   },
+   "classes": {
+    "corner": {
+     "trials": 928,
+     "duel": 224
+    },
+    "edge": {
+     "trials": 5568,
+     "duel": 184
+    },
+    "interior": {
+     "trials": 8352,
+     "duel": 0
+    }
+   },
+   "categories": {
+    "DUEL": 408,
+    "no_quiet_mate_in_2": 13544,
+    "no_checking_mate_in_3": 856,
+    "loud_mate_in_2": 40
+   }
+  }
+ }
+}
