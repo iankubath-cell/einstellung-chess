@@ -1,0 +1,4 @@
+id,verdict,roots,claimed_quiet,oracle_quiet,claimed_check,oracle_check,claim_equals_all_check
+l1,PASS,51,Rd8,Rd8,Nxf7+,Nxf7+,True
+l2,PASS,53,Qc7,Qc7,Nc8+,Nc8+,True
+l3,PASS,50,Qa6 Qc6 Qc7 Qd5 Qd7,Qa6 Qc6 Qc7 Qd5 Qd7,Qb4 Re8+ Rxb7,Re8+,True

@@ -1,0 +1,122 @@
+{
+ "records": 3,
+ "pass": 3,
+ "fail": 0,
+ "partial": 0,
+ "oracle_used": true,
+ "per_root_ids_not_in_records": [],
+ "gate_passed": true,
+ "results": [
+  {
+   "roots": 51,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Rd8"
+   ],
+   "oracle_check_roots": [
+    "Nxf7+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Rd8"
+   ],
+   "mine_check_roots": [
+    "Nxf7+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Rd8"
+   ],
+   "claimed_check": [
+    "Nxf7+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "l1",
+   "fen": "1nb3qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 53,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Qc7"
+   ],
+   "oracle_check_roots": [
+    "Nc8+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Qc7"
+   ],
+   "mine_check_roots": [
+    "Nc8+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Qc7"
+   ],
+   "claimed_check": [
+    "Nc8+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "l2",
+   "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1PPP/2B2B1R w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 50,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "oracle_check_roots": [
+    "Re8+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "mine_check_roots": [
+    "Re8+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "claimed_check": [
+    "Qb4",
+    "Re8+",
+    "Rxb7"
+   ],
+   "claimed_nonchecking_keys": [
+    "Qb4",
+    "Rxb7"
+   ],
+   "partial": false,
+   "oracle_len_after_nonchecking_claims": {
+    "Qb4": 3,
+    "Rxb7": 3
+   },
+   "id": "l3",
+   "fen": "k6n/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "script": "claimed_keys_check.py v1.1",
+ "records_file": "docs\\corpus\\length-duels-library-3-2026-11-30T19-23-56-200Z.json",
+ "records_sha256": "20df71c3e56561dbea5dda5b44796099f9719619856e978e5f7d9e02feb7686d",
+ "per_root_file": "mini_worlds\\corpus_solver_check_trio\\per_root.csv",
+ "per_root_sha256": "589ffd5c17cb037fac85ea8722cbf382df71f6cbed7997a4696ae120d7b320fa",
+ "run_at_utc": "2026-12-05T00:51:39Z"
+}
