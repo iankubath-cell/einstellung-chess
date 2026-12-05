@@ -1,0 +1,8 @@
+{
+ "script": "claimed_keys_check.py v1.1",
+ "records_file": "base44_export_claimed_keys.json",
+ "records_sha256": "0905764436df7c121b2b381b575bf9d3934fdaaf63bd1a9bb2eaaf7d620a36da",
+ "per_root_file": "mini_worlds\\corpus_solver_check_base44export_b\\per_root.csv",
+ "per_root_sha256": "b506c37ecf5442385dc121d2a0edff4b661873575f9123fd6f8ce5936499645f",
+ "run_at_utc": "2026-12-05T08:45:56Z"
+}

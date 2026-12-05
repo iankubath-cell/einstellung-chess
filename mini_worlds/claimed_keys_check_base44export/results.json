@@ -1,0 +1,271 @@
+{
+ "records": 8,
+ "pass": 8,
+ "fail": 0,
+ "partial": 0,
+ "oracle_used": true,
+ "per_root_ids_not_in_records": [],
+ "gate_passed": true,
+ "results": [
+  {
+   "roots": 27,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Rb6"
+   ],
+   "oracle_check_roots": [
+    "Ra6+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Rb6"
+   ],
+   "mine_check_roots": [
+    "Ra6+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Rb6"
+   ],
+   "claimed_check": [
+    "Ra6+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b027e54599109fec3874554",
+   "fen": "8/K7/3R2p1/k4pPp/3PpP2/2NP1ppP/2Pp1PNp/8 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 35,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Qb2"
+   ],
+   "oracle_check_roots": [
+    "Qa1+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Qb2"
+   ],
+   "mine_check_roots": [
+    "Qa1+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Qb2"
+   ],
+   "claimed_check": [
+    "Qa1+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b027e54599109fec3874553",
+   "fen": "8/4p1p1/1K2pp1p/3PQ1Rp/k6P/3PpPPp/4NP2/8 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 25,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Qc7"
+   ],
+   "oracle_check_roots": [
+    "Qe5+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Qc7"
+   ],
+   "mine_check_roots": [
+    "Qe5+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Qc7"
+   ],
+   "claimed_check": [
+    "Qe5+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b027e54599109fec3874552",
+   "fen": "1RK1k3/p7/p1p5/P6p/PN4P1/P2P1P1p/1p2pp1Q/8 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 47,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Kf8"
+   ],
+   "oracle_check_roots": [
+    "Be5+",
+    "Bf4+",
+    "Qa8+",
+    "Qb8+",
+    "Qc8+"
+   ],
+   "oracle_check_claim_equals_all": false,
+   "mine_quiet_roots": [
+    "Kf8"
+   ],
+   "mine_check_roots": [
+    "Be5+",
+    "Bf4+",
+    "Qa8+",
+    "Qb8+",
+    "Qc8+"
+   ],
+   "mine_check_claim_equals_all": false,
+   "claimed_quiet": [
+    "Kf8"
+   ],
+   "claimed_check": [
+    "Qa8+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b01f598a4310b98a149883a",
+   "fen": "7k/1Q2K3/5N2/8/6n1/8/4n2B/7R w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 40,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Be1"
+   ],
+   "oracle_check_roots": [
+    "Qe2+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Be1"
+   ],
+   "mine_check_roots": [
+    "Qe2+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Be1"
+   ],
+   "claimed_check": [
+    "Qe2+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b01f5975380d2f3cb6923e5",
+   "fen": "1n6/8/3b4/8/2Q5/2N2k2/N4B2/7K w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 42,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Kf7"
+   ],
+   "oracle_check_roots": [
+    "Qd3+",
+    "Qd7+",
+    "Qe4+",
+    "Qf5+",
+    "Qh1+",
+    "Qh5+",
+    "Rf7+"
+   ],
+   "oracle_check_claim_equals_all": false,
+   "mine_quiet_roots": [
+    "Kf7"
+   ],
+   "mine_check_roots": [
+    "Qd3+",
+    "Qd7+",
+    "Qe4+",
+    "Qf5+",
+    "Qh1+",
+    "Qh5+",
+    "Rf7+"
+   ],
+   "mine_check_claim_equals_all": false,
+   "claimed_quiet": [
+    "Kf7"
+   ],
+   "claimed_check": [
+    "Qd3+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b01f5969acc1f9b15401109",
+   "fen": "2B5/1N5k/n3KR2/3Q4/8/n7/8/8 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 51,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Qg4"
+   ],
+   "oracle_check_roots": [
+    "Qf4+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Qg4"
+   ],
+   "mine_check_roots": [
+    "Qf4+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Qg4"
+   ],
+   "claimed_check": [
+    "Qf4+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b01f5940fa12ea61da22770",
+   "fen": "n6r/1n2N3/1N5k/8/Q7/2R5/8/6K1 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  },
+  {
+   "roots": 38,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Rg4"
+   ],
+   "oracle_check_roots": [
+    "Qe2+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Rg4"
+   ],
+   "mine_check_roots": [
+    "Qe2+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Rg4"
+   ],
+   "claimed_check": [
+    "Qe2+"
+   ],
+   "claimed_nonchecking_keys": [],
+   "partial": false,
+   "id": "6b01f59254ae3dfa68169566",
+   "fen": "3B3N/8/8/8/2R5/2bK4/3b1k2/3Q4 w - - 0 1",
+   "pass": true,
+   "verdict": "PASS"
+  }
+ ]
+}

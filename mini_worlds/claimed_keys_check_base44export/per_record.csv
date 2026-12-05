@@ -1,0 +1,9 @@
+id,verdict,roots,claimed_quiet,oracle_quiet,claimed_check,oracle_check,claim_equals_all_check
+6b027e54599109fec3874554,PASS,27,Rb6,Rb6,Ra6+,Ra6+,True
+6b027e54599109fec3874553,PASS,35,Qb2,Qb2,Qa1+,Qa1+,True
+6b027e54599109fec3874552,PASS,25,Qc7,Qc7,Qe5+,Qe5+,True
+6b01f598a4310b98a149883a,PASS,47,Kf8,Kf8,Qa8+,Be5+ Bf4+ Qa8+ Qb8+ Qc8+,False
+6b01f5975380d2f3cb6923e5,PASS,40,Be1,Be1,Qe2+,Qe2+,True
+6b01f5969acc1f9b15401109,PASS,42,Kf7,Kf7,Qd3+,Qd3+ Qd7+ Qe4+ Qf5+ Qh1+ Qh5+ Rf7+,False
+6b01f5940fa12ea61da22770,PASS,51,Qg4,Qg4,Qf4+,Qf4+,True
+6b01f59254ae3dfa68169566,PASS,38,Rg4,Rg4,Qe2+,Qe2+,True
