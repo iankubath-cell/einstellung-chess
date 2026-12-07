@@ -1,0 +1,120 @@
+{
+ "version": "1.0",
+ "games": 20,
+ "positions": 1530,
+ "mover_in_check": 116,
+ "eligible": 1414,
+ "duels": 0,
+ "unknown": 0,
+ "per_100k": 0.0,
+ "wilson95_per_100k": [
+  0.0,
+  270.9371246857871
+ ],
+ "rule_of_three_upper_per_100k": 212.16407355021215,
+ "duels_per_game": 0.0,
+ "duels_per_game_boot95": [
+  0.0,
+  0.0
+ ],
+ "games_with_a_duel": 0,
+ "funnel_all_occurrences": {
+  "no_quiet_mate_in_2": 1404,
+  "mover_in_check": 116,
+  "mate_in_1": 8,
+  "loud_mate_in_2": 2
+ },
+ "funnel_distinct_positions": {
+  "no_quiet_mate_in_2": 1394,
+  "INELIGIBLE": 116,
+  "mate_in_1": 8,
+  "loud_mate_in_2": 2
+ },
+ "by_time_control": {
+  "blitz": {
+   "eligible": 1114,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "bullet": {
+   "eligible": 300,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  }
+ },
+ "by_piece_count": {
+  "11-16": {
+   "eligible": 124,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "17-24": {
+   "eligible": 380,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "25-32": {
+   "eligible": 719,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "7-10": {
+   "eligible": 100,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "<=6": {
+   "eligible": 91,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  }
+ },
+ "by_ply": {
+  "1-20": {
+   "eligible": 392,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "21-40": {
+   "eligible": 360,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "41-60": {
+   "eligible": 269,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "61+": {
+   "eligible": 393,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  }
+ },
+ "validation": {
+  "distinct_positions_fully_checked": 9,
+  "compared": 9,
+  "disagreements": 0,
+  "full_verdict_unknown": 0,
+  "disagreement_rows": []
+ },
+ "settings": {
+  "max_games": 20,
+  "stride": 1,
+  "min_elo": 1500,
+  "min_plies": 10,
+  "budget": 5000000,
+  "validate_every": 200
+ }
+}
