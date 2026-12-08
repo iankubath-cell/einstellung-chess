@@ -1,0 +1,238 @@
+[
+ {
+  "id": "D01|https://lichess.org/dEH0s2KZ|ply99",
+  "fen": "8/8/4k3/7Q/4PKR1/2N2P2/3P4/8 w - - 3 50"
+ },
+ {
+  "id": "D02|https://lichess.org/9QnRVANh|ply91",
+  "fen": "Q7/8/8/5k1p/7B/2p2pP1/2N2K2/8 w - - 0 46"
+ },
+ {
+  "id": "D03|https://lichess.org/9QnRVANh|ply95",
+  "fen": "8/8/8/7p/2Q4B/2p2pPk/2N2K2/8 w - - 4 48"
+ },
+ {
+  "id": "D04|https://lichess.org/9QnRVANh|ply105",
+  "fen": "8/8/8/7p/5Q1B/6P1/2N2K1k/8 w - - 7 53"
+ },
+ {
+  "id": "D05|https://lichess.org/JQyLuLjn|ply91",
+  "fen": "8/8/8/1R6/p3P3/k7/2R5/2K5 w - - 2 46"
+ },
+ {
+  "id": "D06|https://lichess.org/Z6Vl85IB|ply114",
+  "fen": "6k1/1Q6/4K3/8/8/8/8/8 w - - 9 58"
+ },
+ {
+  "id": "D07|https://lichess.org/mhDO4ys7|ply110",
+  "fen": "1Q6/8/2K5/5k2/8/4Q3/8/8 w - - 3 56"
+ },
+ {
+  "id": "D08|https://lichess.org/WcDULq4A|ply112",
+  "fen": "Q7/8/6R1/8/8/2B2R2/1P4P1/1k5K w - - 3 57"
+ },
+ {
+  "id": "D09|https://lichess.org/WcDULq4A|ply114",
+  "fen": "Q7/8/6R1/8/8/2B5/1Pk3P1/5R1K w - - 5 58"
+ },
+ {
+  "id": "D10|https://lichess.org/5K42Ifyc|ply130",
+  "fen": "8/1P6/6K1/8/6k1/1P6/5Q2/8 w - - 1 66"
+ },
+ {
+  "id": "D11|https://lichess.org/urK2Uu9s|ply122",
+  "fen": "3Q4/8/8/4R3/5K2/8/8/1k6 w - - 3 62"
+ },
+ {
+  "id": "D12|https://lichess.org/urK2Uu9s|ply124",
+  "fen": "3Q4/4R3/8/8/5K2/8/8/2k5 w - - 5 63"
+ },
+ {
+  "id": "D13|https://lichess.org/k3YyFhPS|ply117",
+  "fen": "6Q1/8/8/6Q1/1k4B1/8/6PK/8 w - - 3 59"
+ },
+ {
+  "id": "D14|https://lichess.org/k3YyFhPS|ply121",
+  "fen": "8/8/8/6Q1/5QB1/k7/6PK/8 w - - 7 61"
+ },
+ {
+  "id": "D15|https://lichess.org/xIkGQaqM|ply102",
+  "fen": "7k/R7/p6P/1p1p1p2/3P1B2/3bP1K1/n4PP1/8 w - - 0 52"
+ },
+ {
+  "id": "D16|https://lichess.org/VMiSLdmw|ply54",
+  "fen": "5B2/p5pk/4Q2p/8/8/8/P1P3K1/3R4 w - - 1 28"
+ },
+ {
+  "id": "D17|https://lichess.org/mEypU1VV|ply129",
+  "fen": "4Q3/8/6K1/5Q2/3k4/8/8/8 w - - 3 65"
+ },
+ {
+  "id": "D18|https://lichess.org/ZJ2pnSlj|ply88",
+  "fen": "5R2/1p4k1/p7/2B2R2/6K1/1P2P3/P7/8 w - - 3 45"
+ },
+ {
+  "id": "D20|https://lichess.org/DfuueK71|ply111",
+  "fen": "8/8/8/1RK5/k7/P7/1P6/8 w - - 1 56"
+ },
+ {
+  "id": "D21|https://lichess.org/DfuueK71|ply115",
+  "fen": "1R6/8/8/2K5/k7/P7/1P6/8 w - - 5 58"
+ },
+ {
+  "id": "D22|https://lichess.org/KMbAeELX|ply88",
+  "fen": "7k/8/pp1p1R2/2pP1Q1p/N1P3p1/1P2P1P1/P6P/6Kb w - - 0 45"
+ },
+ {
+  "id": "D23|https://lichess.org/Dfbf19uF|ply97",
+  "fen": "8/4Q2p/4Q1pk/5p2/4p3/6P1/2P2P1P/6K1 w - - 9 49"
+ },
+ {
+  "id": "D24|https://lichess.org/olghb1Nc|ply115",
+  "fen": "Q6Q/8/8/6K1/8/1p6/p7/1k6 w - - 1 58"
+ },
+ {
+  "id": "D25|https://lichess.org/UrPhRJVJ|ply91",
+  "fen": "2Q5/1Q6/p7/8/P7/kP5P/6PK/8 w - - 1 46"
+ },
+ {
+  "id": "D26|https://lichess.org/ZOo3Yyv6|ply137",
+  "fen": "8/8/4K3/8/8/6R1/6Q1/4k3 w - - 11 69"
+ },
+ {
+  "id": "D27|https://lichess.org/qJC7eP7k|ply109",
+  "fen": "k7/2Q5/p2K4/8/1PP5/8/8/8 w - - 3 55"
+ },
+ {
+  "id": "D28|https://lichess.org/n4IvS1fS|ply69",
+  "fen": "2N3k1/R4R2/1p6/2p4p/6p1/P3P3/1P3PPP/6K1 w - - 1 35"
+ },
+ {
+  "id": "D29|https://lichess.org/DQhCXCXr|ply106",
+  "fen": "7Q/8/1k6/8/6Q1/5B2/5PK1/8 w - - 1 54"
+ },
+ {
+  "id": "D30|https://lichess.org/DQhCXCXr|ply110",
+  "fen": "3k4/8/8/7Q/6Q1/5B2/5PK1/8 w - - 5 56"
+ },
+ {
+  "id": "D31|https://lichess.org/uBnVmaaI|ply71",
+  "fen": "5k2/2p3p1/6Q1/R7/7p/P1P4P/4K1P1/R7 w - - 2 36"
+ },
+ {
+  "id": "D32|https://lichess.org/Smt9uWwD|ply103",
+  "fen": "8/8/1Q6/3k4/7P/3P2K1/8/2R5 w - - 3 52"
+ },
+ {
+  "id": "D33|https://lichess.org/Smt9uWwD|ply105",
+  "fen": "8/8/1Q6/2R5/3k3P/3P2K1/8/8 w - - 5 53"
+ },
+ {
+  "id": "D34|https://lichess.org/PqA094A4|ply94",
+  "fen": "8/pp1Q4/6k1/3R4/6P1/2P5/PP3K2/8 w - - 4 48"
+ },
+ {
+  "id": "D35|https://lichess.org/PqA094A4|ply96",
+  "fen": "8/pp1Q4/7k/5R2/6P1/2P5/PP3K2/8 w - - 6 49"
+ },
+ {
+  "id": "D36|https://lichess.org/ncMdW0TH|ply78",
+  "fen": "4k3/p7/1pRQ4/6pp/8/7P/PP3PP1/7K w - - 5 40"
+ },
+ {
+  "id": "D37|https://lichess.org/nOMEXrzZ|ply126",
+  "fen": "1Q2Q3/8/8/1K6/8/3k4/8/8 w - - 0 64"
+ },
+ {
+  "id": "D38|https://lichess.org/nOMEXrzZ|ply128",
+  "fen": "1Q6/3Q4/8/1K6/8/2k5/8/8 w - - 2 65"
+ },
+ {
+  "id": "D39|https://lichess.org/h5Tsa6v6|ply121",
+  "fen": "5k2/8/1R6/R7/8/2PP2P1/PP4K1/8 w - - 5 61"
+ },
+ {
+  "id": "D40|https://lichess.org/pMYNMJTT|ply153",
+  "fen": "8/8/6R1/8/8/5K2/8/7k w - - 37 77"
+ },
+ {
+  "id": "D41|https://lichess.org/6l5qUsjc|ply118",
+  "fen": "8/5K2/7k/7P/1R6/Q7/R7/8 w - - 5 60"
+ },
+ {
+  "id": "D42|https://lichess.org/SbEgSKuY|ply124",
+  "fen": "8/4P1kP/6P1/5K2/8/p7/P7/8 w - - 1 63"
+ },
+ {
+  "id": "D43|https://lichess.org/trBEhPa5|ply81",
+  "fen": "8/8/8/8/4K3/5R2/6RP/4k3 w - - 4 41"
+ },
+ {
+  "id": "D44|https://lichess.org/q51tu0Gk|ply129",
+  "fen": "3Q4/8/8/R7/4k3/8/6K1/8 w - - 1 65"
+ },
+ {
+  "id": "D45|https://lichess.org/SKqp6NYA|ply125",
+  "fen": "1Q6/2PN4/1K6/8/5R2/8/8/k7 w - - 1 63"
+ },
+ {
+  "id": "D46|https://lichess.org/bhfG7J5M|ply133",
+  "fen": "7k/3R4/5K2/8/1P6/8/7P/8 w - - 11 67"
+ },
+ {
+  "id": "D47|https://lichess.org/hPLDEe6L|ply114",
+  "fen": "4k3/2Q5/2R5/5p2/8/8/3K4/8 w - - 7 58"
+ },
+ {
+  "id": "D48|https://lichess.org/uMhRKDM5|ply115",
+  "fen": "8/8/5k2/8/1Q4K1/8/PP1RN3/8 w - - 1 58"
+ },
+ {
+  "id": "D49|https://lichess.org/uMhRKDM5|ply119",
+  "fen": "8/8/5k2/P7/1Q4K1/8/1P1RN3/8 w - - 1 60"
+ },
+ {
+  "id": "D50|https://lichess.org/xoEUneH4|ply147",
+  "fen": "8/3K4/8/8/1Q4B1/8/k7/8 w - - 13 74"
+ },
+ {
+  "id": "D51|https://lichess.org/aZpiurYS|ply157",
+  "fen": "3K4/4QP1k/8/8/8/8/8/8 w - - 1 79"
+ },
+ {
+  "id": "D52|https://lichess.org/0FCcSpRj|ply131",
+  "fen": "8/5P2/6Q1/1p6/1P6/4K2k/8/8 w - - 3 66"
+ },
+ {
+  "id": "D53|https://lichess.org/dhqlNVdY|ply59",
+  "fen": "r5k1/ppb2rp1/2pN4/3nPNQ1/3P3R/1qP4P/1P4P1/5R1K w - - 5 30"
+ },
+ {
+  "id": "D54|https://lichess.org/UBC7xagO|ply114",
+  "fen": "4Q3/6k1/8/8/5R2/2P3K1/4B3/8 w - - 5 58"
+ },
+ {
+  "id": "D55|https://lichess.org/UBC7xagO|ply120",
+  "fen": "8/8/6k1/8/5Q1R/2P3K1/4B3/8 w - - 11 61"
+ },
+ {
+  "id": "D56|https://lichess.org/O2XJaWWr|ply113",
+  "fen": "6k1/1P6/N7/8/3K4/2P2P1Q/6PP/8 w - - 1 57"
+ },
+ {
+  "id": "D57|https://lichess.org/9QWYa6EZ|ply79",
+  "fen": "1k6/8/p6R/P7/8/KP1P4/2R4P/8 w - - 5 40"
+ },
+ {
+  "id": "D58|https://lichess.org/9QWYa6EZ|ply81",
+  "fen": "8/1k6/p6R/P1R5/8/KP1P4/7P/8 w - - 7 41"
+ },
+ {
+  "id": "D59|https://lichess.org/9QWYa6EZ|ply83",
+  "fen": "1k6/8/p6R/P5R1/8/KP1P4/7P/8 w - - 9 42"
+ },
+ {
+  "id": "D60|https://lichess.org/QqUWCCXl|ply104",
+  "fen": "2R5/1Q6/8/8/5k2/8/5P2/1B3K2 w - - 3 53"
+ }
+]

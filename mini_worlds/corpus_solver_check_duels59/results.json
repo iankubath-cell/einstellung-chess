@@ -1,0 +1,13 @@
+{
+ "positions": 59,
+ "both_judge_duel": 59,
+ "verdict_agreements": 59,
+ "roots_compared": 2273,
+ "root_disagreements": 0,
+ "perft_depth": 3,
+ "perft_equal": 59,
+ "expect": "DUEL",
+ "gate_passed": true,
+ "problems": [],
+ "elapsed_seconds": 168.0
+}
