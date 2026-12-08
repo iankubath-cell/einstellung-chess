@@ -1,0 +1,8 @@
+engine: Stockfish 19
+clause 1  no root mates in 1: PASS
+clause 2  no loud root mates in <=2: PASS
+clause 3  d5d6 quiet mate in exactly 2: PASS
+clause 4  Qh8+ check mate in exactly 3: PASS
+DUEL VERDICT: PASS
+loud roots: ['f6h8', 'f6d8', 'f6g7', 'f6f7', 'f6e7', 'f6g6', 'f6e6', 'd5e6']
+roots with a found forced mate: {'d5d6': 2, 'f6g7': 4, 'f6h8': 3}
