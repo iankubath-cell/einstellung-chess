@@ -1,0 +1,148 @@
+{
+ "version": "1.0",
+ "games": 2000,
+ "positions": 142871,
+ "mover_in_check": 9393,
+ "eligible": 133478,
+ "duels": 62,
+ "unknown": 0,
+ "per_100k": 46.449602181632926,
+ "wilson95_per_100k": [
+  36.238973425003906,
+  59.5354461395308
+ ],
+ "rule_of_three_upper_per_100k": null,
+ "duels_per_game": 0.031,
+ "duels_per_game_boot95": [
+  0.022,
+  0.0415
+ ],
+ "games_with_a_duel": 47,
+ "funnel_all_occurrences": {
+  "no_quiet_mate_in_2": 132584,
+  "mover_in_check": 9393,
+  "mate_in_1": 688,
+  "no_checking_mate_in_3": 82,
+  "DUEL": 62,
+  "loud_mate_in_2": 62
+ },
+ "funnel_distinct_positions": {
+  "no_quiet_mate_in_2": 125182,
+  "INELIGIBLE": 9277,
+  "mate_in_1": 687,
+  "no_checking_mate_in_3": 82,
+  "DUEL": 61,
+  "loud_mate_in_2": 62
+ },
+ "by_time_control": {
+  "blitz": {
+   "eligible": 60724,
+   "duels": 24,
+   "unknown": 0,
+   "per_100k": 39.52
+  },
+  "bullet": {
+   "eligible": 57046,
+   "duels": 30,
+   "unknown": 0,
+   "per_100k": 52.59
+  },
+  "classical": {
+   "eligible": 668,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "correspondence": {
+   "eligible": 77,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "rapid": {
+   "eligible": 13654,
+   "duels": 7,
+   "unknown": 0,
+   "per_100k": 51.27
+  },
+  "ultrabullet": {
+   "eligible": 1309,
+   "duels": 1,
+   "unknown": 0,
+   "per_100k": 76.39
+  }
+ },
+ "by_piece_count": {
+  "11-16": {
+   "eligible": 18230,
+   "duels": 13,
+   "unknown": 0,
+   "per_100k": 71.31
+  },
+  "17-24": {
+   "eligible": 37574,
+   "duels": 2,
+   "unknown": 0,
+   "per_100k": 5.32
+  },
+  "25-32": {
+   "eligible": 67352,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "7-10": {
+   "eligible": 6947,
+   "duels": 21,
+   "unknown": 0,
+   "per_100k": 302.29
+  },
+  "<=6": {
+   "eligible": 3375,
+   "duels": 26,
+   "unknown": 0,
+   "per_100k": 770.37
+  }
+ },
+ "by_ply": {
+  "1-20": {
+   "eligible": 39128,
+   "duels": 0,
+   "unknown": 0,
+   "per_100k": 0.0
+  },
+  "21-40": {
+   "eligible": 35894,
+   "duels": 1,
+   "unknown": 0,
+   "per_100k": 2.79
+  },
+  "41-60": {
+   "eligible": 27636,
+   "duels": 3,
+   "unknown": 0,
+   "per_100k": 10.86
+  },
+  "61+": {
+   "eligible": 30820,
+   "duels": 58,
+   "unknown": 0,
+   "per_100k": 188.19
+  }
+ },
+ "validation": {
+  "distinct_positions_fully_checked": 682,
+  "compared": 682,
+  "disagreements": 0,
+  "full_verdict_unknown": 0,
+  "disagreement_rows": []
+ },
+ "settings": {
+  "max_games": 2000,
+  "stride": 1,
+  "min_elo": 1500,
+  "min_plies": 10,
+  "budget": 5000000,
+  "validate_every": 200
+ }
+}

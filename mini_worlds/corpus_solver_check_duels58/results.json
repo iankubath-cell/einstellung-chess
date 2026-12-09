@@ -1,0 +1,34 @@
+{
+ "positions": 58,
+ "both_judge_duel": 57,
+ "verdict_agreements": 57,
+ "roots_compared": 2378,
+ "root_disagreements": 51,
+ "perft_depth": 3,
+ "perft_equal": 57,
+ "expect": "DUEL",
+ "gate_passed": false,
+ "problems": [
+  [
+   "D16|https://lichess.org/XS5PWImn|ply65",
+   "solver_unsupported: castling_rights"
+  ],
+  [
+   "D16|https://lichess.org/XS5PWImn|ply65",
+   "verdict_differs: oracle DUEL/None vs mine UNSUPPORTED/castling_rights"
+  ],
+  [
+   "D16|https://lichess.org/XS5PWImn|ply65",
+   "root_sets_differ: only oracle ['a1a2', 'a1b1', 'a1c1', 'a1d1', 'a3a4'] only mine []"
+  ],
+  [
+   "D16|https://lichess.org/XS5PWImn|ply65",
+   "51_root_disagreements"
+  ],
+  [
+   "D16|https://lichess.org/XS5PWImn|ply65",
+   "not_judged_duel_by_both: oracle DUEL mine UNSUPPORTED"
+  ]
+ ],
+ "elapsed_seconds": 151.4
+}
