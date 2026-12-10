@@ -14,6 +14,10 @@
 
 
 
+| 2025-04 | Registered block, committed as 66b0eda at 2026-12-10 11:22:22 UTC, before the run (\~11:49 UTC) | Yes, file-attested | 1, 2, 7, 8 held; strata 3, 4, 5 and games-with-one pending findings.md scoring |
+
+
+
 Caveat stated openly: the blocks above were recorded in conversation transcripts, not in
 
 pre-committed files. Transcript order is the evidence; the transcription below was made after
