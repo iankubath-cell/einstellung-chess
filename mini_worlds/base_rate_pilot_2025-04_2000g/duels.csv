@@ -1,0 +1,49 @@
+game,site,ply,mirrored,pieces,has_pawns,castling_rights,quiet_keys,check_keys,fen,fen_white_to_move
+https://lichess.org/pL4SJHrD,https://lichess.org/pL4SJHrD,94,0,12,1,0,e7e8,c7b8,8/2Q1R3/p2p4/1kp2P2/1p6/1PbP4/8/7K w - - 4 48,8/2Q1R3/p2p4/1kp2P2/1p6/1PbP4/8/7K w - - 4 48
+https://lichess.org/VjWq7etA,https://lichess.org/VjWq7etA,111,1,14,1,0,c8b7 c8b8 c8c6,c5b3 d4b3 d4c6,8/1p4p1/5p1p/3npP1P/K1n3P1/p7/3k4/2q5 b - - 3 56,2Q5/3K4/P7/k1N3p1/3NPp1p/5P1P/1P4P1/8 w - - 3 56
+https://lichess.org/MpxpUEOL,https://lichess.org/MpxpUEOL,76,0,15,1,0,a3c5,a3d6 c4f4 g8c8 g8d8 g8f7,6Q1/ppk3P1/2p5/5p2/2Q5/BP6/P1PP4/2KR4 w - - 2 39,6Q1/ppk3P1/2p5/5p2/2Q5/BP6/P1PP4/2KR4 w - - 2 39
+https://lichess.org/w6JTWkYz,https://lichess.org/w6JTWkYz,48,0,16,1,0,c1h6 c3d5 c3e4,f8e7 f8f7 f8h6,4BQ2/1p5k/3p2p1/7p/8/1PN5/PP4PP/R1B3K1 w - - 1 25,4BQ2/1p5k/3p2p1/7p/8/1PN5/PP4PP/R1B3K1 w - - 1 25
+https://lichess.org/YGQUJjsu,https://lichess.org/YGQUJjsu,156,0,4,0,0,e8g8,e8f8 e8h8,4Q3/5R2/1K5k/8/8/8/8/8 w - - 9 79,4Q3/5R2/1K5k/8/8/8/8/8 w - - 9 79
+https://lichess.org/JgncYury,https://lichess.org/JgncYury,83,1,12,1,0,h8b8,c7a7,8/p4p2/1P6/4k1p1/K2nP3/3P4/P1r5/7q b - - 0 42,7Q/p1R5/3p4/k2Np3/4K1P1/1p6/P4P2/8 w - - 0 42
+https://lichess.org/d5VF2Y48,https://lichess.org/d5VF2Y48,103,1,8,1,0,d5c6,c4c5,8/6P1/8/n1q4p/K2k3P/5P2/8/8 b - - 2 52,8/8/5p2/k2K3p/N1Q4P/8/6p1/8 w - - 2 52
+https://lichess.org/UQHNRzPx,https://lichess.org/UQHNRzPx,78,0,9,1,0,d6f6,d6g6 h1h4 h8g7 h8g8 h8h3 h8h4 h8h5,7Q/8/3R4/2p5/1p4k1/8/1PP5/4K2R w - - 0 40,7Q/8/3R4/2p5/1p4k1/8/1PP5/4K2R w - - 0 40
+https://lichess.org/Uf3kXCx8,https://lichess.org/Uf3kXCx8,159,1,4,0,0,b5d7,a4a1 a4a6 a4d4 a4f4 a4h4 b5b6 b5c6 b5g5,8/8/8/q7/1q5k/5K2/8/8 b - - 7 80,8/8/5k2/1Q5K/Q7/8/8/8 w - - 7 80
+https://lichess.org/Ey3xwccC,https://lichess.org/Ey3xwccC,78,0,14,1,0,b8h8 e6c8 e6e8,b8g8 h3h7,1R6/5rk1/4Qpp1/4p1p1/8/2P1P2R/P6P/6K1 w - - 2 40,1R6/5rk1/4Qpp1/4p1p1/8/2P1P2R/P6P/6K1 w - - 2 40
+https://lichess.org/oeYAlEXq,https://lichess.org/oeYAlEXq,79,1,12,1,0,d3d7,d3d6 d3d8 d3g3,2k5/pp3p2/2pq4/8/6P1/P1P5/1P5r/1K6 b - - 0 40,1k6/1p5R/p1p5/6p1/8/2PQ4/PP3P2/2K5 w - - 0 40
+https://lichess.org/AhBs4gWN,https://lichess.org/AhBs4gWN,87,1,9,1,0,g2g4,d7d6 e7e6 e7g7,8/6pk/4p2p/p7/8/7K/3rq1P1/8 b - - 5 44,8/3RQ1p1/7k/8/P7/4P2P/6PK/8 w - - 5 44
+https://lichess.org/O1kucmS1,https://lichess.org/O1kucmS1,130,0,5,1,0,f8c5 f8d6,f8b4,1B3Q2/Pk6/4K3/8/8/8/8/8 w - - 1 66,1B3Q2/Pk6/4K3/8/8/8/8/8 w - - 1 66
+https://lichess.org/fCK6AEfu,https://lichess.org/fCK6AEfu,124,0,6,1,0,a8d5 b8b4 b8d6 b8d8,a8a3 a8f3 b8b3 b8f4,QQ6/8/8/8/8/4k1P1/6KP/8 w - - 1 63,QQ6/8/8/8/8/4k1P1/6KP/8 w - - 1 63
+https://lichess.org/pHdACSMB,https://lichess.org/pHdACSMB,94,0,11,1,0,e2e5,c3c4 c3c6 e2e4,8/8/8/8/k5pp/2QP2P1/1P2RP1P/6K1 w - - 4 48,8/8/8/8/k5pp/2QP2P1/1P2RP1P/6K1 w - - 4 48
+https://lichess.org/VuDeC19T,https://lichess.org/VuDeC19T,111,1,6,1,0,c5b4 c5b5 c5b6 c5d5 c5d6 c8a6 c8a8 c8b7 c8b8 c8c6 c8f8 c8h8,c8g8,6K1/r7/8/3p4/2k5/4p3/8/2q5 b - - 1 56,2Q5/8/4P3/2K5/3P4/8/R7/6k1 w - - 1 56
+https://lichess.org/foesigPL,https://lichess.org/foesigPL,145,1,4,0,0,e3f3 e3f4 g7g3,g7g6,8/8/4k3/8/7K/8/6q1/5n2 b - - 7 73,5N2/6Q1/8/7k/8/4K3/8/8 w - - 7 73
+https://lichess.org/6aq12gZi,https://lichess.org/6aq12gZi,116,0,6,1,0,a7d7,a7a5,8/R6P/5R2/2k5/8/1K4P1/8/8 w - - 1 59,8/R6P/5R2/2k5/8/1K4P1/8/8 w - - 1 59
+https://lichess.org/rzWF8TkP,https://lichess.org/rzWF8TkP,110,0,7,1,0,f6f7,d8c7 d8d7 d8e7,3Q4/7k/5K2/8/4P2p/8/5Pp1/8 w - - 0 56,3Q4/7k/5K2/8/4P2p/8/5Pp1/8 w - - 0 56
+https://lichess.org/rzWF8TkP,https://lichess.org/rzWF8TkP,114,0,7,1,0,f2f3 f6f5,f8c5,5Q2/8/5K2/7k/4P2p/8/5Pp1/8 w - - 4 58,5Q2/8/5K2/7k/4P2p/8/5Pp1/8 w - - 4 58
+https://lichess.org/ph7jvRfx,https://lichess.org/ph7jvRfx,123,1,8,1,0,b6a6 b6c6 b6h6 b7a7 b7c7 b7g7 b7h7,b6e6 b7a8 b7b8 b7c6 b7c8,8/7p/3k1pP1/5P2/8/1r6/1q6/4K3 b - - 2 62,4k3/1Q6/1R6/8/5p2/3K1Pp1/7P/8 w - - 2 62
+https://lichess.org/9cg8GhOe,https://lichess.org/9cg8GhOe,138,0,5,1,0,b2b4 b2b5 b2b6 b2b7 b2b8,b2b1,8/8/6P1/8/8/8/1RK2P2/k7 w - - 1 70,8/8/6P1/8/8/8/1RK2P2/k7 w - - 1 70
+https://lichess.org/MU5DDeGh,https://lichess.org/MU5DDeGh,107,1,7,1,0,f6g6,a7a8,8/5pp1/p7/2p5/8/5k2/r7/7K b - - 5 54,7k/R7/5K2/8/2P5/P7/5PP1/8 w - - 5 54
+https://lichess.org/FzUKWeiM,https://lichess.org/FzUKWeiM,100,0,10,1,0,e6c8,e6d7 e6e7,8/k7/1b2Q3/3Bp3/4Pp2/5K2/PP6/8 w - - 7 51,8/k7/1b2Q3/3Bp3/4Pp2/5K2/PP6/8 w - - 7 51
+https://lichess.org/tpYbjXmZ,https://lichess.org/tpYbjXmZ,64,0,20,1,0,c7f7,d2f3 e5f3,1n6/2R4R/1q1b2p1/p2pN1k1/Pp1P4/1P2P2P/3N1PP1/6K1 w - - 1 33,1n6/2R4R/1q1b2p1/p2pN1k1/Pp1P4/1P2P2P/3N1PP1/6K1 w - - 1 33
+https://lichess.org/vPyoTXhZ,https://lichess.org/vPyoTXhZ,130,0,6,1,0,e7e8n,f8f5,5Q2/4P2k/4K3/7p/7P/8/8/8 w - - 5 66,5Q2/4P2k/4K3/7p/7P/8/8/8 w - - 5 66
+https://lichess.org/1M9tDjuy,https://lichess.org/1M9tDjuy,112,0,7,1,0,d8d2,d8b6 d8b8 d8d1 d8d3 d8d5 d8g8 f4b4 f4b8 f4e3 f4f3 f4f7,3Q4/8/8/7P/5Q2/Pk4P1/7K/8 w - - 1 57,3Q4/8/8/7P/5Q2/Pk4P1/7K/8 w - - 1 57
+https://lichess.org/1M9tDjuy,https://lichess.org/1M9tDjuy,116,0,7,1,0,d8d2,d8b6 d8b8 d8d1 d8d3 f4b4 f4b8 f4e4 f4f1,3Q4/8/8/P6P/5Q2/6P1/7K/1k6 w - - 1 59,3Q4/8/8/P6P/5Q2/6P1/7K/1k6 w - - 1 59
+https://lichess.org/TxsspRGt,https://lichess.org/TxsspRGt,110,0,8,1,0,d3f5,d3a6 d3e4,8/Pk6/1P3p2/2K3p1/6P1/3B4/8/8 w - - 1 56,8/Pk6/1P3p2/2K3p1/6P1/3B4/8/8 w - - 1 56
+https://lichess.org/hffF8BhD,https://lichess.org/hffF8BhD,95,1,15,1,0,d8e7,h4h5,1r2n1k1/8/8/6pp/pP2P1P1/P4pKP/6B1/3q4 b - - 1 48,3Q4/6b1/p4Pkp/Pp2p1p1/6PP/8/8/1R2N1K1 w - - 1 48
+https://lichess.org/8bFvm6v9,https://lichess.org/8bFvm6v9,85,1,10,1,0,d5e6 d6a6,d6e6,8/p7/7p/8/P1pk4/3r1P1P/1r6/4K3 b - - 2 43,4k3/1R6/3R1p1p/p1PK4/8/7P/P7/8 w - - 2 43
+https://lichess.org/CeZkcR1z,https://lichess.org/CeZkcR1z,182,0,7,1,0,d6d7 f5g6,c7c8q c7c8r d6d8 f6f7,6k1/2P5/p2R1P2/P4K2/8/8/8/8 w - - 1 92,6k1/2P5/p2R1P2/P4K2/8/8/8/8 w - - 1 92
+https://lichess.org/Qs59Qaso,https://lichess.org/Qs59Qaso,139,1,5,0,0,c7b8 f6d8,c2a2 c2c6 c7c4 c7c6 c7c8 c7d6,8/2r5/8/8/8/K3kb2/2q5/8 b - - 3 70,8/2Q5/k3KB2/8/8/8/2R5/8 w - - 3 70
+https://lichess.org/jmKbke5F,https://lichess.org/jmKbke5F,91,1,6,1,0,f6e6 f6f5,f6f3,8/8/8/7P/6PK/3k1q2/5r2/8 b - - 2 46,8/5R2/3K1Q2/6pk/7p/8/8/8 w - - 2 46
+https://lichess.org/XQe8ed23,https://lichess.org/XQe8ed23,94,0,10,1,0,f3d5,c8b8 e3b6 e3c1 e3c3,2R5/8/7p/p7/6pP/4QB2/1k4P1/6K1 w - - 0 48,2R5/8/7p/p7/6pP/4QB2/1k4P1/6K1 w - - 0 48
+https://lichess.org/uioWpOK8,https://lichess.org/uioWpOK8,106,0,10,1,0,a6a7,d7f7,5k2/3R4/P2pP3/2p5/2P5/1P2KP2/8/8 w - - 1 54,5k2/3R4/P2pP3/2p5/2P5/1P2KP2/8/8 w - - 1 54
+https://lichess.org/pM0O7AyJ,https://lichess.org/pM0O7AyJ,123,1,6,1,0,b5c4,h4f4 h4g5,8/1r6/4K1p1/7q/1k6/8/7P/8 b - - 9 62,8/7p/8/1K6/7Q/4k1P1/1R6/8 w - - 9 62
+https://lichess.org/E5pNQwZS,https://lichess.org/E5pNQwZS,107,1,7,1,0,f4f5,e7f8,6k1/8/7p/5p2/6r1/6PK/4q3/8 b - - 3 54,8/4Q3/6pk/6R1/5P2/7P/8/6K1 w - - 3 54
+https://lichess.org/E5pNQwZS,https://lichess.org/E5pNQwZS,109,1,7,1,0,f4f5,f8e7 f8f7,6k1/8/7p/5p2/6r1/6P1/7K/5q2 b - - 5 55,5Q2/7k/6p1/6R1/5P2/7P/8/6K1 w - - 5 55
+https://lichess.org/hkLqWiiF,https://lichess.org/hkLqWiiF,102,0,6,1,0,c4a6 c4c6 c4e6,c4f7,8/P7/8/7k/2Q2K2/3P4/7P/8 w - - 1 52,8/P7/8/7k/2Q2K2/3P4/7P/8 w - - 1 52
+https://lichess.org/hkLqWiiF,https://lichess.org/hkLqWiiF,106,0,6,1,0,c4c6 c4e4,c4c8 d5f3 d5h5,8/8/8/3Q4/2Q2K2/3P3k/7P/8 w - - 3 54,8/8/8/3Q4/2Q2K2/3P3k/7P/8 w - - 3 54
+https://lichess.org/lhqZO6qB,https://lichess.org/lhqZO6qB,91,1,11,1,0,e4b7 e4e7,a7a8q e4g6,6k1/1p3pp1/2p3p1/4q2P/8/6P1/p7/6K1 b - - 0 46,6k1/P7/6p1/8/4Q2p/2P3P1/1P3PP1/6K1 w - - 0 46
+https://lichess.org/kAYRUbRb,https://lichess.org/kAYRUbRb,138,0,3,0,0,d5d1 d5d2 d5d3 d5d4,d5b5 d5c6 d5f7,4k3/8/5K2/3Q4/8/8/8/8 w - - 23 70,4k3/8/5K2/3Q4/8/8/8/8 w - - 23 70
+https://lichess.org/IrR0y7Gq,https://lichess.org/IrR0y7Gq,119,1,9,1,0,b6a6 c7c1 c7c2 c7c3 c7c4 c7c5 c7c6 d5c3 d5e3 d5e7 d5f4 d5f6 g3g4 g5e4 g5e6 g5f3 g5f7 g5h3 g5h7 h4h5,c7b7,8/8/6p1/p6p/P2n2n1/1k6/2r5/1K6 b - - 7 60,1k6/2R5/1K6/p2N2N1/P6P/6P1/8/8 w - - 7 60
+https://lichess.org/BW8Rlsln,https://lichess.org/BW8Rlsln,122,0,5,1,0,c4f4,b8a7 b8b4 b8b7 b8c7 b8e5 c4c5 c4c7 c4e2 c4e4,1Q6/4k3/8/8/2Q5/6K1/P7/8 w - - 1 62,1Q6/4k3/8/8/2Q5/6K1/P7/8 w - - 1 62
+https://lichess.org/kWYWzdhb,https://lichess.org/kWYWzdhb,88,0,10,1,0,b2e5 b2g7,b2f6,8/8/P6p/8/4P2k/5PpP/1Q4P1/6K1 w - - 1 45,8/8/P6p/8/4P2k/5PpP/1Q4P1/6K1 w - - 1 45
+https://lichess.org/kWYWzdhb,https://lichess.org/kWYWzdhb,92,0,10,1,0,a8a6 a8c6 a8h8,a8a5 a8d5 a8d8 a8g8 b2b5 b2d2 b2e5 b2g7 f3f4 h3h4,Q7/8/8/6kp/4P3/5PpP/1Q4P1/6K1 w - - 1 47,Q7/8/8/6kp/4P3/5PpP/1Q4P1/6K1 w - - 1 47
+https://lichess.org/0d3M2NQA,https://lichess.org/0d3M2NQA,77,1,12,1,0,b8b6 b8d6 c3c6 c3g7,b8b5 b8e5 c3d3 c3e5 c8d6 c8e7,6k1/7p/2q1pp1P/p7/P4KP1/8/8/1qn5 b - - 0 39,1QN5/8/8/p4kp1/P7/2Q1PP1p/7P/6K1 w - - 0 39

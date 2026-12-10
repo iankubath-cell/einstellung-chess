@@ -1,0 +1,2001 @@
+site,event,white_elo,black_elo,plies,positions,eligible,duels,unknown,secs
+https://lichess.org/ZAttmQGh,Rated Bullet game,1524,1518,28,28,24,0,0,1.18
+https://lichess.org/bZAbMxGx,Rated Bullet game,2031,1998,56,56,54,0,0,3.01
+https://lichess.org/Xlu7vFVg,Rated Bullet game,1725,1719,95,95,90,0,0,3.33
+https://lichess.org/sfKHxpg4,Rated Blitz game,1800,1698,66,66,59,0,0,3.62
+https://lichess.org/htEnxwmN,Rated Bullet game,2238,2254,104,104,97,0,0,3.85
+https://lichess.org/6hm6OGE4,Rated Blitz game,1871,1875,73,73,69,0,0,4.18
+https://lichess.org/On3QrwXc,Rated Blitz game,1697,1669,58,58,49,0,0,2.88
+https://lichess.org/hvH37YUB,Rated Blitz game,1945,1992,53,53,52,0,0,3.65
+https://lichess.org/pL4SJHrD,Rated Blitz game,1556,1544,96,96,89,1,0,6.97
+https://lichess.org/Ugbnsbtr,Rated Blitz game,2119,2270,71,71,66,0,0,4.13
+https://lichess.org/7rSXP9l7,Rated Blitz game,2131,2076,48,48,42,0,0,2.46
+https://lichess.org/5XBoST8m,Rated Bullet game,2489,2476,67,67,66,0,0,4.74
+https://lichess.org/Mdt2nqCr,Rated Rapid game,1997,1882,36,36,34,0,0,2.12
+https://lichess.org/032hQiCX,Rated Rapid game,1827,1713,106,106,96,0,0,3.63
+https://lichess.org/LuTDPjRy,Rated Bullet game,1764,1716,34,34,31,0,0,1.96
+https://lichess.org/cb0NEZ1t,Rated Bullet game,1827,1815,46,46,42,0,0,2.86
+https://lichess.org/utNhlgBr,Rated Rapid game,1519,1603,127,127,109,0,0,6.17
+https://lichess.org/dLN8yPAl,Rated Bullet game,2096,2108,85,85,79,0,0,5.65
+https://lichess.org/kYlqPKl2,Rated Bullet game,2183,2212,82,82,74,0,0,3.08
+https://lichess.org/8nAHsivG,Rated Bullet game,1954,1989,13,13,13,0,0,0.73
+https://lichess.org/hDbCExBE,Rated Bullet game,2307,2225,82,82,75,0,0,3.82
+https://lichess.org/uvIgCTHH,Rated Bullet game,1607,1610,54,54,54,0,0,3.2
+https://lichess.org/HUby3Yd1,Rated Bullet game,1636,1610,36,36,36,0,0,2.1
+https://lichess.org/hh1d7ywr,Rated Bullet game,1859,1844,115,115,106,0,0,4.06
+https://lichess.org/oAh8gG6g,Rated Bullet game,1864,1873,80,80,72,0,0,3.83
+https://lichess.org/w6FN8pcB,Rated Bullet game,2038,2075,80,80,74,0,0,4.09
+https://lichess.org/VjWq7etA,Rated Bullet game,1560,1535,117,117,110,1,0,6.69
+https://lichess.org/DQMQ9NsC,Rated Bullet game,1783,1784,40,40,38,0,0,2.93
+https://lichess.org/PP1zwcVT,Rated Bullet game,1880,1911,72,72,66,0,0,7.48
+https://lichess.org/C2Lr5O5o,Rated Blitz game,1716,1697,67,67,62,0,0,4.07
+https://lichess.org/y3kWtmdT,Rated Bullet game,2321,2286,59,59,57,0,0,5.35
+https://lichess.org/Fx5IYR7z,Rated Bullet game,2219,2248,95,95,90,0,0,6.78
+https://lichess.org/XRDw4RZP,Rated UltraBullet game,1662,1644,48,48,47,0,0,6.49
+https://lichess.org/YHGA6fLA,Rated Blitz game,1951,1988,72,72,69,0,0,6.49
+https://lichess.org/MpxpUEOL,Rated Bullet game,1855,1900,82,82,72,1,0,22.37
+https://lichess.org/x5SpEqct,Rated Blitz game,1805,1771,105,105,100,0,0,5.05
+https://lichess.org/NvWnZnOi,Rated Blitz game,1689,1679,65,65,56,0,0,5.38
+https://lichess.org/WmFGWoYq,Rated Blitz game,2124,2171,19,19,19,0,0,1.31
+https://lichess.org/wEaG0oCj,Rated Blitz game,1932,1932,71,71,65,0,0,6.22
+https://lichess.org/EPL5deqA,Rated Blitz game,1856,1839,87,87,75,0,0,5.0
+https://lichess.org/AKnPrn5t,Rated Blitz game,2024,2055,47,47,44,0,0,4.64
+https://lichess.org/iFLvYAXW,Rated Blitz game,1935,1892,74,74,72,0,0,4.17
+https://lichess.org/ZREFduTL,Rated Blitz game,1668,1648,73,73,73,0,0,4.99
+https://lichess.org/5Df5kIzR,Rated Blitz game,1744,1717,49,49,48,0,0,3.64
+https://lichess.org/lodMs0ab,Rated Blitz game,2140,2150,54,54,50,0,0,3.52
+https://lichess.org/UKnOJlsU,Rated Blitz game,2092,2130,46,46,46,0,0,3.34
+https://lichess.org/Vvc54xA2,Rated Blitz game,2071,2082,19,19,19,0,0,1.11
+https://lichess.org/lpPZ6BbG,Rated Blitz game,2191,2256,105,105,98,0,0,5.64
+https://lichess.org/uEU5VAx8,Rated Blitz game,1694,1721,52,52,47,0,0,2.99
+https://lichess.org/aLaoa311,Rated Blitz game,1751,1788,44,44,36,0,0,2.12
+https://lichess.org/398U7EPy,Rated Blitz game,1864,1861,66,66,60,0,0,3.39
+https://lichess.org/OY1LTx51,Rated Blitz game,1904,1855,38,38,38,0,0,1.92
+https://lichess.org/uKBZdRvu,Rated Blitz game,2343,2486,102,102,91,0,0,5.49
+https://lichess.org/dx3NROfg,Rated Blitz game,1799,1809,55,55,55,0,0,3.85
+https://lichess.org/FdgX7Ci3,Rated Blitz game,1919,1924,49,49,47,0,0,3.93
+https://lichess.org/KW9Ydk7L,Rated Blitz game,1931,1973,61,61,58,0,0,3.02
+https://lichess.org/xIiJvF6Y,Rated Rapid game,1719,1732,60,60,59,0,0,7.79
+https://lichess.org/AVri15M1,Rated Blitz game,1590,1559,128,128,119,0,0,5.81
+https://lichess.org/2ikCAMXp,Rated Blitz game,1733,1719,73,73,69,0,0,3.97
+https://lichess.org/4xjiB53z,Rated Blitz game,1651,1601,45,45,44,0,0,3.02
+https://lichess.org/c1VOcqRN,Rated Blitz game,1991,2009,84,84,78,0,0,5.43
+https://lichess.org/1IAVSFOS,Rated Blitz game,1578,1587,84,84,79,0,0,3.67
+https://lichess.org/mQbnATHm,Rated Bullet game,1659,1749,31,31,25,0,0,1.31
+https://lichess.org/R5tmFKWV,Rated Blitz game,1695,1761,47,47,47,0,0,3.54
+https://lichess.org/rIPFa3W6,Rated Blitz game,1809,1894,64,64,59,0,0,2.95
+https://lichess.org/Qw3nBc8S,Rated Blitz game,1590,1666,133,133,116,0,0,4.98
+https://lichess.org/3RPgAjC9,Rated Bullet game,1779,1773,42,42,41,0,0,3.37
+https://lichess.org/QlPeh5OH,Rated Rapid game,1950,1916,133,133,111,0,0,5.92
+https://lichess.org/WIFsLtXy,Rated Bullet game,2651,2711,73,73,62,0,0,5.14
+https://lichess.org/SjY8BzA8,Rated Bullet game,2153,2166,13,13,12,0,0,0.65
+https://lichess.org/bgGJYP9z,Rated Bullet game,2070,2132,98,98,92,0,0,3.38
+https://lichess.org/QIpadRfr,Rated Bullet game,2302,2424,107,107,94,0,0,4.99
+https://lichess.org/ISRtob0q,Rated Bullet game,1789,1848,28,28,28,0,0,1.75
+https://lichess.org/cYaK9GRh,Rated Bullet game,1626,1605,98,98,95,0,0,3.19
+https://lichess.org/eqH7VwjI,Rated Bullet game,1555,1572,18,18,15,0,0,0.78
+https://lichess.org/1ed4jheO,Rated Bullet game,1755,1749,52,52,50,0,0,2.98
+https://lichess.org/mc4wJYtA,Rated Bullet game,1709,1696,63,63,57,0,0,3.55
+https://lichess.org/ewA5wv7b,Rated Bullet game,1632,1641,46,46,46,0,0,5.11
+https://lichess.org/Aozt5ILf,Rated Blitz game,1544,1502,101,101,84,0,0,4.6
+https://lichess.org/l1Ezp3s5,Rated Bullet game,1726,1690,85,85,79,0,0,9.72
+https://lichess.org/e0rh1HDY,Rated Blitz game,1965,1846,90,90,73,0,0,4.22
+https://lichess.org/B7cZVUWw,Rated Blitz game,2033,2047,38,38,34,0,0,1.79
+https://lichess.org/HFysHkmR,Rated Blitz game,1690,1679,66,66,64,0,0,3.86
+https://lichess.org/9CSW0eBP,Rated Blitz game,1999,2024,93,93,90,0,0,2.91
+https://lichess.org/w6JTWkYz,Rated UltraBullet game,2137,2040,49,49,44,1,0,9.62
+https://lichess.org/hvfbq34O,Rated Blitz game,1761,1755,90,90,86,0,0,7.16
+https://lichess.org/6BsctWAD,Rated UltraBullet game,1950,2047,118,118,104,0,0,11.21
+https://lichess.org/azddf4Zi,Rated Blitz game,2051,2062,72,72,69,0,0,6.08
+https://lichess.org/9ym1xS0U,Rated Blitz game,1676,1632,65,65,59,0,0,3.68
+https://lichess.org/CkuwDsA5,Rated Blitz game,1621,1588,42,42,41,0,0,4.31
+https://lichess.org/pjRiulTy,Rated Blitz game,1516,1518,59,59,54,0,0,3.86
+https://lichess.org/doItqY4s,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1657,1630,52,52,49,0,0,3.43
+https://lichess.org/S3SZxBs7,Rated Blitz game,2425,2409,72,72,65,0,0,4.42
+https://lichess.org/uBo9iVmO,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1944,1959,79,79,72,0,0,3.71
+https://lichess.org/i5scMpJy,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2085,2107,58,58,54,0,0,4.07
+https://lichess.org/rpTWRNE8,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2168,2185,62,62,59,0,0,6.83
+https://lichess.org/MAbgH8xt,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2057,2053,93,93,83,0,0,4.96
+https://lichess.org/k5LbU15p,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2225,2221,121,121,116,0,0,9.43
+https://lichess.org/3DbfSSdC,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1989,1972,78,78,72,0,0,3.21
+https://lichess.org/yzXalV5j,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1965,1964,66,66,59,0,0,5.75
+https://lichess.org/JVJakdNo,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2002,1996,106,106,99,0,0,9.15
+https://lichess.org/u84w7tHT,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1935,1938,63,63,61,0,0,3.39
+https://lichess.org/HlcMANMw,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2066,2077,146,146,123,0,0,9.38
+https://lichess.org/LKkA9GWe,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1887,1892,40,40,40,0,0,2.74
+https://lichess.org/oqgG3d0Z,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1873,1872,49,49,48,0,0,3.22
+https://lichess.org/8lMEiRzm,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1908,1911,94,94,90,0,0,5.9
+https://lichess.org/6EWkOFi2,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1857,1825,91,91,85,0,0,3.38
+https://lichess.org/fRAEmnRy,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1746,1752,110,110,99,0,0,3.52
+https://lichess.org/qJZlW6a6,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1717,1721,91,91,84,0,0,3.93
+https://lichess.org/SbFlAk35,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1768,1765,72,72,65,0,0,4.73
+https://lichess.org/FNkgUZo2,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1692,1696,38,38,34,0,0,2.74
+https://lichess.org/AGAav8SC,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1708,1705,108,108,104,0,0,5.51
+https://lichess.org/QUI6968C,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1563,1571,36,36,36,0,0,3.05
+https://lichess.org/jVIxhpl1,Rated Blitz game,1661,1597,101,101,81,0,0,3.79
+https://lichess.org/9BRbBjRu,Rated Blitz game,1563,1533,41,41,40,0,0,3.05
+https://lichess.org/GzhQ4YqW,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1580,1604,117,117,106,0,0,5.73
+https://lichess.org/6vmExTqB,Rated Blitz game,1873,1876,105,105,98,0,0,3.2
+https://lichess.org/vnCuNfA5,Rated Blitz game,1846,1864,70,70,68,0,0,5.28
+https://lichess.org/PwOz6wvA,Rated Blitz game,1724,1642,36,36,36,0,0,2.59
+https://lichess.org/NdBAQRGU,Rated Blitz game,1916,1891,77,77,76,0,0,5.03
+https://lichess.org/aFJfPwUe,Rated Blitz game,1842,1763,63,63,59,0,0,4.16
+https://lichess.org/ol3lrov3,Rated Bullet game,1807,1813,55,55,51,0,0,2.93
+https://lichess.org/U6RDcOdm,Rated Blitz game,1709,1685,109,109,99,0,0,4.54
+https://lichess.org/H1hFcUJq,Rated Bullet game,1753,1757,61,61,56,0,0,2.41
+https://lichess.org/Hy7ZrgAU,Rated Blitz game,2481,2599,140,140,107,0,0,6.52
+https://lichess.org/DBfWqoKa,Rated Bullet game,2135,2098,81,81,79,0,0,5.1
+https://lichess.org/QOrbamuM,Rated Bullet game,1791,1783,45,45,43,0,0,5.59
+https://lichess.org/XZge07hn,Rated Blitz game,1845,1848,95,95,91,0,0,4.43
+https://lichess.org/zeATwLnn,Rated Blitz game,1807,1843,63,63,62,0,0,3.67
+https://lichess.org/eLlcmBKw,Rated Blitz game,1756,1755,60,60,58,0,0,3.34
+https://lichess.org/MhyVcSFz,Rated Blitz game,1549,1512,55,55,54,0,0,3.7
+https://lichess.org/X7dS2Cje,Rated Blitz game,1729,1695,36,36,36,0,0,2.54
+https://lichess.org/Enze1Qsa,Rated Blitz game,2038,2084,101,101,87,0,0,7.84
+https://lichess.org/EJ0bR0x0,Rated Bullet game,2156,2116,22,22,21,0,0,1.32
+https://lichess.org/TA32Kh0V,Rated Blitz game,1632,1641,39,39,38,0,0,4.65
+https://lichess.org/uS2z1FRe,Rated Bullet game,1862,1885,44,44,44,0,0,2.84
+https://lichess.org/obcYTQpF,Rated Blitz game,1937,1934,57,57,56,0,0,4.4
+https://lichess.org/mXf9jz2U,Rated Bullet game,1806,1816,32,32,31,0,0,1.77
+https://lichess.org/qg5vuv1r,Rated Bullet game,1825,1835,50,50,50,0,0,3.1
+https://lichess.org/iuq2fU3z,Rated Bullet game,1708,1768,100,100,93,0,0,5.0
+https://lichess.org/njYtQgGU,Rated Bullet game,1602,1675,142,142,130,0,0,5.12
+https://lichess.org/I4oCdWvd,Rated Blitz game,2566,2437,55,55,49,0,0,3.18
+https://lichess.org/COrQ9h3w,Rated Blitz game,1555,1577,20,20,19,0,0,1.3
+https://lichess.org/xRElaHO2,Rated Blitz game,2312,2398,51,51,50,0,0,5.44
+https://lichess.org/tWXMMW4n,Rated Blitz game,1622,1648,45,45,43,0,0,2.9
+https://lichess.org/nDGeVAsr,Rated Blitz game,1657,1610,41,41,39,0,0,2.54
+https://lichess.org/cst3ww0m,Rated Blitz game,1837,1866,112,112,107,0,0,5.52
+https://lichess.org/f69qjEqu,Rated Blitz game,2060,2149,47,47,45,0,0,3.66
+https://lichess.org/Z6ijqFwF,Rated UltraBullet game,1835,1851,55,55,42,0,0,2.87
+https://lichess.org/61KJ1OCb,Rated Rapid game,1854,1816,52,52,49,0,0,2.95
+https://lichess.org/dl5bGae5,Rated Blitz game,1893,1909,38,38,35,0,0,5.25
+https://lichess.org/o4FGLyiS,Rated Bullet game,2260,2106,93,93,88,0,0,4.27
+https://lichess.org/h4VCzxiU,Rated Rapid game,2008,2081,27,27,27,0,0,1.7
+https://lichess.org/OT8wOVKE,Rated Bullet game,2544,2474,128,128,114,0,0,5.13
+https://lichess.org/xa9bMx4Z,Rated Blitz game,1661,1620,33,33,32,0,0,2.68
+https://lichess.org/yCjGCJBk,Rated Rapid game,1530,1564,79,79,73,0,0,4.89
+https://lichess.org/nasfVbLd,Rated Blitz game,1726,1687,31,31,31,0,0,2.55
+https://lichess.org/PXnEiNW4,Rated Blitz game,1753,1780,114,114,102,0,0,4.58
+https://lichess.org/IL8Q76nG,Rated Blitz game,1672,1672,63,63,62,0,0,4.12
+https://lichess.org/oOMykqdz,Rated Blitz game,1921,2013,97,97,93,0,0,6.2
+https://lichess.org/tUochOjQ,Rated Blitz game,1558,1521,50,50,48,0,0,3.82
+https://lichess.org/QJ6nQKdh,Rated Rapid game,1708,1858,146,146,140,0,0,4.76
+https://lichess.org/s3hj9V9M,Rated Bullet game,2077,2145,57,57,48,0,0,2.99
+https://lichess.org/7rsMbjSJ,Rated Blitz game,1834,1790,152,152,133,0,0,6.79
+https://lichess.org/rn6y53yX,Rated Bullet game,1795,1864,57,57,55,0,0,3.13
+https://lichess.org/hEUzb2p6,Rated Bullet game,1601,1648,34,34,32,0,0,2.28
+https://lichess.org/EuGx1HR6,Rated Rapid game,2031,1924,103,103,98,0,0,6.85
+https://lichess.org/MgMvTMu2,Rated Bullet game,2254,2278,74,74,71,0,0,4.79
+https://lichess.org/C4IROr8t,Rated Blitz game,1578,1568,33,33,33,0,0,1.85
+https://lichess.org/2N3QRxAx,Rated Blitz game,2189,2161,20,20,18,0,0,1.02
+https://lichess.org/qw1sLBZ8,Rated Bullet game,2035,1996,85,85,78,0,0,7.43
+https://lichess.org/cl89G3MS,Rated Blitz game,2098,2019,59,59,57,0,0,4.46
+https://lichess.org/sjA2HUZl,Rated Blitz game,1643,1653,45,45,43,0,0,3.81
+https://lichess.org/dIanluGx,Rated Bullet game,2111,2092,81,81,76,0,0,8.08
+https://lichess.org/fgcSuDjr,Rated Blitz game,1756,1755,81,81,76,0,0,4.8
+https://lichess.org/wSHBmj2E,Rated Blitz game,1621,1595,111,111,105,0,0,5.35
+https://lichess.org/j23EEG9Y,Rated Blitz game,1781,1781,90,90,86,0,0,7.87
+https://lichess.org/VnlVG23b,Rated Blitz game,1893,1881,51,51,49,0,0,6.0
+https://lichess.org/XhCGq1JN,Rated Blitz game,1792,1787,57,57,56,0,0,4.89
+https://lichess.org/SBF8TqqA,Rated Bullet game,1955,1908,35,35,29,0,0,1.54
+https://lichess.org/CrkzXLNT,Rated Blitz game,1671,1692,42,42,41,0,0,3.14
+https://lichess.org/OYHqIgm7,Rated Blitz game,1991,1951,74,74,65,0,0,4.21
+https://lichess.org/yFNtem7f,Rated Blitz game,2058,2082,38,38,36,0,0,2.56
+https://lichess.org/pDfgvCFy,Rated Rapid tournament https://lichess.org/tournament/iDgxhSNx,1992,1614,53,53,51,0,0,2.51
+https://lichess.org/vKQyHw5W,Rated Blitz game,1706,1749,81,81,74,0,0,6.16
+https://lichess.org/KCqys3yB,Rated Blitz game,1915,1900,79,79,75,0,0,7.97
+https://lichess.org/1HBPWBIm,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,2141,2250,84,84,83,0,0,2.79
+https://lichess.org/DKFeOfYF,Rated Rapid tournament https://lichess.org/tournament/8C2qv5Tl,2149,3146,69,69,66,0,0,4.85
+https://lichess.org/0UScyGje,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,1969,2093,51,51,51,0,0,3.95
+https://lichess.org/hRmwZhyh,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,1959,1847,52,52,49,0,0,3.54
+https://lichess.org/xsRzkwZT,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,2451,2549,159,159,151,0,0,6.52
+https://lichess.org/ZkyYomaM,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,2171,2045,45,45,43,0,0,5.5
+https://lichess.org/XDPqthgp,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,1823,1750,81,81,78,0,0,3.68
+https://lichess.org/mYOsXqBZ,Rated Bullet game,2190,2224,44,44,42,0,0,2.47
+https://lichess.org/2yJZnTb2,Rated Blitz tournament https://lichess.org/tournament/SYGa4EQG,1820,1884,73,73,66,0,0,3.47
+https://lichess.org/sBS4TmdU,Rated Blitz game,1740,1759,16,16,16,0,0,0.8
+https://lichess.org/IGQpxqwE,Rated Bullet game,2042,2020,71,71,67,0,0,4.28
+https://lichess.org/tLh31vAa,Rated Blitz game,1776,1809,61,61,57,0,0,4.11
+https://lichess.org/AZTKd46S,Rated Blitz game,1835,1940,69,69,63,0,0,4.7
+https://lichess.org/4Uqjy9Qr,Rated Blitz game,1863,2004,39,39,37,0,0,2.24
+https://lichess.org/G9YePLeE,Rated Rapid tournament https://lichess.org/tournament/oDYWaJzI,1544,1500,75,75,67,0,0,7.68
+https://lichess.org/ZehUreu0,Rated Blitz game,1665,1562,53,53,53,0,0,4.02
+https://lichess.org/OdcWpPcZ,Rated Bullet game,2063,2060,52,52,50,0,0,3.21
+https://lichess.org/1l1xUtFb,Rated Bullet game,1870,1856,55,55,52,0,0,3.77
+https://lichess.org/vc1UM6rg,Rated Bullet game,1689,1632,110,110,107,0,0,5.81
+https://lichess.org/4iBMFHiy,Rated Bullet game,1715,1726,63,63,61,0,0,7.45
+https://lichess.org/c8eEGD9T,Rated Blitz game,1679,1899,112,112,102,0,0,11.4
+https://lichess.org/aN13r1MG,Rated Blitz game,1572,1562,37,37,36,0,0,2.37
+https://lichess.org/87cVjPfV,Rated Blitz game,2240,2227,55,55,54,0,0,3.81
+https://lichess.org/GHElf6sl,Rated Blitz game,1897,1929,104,104,96,0,0,9.23
+https://lichess.org/GIWycS9E,Rated Blitz game,1947,1964,102,102,90,0,0,7.58
+https://lichess.org/ZIcc4RlD,Rated Blitz game,1811,1816,71,71,67,0,0,7.63
+https://lichess.org/2nVI7Y5A,Rated Blitz game,1892,1847,74,74,71,0,0,5.02
+https://lichess.org/MOddmNkD,Rated Blitz game,1666,1673,65,65,57,0,0,5.85
+https://lichess.org/rohJvHhH,Rated Blitz game,1943,1903,99,99,96,0,0,5.02
+https://lichess.org/uBSdsIOU,Rated Blitz game,2201,2176,99,99,92,0,0,5.99
+https://lichess.org/fpOu5BsZ,Rated Blitz game,1637,1639,120,120,106,0,0,3.53
+https://lichess.org/l1k3Wbw3,Rated Blitz game,1690,1691,58,58,58,0,0,2.92
+https://lichess.org/gBjVH6vE,Rated Rapid game,1906,1917,19,19,18,0,0,1.19
+https://lichess.org/Ug2kjwua,Rated Blitz game,1697,1692,52,52,47,0,0,6.17
+https://lichess.org/umLaag6Z,Rated Blitz game,1749,1766,62,62,54,0,0,3.58
+https://lichess.org/nRnIk0Df,Rated Rapid game,1840,1869,35,35,33,0,0,1.83
+https://lichess.org/YGQUJjsu,Rated Blitz game,2174,2219,158,158,139,1,0,9.11
+https://lichess.org/UsjErtPQ,Rated Rapid game,1759,1728,56,56,51,0,0,3.39
+https://lichess.org/VDSm05tj,Rated Rapid game,1788,1772,47,47,45,0,0,2.69
+https://lichess.org/W4pgxcky,Rated Rapid game,1519,1574,64,64,61,0,0,3.57
+https://lichess.org/0R9O0TEH,Rated Rapid game,1597,1695,140,140,124,0,0,3.74
+https://lichess.org/3GVfyyUM,Rated Blitz game,1594,1796,65,65,61,0,0,4.22
+https://lichess.org/vdLj7xrT,Rated Bullet game,1583,1538,68,68,62,0,0,3.17
+https://lichess.org/L9CvDCtR,Rated Bullet game,1650,1584,51,51,48,0,0,3.96
+https://lichess.org/gXP76zLO,Rated Blitz game,1710,1730,112,112,100,0,0,5.68
+https://lichess.org/TD1DVwUE,Rated Bullet game,1746,1761,45,45,43,0,0,5.01
+https://lichess.org/EIq58aov,Rated Bullet game,1710,1711,79,79,77,0,0,2.98
+https://lichess.org/GdwFHJYt,Rated Bullet game,1924,1964,54,54,53,0,0,5.18
+https://lichess.org/o89bM4oa,Rated Bullet game,2117,2077,59,59,52,0,0,4.11
+https://lichess.org/hohvJJKg,Rated Bullet game,2134,2139,58,58,55,0,0,2.98
+https://lichess.org/yT98xK27,Rated Bullet game,1685,1675,68,68,67,0,0,4.83
+https://lichess.org/eU82UdOG,Rated Bullet game,1729,1728,49,49,49,0,0,2.93
+https://lichess.org/VUcsdfKY,Rated Bullet game,1780,1765,58,58,56,0,0,3.63
+https://lichess.org/wES4BaTm,Rated Bullet game,2331,2407,105,105,88,0,0,5.86
+https://lichess.org/D08hnxRk,Rated Rapid game,1624,1593,91,91,73,0,0,4.66
+https://lichess.org/k3vxaHpg,Rated Rapid game,1826,1792,123,123,120,0,0,5.63
+https://lichess.org/9GL9WUYs,Rated Rapid game,2116,2009,45,45,44,0,0,2.34
+https://lichess.org/J6Yk2lmF,Rated Rapid game,1864,1834,34,34,33,0,0,3.98
+https://lichess.org/ovmpi4aO,Rated Rapid game,1922,1940,53,53,53,0,0,3.61
+https://lichess.org/ui8G1FMD,Rated Rapid game,1777,1776,77,77,75,0,0,4.75
+https://lichess.org/fgnoCZDi,Rated Rapid game,1686,1693,98,98,83,0,0,4.24
+https://lichess.org/GesAxflC,Rated Rapid game,1868,1877,64,64,56,0,0,4.1
+https://lichess.org/x3XwQuFI,Rated Bullet game,1808,1808,66,66,63,0,0,4.91
+https://lichess.org/XVAE5Dsi,Rated Bullet game,1688,1710,98,98,95,0,0,3.97
+https://lichess.org/n4Ve6d3P,Rated Bullet game,1814,1847,98,98,97,0,0,4.6
+https://lichess.org/e7HBYwn9,Rated Rapid game,1564,1547,99,99,90,0,0,3.24
+https://lichess.org/baoQdtst,Rated Rapid game,1792,1779,75,75,73,0,0,4.46
+https://lichess.org/zUk0hKIK,Rated Blitz game,1668,1733,71,71,68,0,0,7.36
+https://lichess.org/XMyqQsSl,Rated Bullet game,1627,1509,34,34,32,0,0,2.93
+https://lichess.org/FHMQF1ox,Rated Bullet game,1672,1700,36,36,32,0,0,1.84
+https://lichess.org/duoaXoVr,Rated Bullet game,1572,1602,72,72,69,0,0,5.77
+https://lichess.org/WI0gufKY,Rated Bullet game,2016,2012,78,78,68,0,0,3.35
+https://lichess.org/HTpGHZ4h,Rated Bullet game,2168,2118,101,101,95,0,0,7.53
+https://lichess.org/zXephSpi,Rated Bullet game,2259,2201,29,29,28,0,0,1.47
+https://lichess.org/OUA1bTeZ,Rated Bullet game,1707,1736,42,42,32,0,0,4.94
+https://lichess.org/1zCTpaOJ,Rated Bullet game,1630,1645,38,38,37,0,0,2.55
+https://lichess.org/mEBE8X5s,Rated Bullet game,1763,1836,74,74,64,0,0,5.27
+https://lichess.org/m5yfPCZe,Rated Bullet game,1987,2002,58,58,52,0,0,3.92
+https://lichess.org/l9cIFgQs,Rated Blitz game,1727,1687,30,30,30,0,0,1.97
+https://lichess.org/UHhHmNz4,Rated Bullet game,2042,2076,79,79,78,0,0,4.97
+https://lichess.org/kYjMBC3d,Rated Bullet game,1817,1814,57,57,55,0,0,2.96
+https://lichess.org/B4l5Cz2o,Rated Blitz game,2048,2081,62,62,56,0,0,3.42
+https://lichess.org/D6mmr1NF,Rated Blitz game,1571,1631,77,77,75,0,0,3.42
+https://lichess.org/i2hGblx3,Rated Blitz game,1568,1562,15,15,15,0,0,0.75
+https://lichess.org/JzTb410G,Rated Blitz game,1819,1783,73,73,66,0,0,3.5
+https://lichess.org/dl5maI8S,Rated Bullet game,2572,2555,43,43,40,0,0,2.26
+https://lichess.org/jytNI487,Rated Blitz game,1737,1776,44,44,43,0,0,3.66
+https://lichess.org/tKOY8Oi0,Rated Blitz game,1875,1978,73,73,68,0,0,3.94
+https://lichess.org/h7RmwD2d,Rated Blitz game,1676,1643,54,54,53,0,0,3.43
+https://lichess.org/vvDpyfWV,Rated Blitz game,1887,1970,52,52,48,0,0,2.79
+https://lichess.org/CBWf1Bew,Rated Blitz game,1976,1983,63,63,62,0,0,4.11
+https://lichess.org/tkOE9FBN,Rated Bullet game,2118,2083,39,39,39,0,0,2.3
+https://lichess.org/5zRkx9Bt,Rated Blitz game,1501,1512,66,66,62,0,0,4.77
+https://lichess.org/XzLwW5Ei,Rated Bullet game,2259,2153,41,41,41,0,0,2.57
+https://lichess.org/KJOpT6aO,Rated Bullet game,1951,1896,121,121,114,0,0,6.48
+https://lichess.org/A8167SdY,Rated Bullet game,1646,1645,62,62,59,0,0,2.77
+https://lichess.org/nVo0riea,Rated Bullet game,1702,1658,82,82,77,0,0,3.59
+https://lichess.org/MN2I9qdy,Rated Bullet game,2369,2260,114,114,102,0,0,25.21
+https://lichess.org/Bducgjzd,Rated Rapid game,1591,1571,75,75,74,0,0,3.51
+https://lichess.org/sfLqniZ7,Rated Rapid game,1715,1723,62,62,61,0,0,3.8
+https://lichess.org/E3dx6nyo,Rated Bullet game,1634,1594,92,92,91,0,0,5.55
+https://lichess.org/OGSb8wMC,Rated Bullet game,2253,2129,61,61,56,0,0,4.36
+https://lichess.org/kRrs9atx,Rated Rapid game,1647,1516,39,39,38,0,0,2.18
+https://lichess.org/hTL9qYIF,Rated Rapid game,1626,1623,39,39,38,0,0,1.85
+https://lichess.org/BctnF4de,Rated Rapid game,1775,1729,26,26,26,0,0,1.61
+https://lichess.org/VoWHNgGz,Rated Rapid game,1855,1818,60,60,59,0,0,3.3
+https://lichess.org/oNx1D01h,Rated Rapid game,2033,1891,61,61,48,0,0,3.06
+https://lichess.org/VuU5BFgJ,Rated Bullet game,2241,2332,54,54,52,0,0,3.27
+https://lichess.org/SWdaaY0h,Rated UltraBullet game,1700,1727,69,69,67,0,0,3.76
+https://lichess.org/68wHDRrj,Rated Bullet game,1560,1545,54,54,50,0,0,3.16
+https://lichess.org/JgncYury,Rated Bullet game,2303,2288,114,114,102,1,0,14.2
+https://lichess.org/r8kLRwIi,Rated Rapid game,1895,1873,212,212,185,0,0,6.69
+https://lichess.org/cZMGL4Wd,Rated Blitz game,1858,1861,32,32,27,0,0,2.09
+https://lichess.org/PyIY1OaS,Rated Bullet game,1726,1774,64,64,56,0,0,3.08
+https://lichess.org/wFbZkAeO,Rated Bullet game,1668,1721,69,69,66,0,0,6.47
+https://lichess.org/nyKfjLNf,Rated Bullet game,1923,1858,55,55,54,0,0,4.24
+https://lichess.org/6u3Mallh,Rated Blitz game,1572,1611,27,27,26,0,0,2.04
+https://lichess.org/nzvnlom8,Rated Blitz game,1770,1766,84,84,75,0,0,4.71
+https://lichess.org/U2fEaVqt,Rated Blitz game,1855,1919,73,73,72,0,0,5.36
+https://lichess.org/XtRqQDuE,Rated Blitz game,1808,1784,64,64,61,0,0,6.24
+https://lichess.org/33pOw05c,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2172,2209,43,43,42,0,0,4.4
+https://lichess.org/w9QnGV32,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2303,2388,107,107,99,0,0,5.86
+https://lichess.org/FGukrMox,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2283,2229,154,154,149,0,0,6.95
+https://lichess.org/d5VF2Y48,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2116,2127,104,104,98,1,0,5.55
+https://lichess.org/U5bPysXb,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2064,2065,56,56,53,0,0,3.6
+https://lichess.org/0D2okrot,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2398,2565,106,106,100,0,0,9.33
+https://lichess.org/4vJhFeNs,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2064,2052,74,74,74,0,0,5.02
+https://lichess.org/Dx94fUKN,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2110,2108,73,73,71,0,0,7.42
+https://lichess.org/usmxN3fF,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2028,2032,92,92,87,0,0,6.2
+https://lichess.org/cazx9t5S,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1979,1984,96,96,94,0,0,5.86
+https://lichess.org/vhVX9BhW,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1972,1959,51,51,48,0,0,3.61
+https://lichess.org/ap5hWVxC,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1742,1724,42,42,39,0,0,3.2
+https://lichess.org/QviEasgS,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2005,1989,78,78,72,0,0,8.38
+https://lichess.org/m3XkZPDT,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1777,1776,61,61,57,0,0,4.7
+https://lichess.org/4EBowywS,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1702,1723,70,70,64,0,0,3.23
+https://lichess.org/g0pCY3iO,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1812,1931,88,88,78,0,0,10.58
+https://lichess.org/G2N2uH3n,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1570,1607,78,78,64,0,0,4.47
+https://lichess.org/bqJysDF6,Rated UltraBullet game,2022,2189,33,33,32,0,0,2.12
+https://lichess.org/NI4af2jS,Rated Rapid game,1892,1823,121,121,109,0,0,7.56
+https://lichess.org/Ju6PCbLU,Rated Blitz game,2006,1908,110,110,105,0,0,5.51
+https://lichess.org/pCnY4EXx,Rated Rapid game,1601,1604,69,69,66,0,0,3.61
+https://lichess.org/jmlrCQby,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1550,1548,119,119,109,0,0,8.56
+https://lichess.org/dWxPHeYb,Rated Bullet game,1769,1744,70,70,67,0,0,5.0
+https://lichess.org/Tb8wH7Tv,Rated Bullet game,1680,1750,68,68,61,0,0,2.56
+https://lichess.org/8WRJjWwg,Rated Bullet game,1955,1929,99,99,88,0,0,2.91
+https://lichess.org/eig0WH4i,Rated Bullet game,1972,2001,84,84,82,0,0,7.59
+https://lichess.org/0waUUu18,Rated Bullet game,1573,1630,70,70,68,0,0,3.83
+https://lichess.org/Rl0nWVND,Rated Bullet game,2094,2105,56,56,56,0,0,4.15
+https://lichess.org/DH2nJB9r,Rated Bullet game,1823,1879,34,34,32,0,0,1.98
+https://lichess.org/26RuFDtO,Rated Bullet game,2359,2264,48,48,45,0,0,3.6
+https://lichess.org/5wXBM1Kq,Rated Bullet game,1888,1895,37,37,36,0,0,2.31
+https://lichess.org/3tWlzyV5,Rated Bullet game,1651,1659,67,67,67,0,0,6.83
+https://lichess.org/kngR5tNe,Rated Bullet game,2217,2192,75,75,74,0,0,4.94
+https://lichess.org/OHwu4xLx,Rated Blitz game,1931,1871,125,125,123,0,0,4.7
+https://lichess.org/zNsQaqY4,Rated Blitz game,1864,1894,55,55,49,0,0,4.23
+https://lichess.org/Yhn3sDp9,Rated Blitz game,1813,1819,95,95,90,0,0,4.77
+https://lichess.org/A0q9p3uV,Rated Blitz game,2046,2046,47,47,45,0,0,5.54
+https://lichess.org/NjcJPJcv,Rated Blitz game,1636,1665,52,52,48,0,0,2.85
+https://lichess.org/wHmRK1Am,Rated Blitz game,2205,2197,43,43,38,0,0,2.95
+https://lichess.org/BsIEmV9Y,Rated Blitz game,2145,2172,62,62,56,0,0,6.63
+https://lichess.org/CF375IDS,Rated Blitz game,2002,2018,54,54,50,0,0,3.55
+https://lichess.org/WBnKk4vw,Rated Blitz game,1634,1587,77,77,68,0,0,3.33
+https://lichess.org/OfQ3H8Lk,Rated Blitz game,1617,1621,57,57,52,0,0,4.25
+https://lichess.org/ZZKz7UoJ,Rated Blitz game,1534,1501,108,108,99,0,0,5.88
+https://lichess.org/ZqDNf2qC,Rated Blitz game,2214,2260,40,40,40,0,0,2.69
+https://lichess.org/9J0rrKgC,Rated Bullet game,1987,1976,20,20,15,0,0,2.08
+https://lichess.org/zmIj9563,Rated Blitz game,2146,2008,61,61,56,0,0,3.83
+https://lichess.org/oD3Emu1d,Rated Blitz game,1874,1852,103,103,93,0,0,4.73
+https://lichess.org/WPJwLpJX,Rated Blitz game,1866,1858,66,66,66,0,0,6.3
+https://lichess.org/zj2hs1tB,Rated Blitz game,2168,2039,81,81,76,0,0,4.32
+https://lichess.org/WNkkMaEp,Rated Blitz game,1887,1878,53,53,53,0,0,4.22
+https://lichess.org/MKaToMn3,Rated Blitz game,1633,1616,46,46,44,0,0,2.84
+https://lichess.org/N0byUTZE,Rated Blitz game,2026,1927,136,136,125,0,0,5.98
+https://lichess.org/tLBV53YZ,Rated Blitz game,2075,2160,40,40,38,0,0,2.75
+https://lichess.org/8Z2LQ8m8,Rated Blitz game,1989,2044,35,35,35,0,0,2.27
+https://lichess.org/vVX2VUf5,Rated Blitz game,1786,1740,48,48,46,0,0,6.17
+https://lichess.org/pCoTDIM4,Rated Rapid game,1626,1669,158,158,146,0,0,5.23
+https://lichess.org/rB17O3BX,Rated Bullet game,1736,1796,115,115,104,0,0,5.11
+https://lichess.org/Egrn9VlG,Rated Blitz game,2057,2009,65,65,59,0,0,7.91
+https://lichess.org/UQHNRzPx,Rated Blitz game,1549,1545,88,88,78,1,0,11.78
+https://lichess.org/XZMNrDX9,Rated Rapid game,1795,1760,24,24,22,0,0,1.65
+https://lichess.org/RivKEg1h,Rated Rapid game,1657,1631,106,106,99,0,0,4.08
+https://lichess.org/zYarl1z8,Rated Rapid game,2043,2045,136,136,120,0,0,8.9
+https://lichess.org/OiPKFBYg,Rated Rapid game,2399,2312,127,127,121,0,0,6.83
+https://lichess.org/8ogXq3Uo,Rated Rapid game,1575,1575,71,71,70,0,0,6.02
+https://lichess.org/RWYhAPeR,Rated Rapid game,2114,2113,95,95,85,0,0,6.43
+https://lichess.org/PiQ94YbU,Rated Rapid game,1848,1813,132,132,116,0,0,12.05
+https://lichess.org/99jh7xRd,Rated Bullet game,2008,2013,35,35,34,0,0,2.84
+https://lichess.org/4TovM7gF,Rated Rapid game,1688,1725,92,92,85,0,0,8.74
+https://lichess.org/okLL1DPe,Rated Bullet game,2231,2247,110,110,109,0,0,7.23
+https://lichess.org/Vwwl3rYL,Rated Bullet game,2081,2093,41,41,41,0,0,2.85
+https://lichess.org/ZkTvFVVc,Rated Bullet game,1999,2007,48,48,46,0,0,2.81
+https://lichess.org/DcCqbkdD,Rated Rapid game,1759,1725,88,88,79,0,0,11.86
+https://lichess.org/i1VasaCa,Rated Bullet game,2016,2048,61,61,54,0,0,3.29
+https://lichess.org/azJmRBrK,Rated Bullet game,2049,2071,73,73,69,0,0,6.2
+https://lichess.org/asQ1RzRg,Rated Bullet game,1528,1512,72,72,59,0,0,3.68
+https://lichess.org/jy5HqrO0,Rated Bullet game,1922,1919,46,46,40,0,0,4.73
+https://lichess.org/BdSH2OeF,Rated Bullet game,2138,2137,54,54,53,0,0,4.44
+https://lichess.org/CVMLCpR0,Rated Bullet game,1602,1592,36,36,35,0,0,2.89
+https://lichess.org/Ul69rpW2,Rated Bullet game,1691,1654,65,65,63,0,0,3.5
+https://lichess.org/voSU9QUu,Rated Bullet game,2499,2402,109,109,99,0,0,4.15
+https://lichess.org/ucJKIlYP,Rated Bullet game,2181,2197,57,57,55,0,0,4.29
+https://lichess.org/lNtnUWtb,Rated Bullet game,1793,1853,56,56,55,0,0,4.49
+https://lichess.org/LnNbqiAU,Rated Blitz game,2830,3058,71,71,69,0,0,4.5
+https://lichess.org/uwd0NaLy,Rated Blitz game,2274,2210,121,121,99,0,0,4.79
+https://lichess.org/Wqvp7XZY,Rated Bullet game,2108,2105,89,89,83,0,0,7.69
+https://lichess.org/EhEQsHeD,Rated Blitz game,1743,1730,60,60,59,0,0,3.14
+https://lichess.org/mi9DhJl4,Rated Blitz game,1685,1727,39,39,39,0,0,2.84
+https://lichess.org/zpALOjtb,Rated Blitz game,1980,1975,49,49,45,0,0,3.86
+https://lichess.org/YyeUmKzN,Rated Blitz game,1500,1667,44,44,43,0,0,2.56
+https://lichess.org/eLtqQ6rF,Rated Blitz game,1893,1935,72,72,62,0,0,5.49
+https://lichess.org/wZJhz71e,Rated Bullet game,2824,2821,114,114,107,0,0,11.16
+https://lichess.org/vDqhO44f,Classical swiss https://lichess.org/swiss/Pn8GYtku,1878,1627,136,136,126,0,0,4.1
+https://lichess.org/PMgJPF5H,Classical swiss https://lichess.org/swiss/Pn8GYtku,1815,2100,36,36,36,0,0,3.45
+https://lichess.org/YT423pKp,Rated Blitz game,2479,2548,100,100,95,0,0,5.83
+https://lichess.org/zw13AbgZ,Classical swiss https://lichess.org/swiss/Pn8GYtku,1687,1931,40,40,40,0,0,5.44
+https://lichess.org/pbyVSTbu,Classical swiss https://lichess.org/swiss/Pn8GYtku,2252,1830,28,28,26,0,0,1.72
+https://lichess.org/StsvU6Hv,Rated Rapid game,2184,2225,132,132,117,0,0,6.27
+https://lichess.org/5h75qXUm,Classical swiss https://lichess.org/swiss/Pn8GYtku,1988,1772,108,108,103,0,0,5.47
+https://lichess.org/8xLyDaZa,Rapid swiss https://lichess.org/swiss/hOy2HFad,1922,1664,57,57,55,0,0,2.7
+https://lichess.org/Uv9z5GhF,Rapid swiss https://lichess.org/swiss/hOy2HFad,1681,2030,94,94,87,0,0,4.2
+https://lichess.org/aiVaPuis,Rapid swiss https://lichess.org/swiss/hOy2HFad,1805,2159,88,88,81,0,0,4.37
+https://lichess.org/VdROuC7X,Rapid swiss https://lichess.org/swiss/hOy2HFad,1863,2260,41,41,39,0,0,2.11
+https://lichess.org/QwtwVqbl,Rapid swiss https://lichess.org/swiss/hOy2HFad,2167,1856,71,71,68,0,0,4.13
+https://lichess.org/6p7jhznh,Rapid swiss https://lichess.org/swiss/hOy2HFad,1632,1917,124,124,118,0,0,6.02
+https://lichess.org/2dMY8YdJ,Rapid swiss https://lichess.org/swiss/hOy2HFad,2341,1912,31,31,29,0,0,3.76
+https://lichess.org/Q4n2Tpg2,Rated Blitz game,1844,1855,46,46,45,0,0,5.0
+https://lichess.org/vvNcOBra,Rated Blitz game,1936,1956,20,20,20,0,0,1.49
+https://lichess.org/nBUldMAh,Rapid swiss https://lichess.org/swiss/hOy2HFad,2061,1755,97,97,96,0,0,12.06
+https://lichess.org/lAVBU1eP,Blitz swiss https://lichess.org/swiss/EVmIHnGa,2087,1734,101,101,97,0,0,8.3
+https://lichess.org/55xPwrTF,Rated Blitz game,1834,1816,103,103,95,0,0,7.76
+https://lichess.org/epJrSkqr,Rated Blitz game,1687,1742,78,78,75,0,0,6.05
+https://lichess.org/HA9ZFguR,Rated Blitz game,1766,1843,44,44,37,0,0,2.06
+https://lichess.org/MfFPi9K8,Rated Blitz game,1932,1916,66,66,63,0,0,4.58
+https://lichess.org/IjBA3YSF,Rated Blitz game,1528,1572,50,50,44,0,0,2.42
+https://lichess.org/nM2mgtk0,Rated Blitz game,2142,2161,99,99,89,0,0,3.98
+https://lichess.org/SyPVYGRw,Rated Blitz game,1886,1972,132,132,117,0,0,12.8
+https://lichess.org/qKYwZaPx,Rated Blitz game,1582,1579,130,130,110,0,0,5.37
+https://lichess.org/1tEHPfJf,Rated Bullet game,2185,2218,123,123,117,0,0,3.86
+https://lichess.org/dPaYKycb,Rated Blitz game,2200,2337,98,98,95,0,0,6.59
+https://lichess.org/I20f8sxO,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,2270,2431,104,104,101,0,0,4.69
+https://lichess.org/xA95XwZ1,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1793,1827,88,88,80,0,0,4.85
+https://lichess.org/CtXqGnqw,Rated Blitz game,1605,1608,122,122,105,0,0,8.27
+https://lichess.org/lAvFnhOp,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,2212,2230,93,93,82,0,0,6.71
+https://lichess.org/0Cd5ulQ8,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1918,1910,56,56,54,0,0,4.26
+https://lichess.org/VZshjJGX,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,2049,2127,44,44,42,0,0,6.31
+https://lichess.org/f5fVMOnc,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1702,1725,134,134,126,0,0,3.42
+https://lichess.org/2HrmUuT3,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1811,1865,58,58,56,0,0,4.69
+https://lichess.org/cEHl6j8T,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1518,1671,106,106,102,0,0,5.63
+https://lichess.org/OFzMhM76,Rated Bullet game,1930,1908,59,59,56,0,0,3.68
+https://lichess.org/bllVCeMX,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1682,1680,80,80,73,0,0,6.37
+https://lichess.org/Zr5snVOO,Rated Bullet game,2318,2334,53,53,51,0,0,5.15
+https://lichess.org/Uf3kXCx8,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1963,1938,163,163,155,1,0,11.31
+https://lichess.org/r56Bld5Q,Rated Bullet game,1949,1946,17,17,16,0,0,0.68
+https://lichess.org/dDh3Yyj3,Rated Bullet game,1653,1676,57,57,54,0,0,3.16
+https://lichess.org/fMUXpcAg,Rated Bullet game,2398,2466,52,52,50,0,0,4.36
+https://lichess.org/Fkr4Z5bz,Rated Bullet game,1677,1684,24,24,24,0,0,2.36
+https://lichess.org/wZ2f5Uyg,Rated Bullet game,1694,1726,27,27,27,0,0,1.69
+https://lichess.org/x1i45S0l,Rated Bullet game,1567,1583,84,84,84,0,0,6.96
+https://lichess.org/1HyKFmi7,Rated Bullet game,2164,2164,79,79,74,0,0,5.16
+https://lichess.org/eHXWwrK1,Rated Blitz game,1704,1707,69,69,65,0,0,3.82
+https://lichess.org/GMlRo4JL,Rated Blitz game,2068,2043,68,68,64,0,0,3.41
+https://lichess.org/qWJwYRlh,Rated Blitz game,1564,1565,57,57,57,0,0,3.1
+https://lichess.org/eZGzKpHm,Rated Rapid game,1570,1526,62,62,60,0,0,3.72
+https://lichess.org/fKjrKQ3W,Rated Blitz game,2120,2105,77,77,67,0,0,3.75
+https://lichess.org/JuzBgX2i,Rated Blitz game,1915,1961,123,123,113,0,0,4.35
+https://lichess.org/1gE10I6k,Rated Blitz game,1584,1618,37,37,37,0,0,2.45
+https://lichess.org/I9pSUtfG,Rated Blitz game,1775,1777,53,53,52,0,0,3.33
+https://lichess.org/MXi2hkTp,Rated Blitz game,1824,1793,57,57,53,0,0,3.15
+https://lichess.org/e3T4yOyJ,Rated Blitz game,1999,1973,95,95,88,0,0,5.7
+https://lichess.org/0abYfwyg,Rated Blitz game,1529,1549,46,46,46,0,0,6.4
+https://lichess.org/Fxjw21hm,Rated Blitz game,1826,1827,78,78,76,0,0,7.75
+https://lichess.org/ADBdjVG5,Rated Blitz game,1633,1692,58,58,56,0,0,4.12
+https://lichess.org/20Ir2j0s,Rated Blitz game,1540,1537,36,36,35,0,0,2.28
+https://lichess.org/XT7fso9p,Rated Blitz game,1590,1611,48,48,47,0,0,3.28
+https://lichess.org/tNL2mnaB,Rated Blitz game,1874,1883,11,11,11,0,0,1.26
+https://lichess.org/uWreUGbC,Rated Blitz game,2087,2098,29,29,29,0,0,1.68
+https://lichess.org/19XWhwz1,Rated Blitz game,1886,1904,97,97,77,0,0,8.56
+https://lichess.org/UOZchhhH,Rated Rapid game,1769,1749,73,73,73,0,0,3.02
+https://lichess.org/GbK3RH7J,Rated Rapid game,1721,1732,57,57,49,0,0,3.48
+https://lichess.org/zI6bSKQb,Rated Rapid game,1599,1627,73,73,72,0,0,4.27
+https://lichess.org/F33wxJVs,Rated Rapid game,1940,1840,75,75,68,0,0,3.82
+https://lichess.org/EKxPcLSb,Rated Bullet game,2597,2564,29,29,27,0,0,1.57
+https://lichess.org/Cbam9Tm8,Rated Bullet game,1527,1508,48,48,43,0,0,2.16
+https://lichess.org/ALwPleMj,Rated Rapid game,1986,1996,51,51,51,0,0,5.01
+https://lichess.org/t7Pw7AvQ,Rated Bullet game,2180,2174,40,40,36,0,0,2.32
+https://lichess.org/cMpK6x30,Rated Bullet game,1796,1789,104,104,99,0,0,3.98
+https://lichess.org/eBy8ox2K,Rated Bullet game,2438,2412,123,123,115,0,0,5.64
+https://lichess.org/nn9TqmM7,Rated Bullet game,1947,2080,48,48,45,0,0,3.81
+https://lichess.org/F7B9fimk,Rated Bullet game,1886,1884,118,118,111,0,0,4.76
+https://lichess.org/HeZNGr5b,Rated Bullet game,1843,1879,51,51,48,0,0,7.03
+https://lichess.org/Qq3YwQgA,Rated Bullet game,1892,1904,79,79,75,0,0,3.97
+https://lichess.org/oAjbqjmD,Rated Bullet game,1755,1772,73,73,66,0,0,4.76
+https://lichess.org/kqKJvJas,Rated Bullet game,2252,2264,92,92,85,0,0,7.29
+https://lichess.org/5j5zOqK5,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,2132,2059,30,30,29,0,0,1.22
+https://lichess.org/zB7VBH8l,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,2551,2186,41,41,37,0,0,2.08
+https://lichess.org/eJJF7En9,Rated Blitz game,1555,1516,97,97,94,0,0,3.19
+https://lichess.org/UOARkiqW,Rated Bullet game,2778,2610,140,140,125,0,0,9.89
+https://lichess.org/l4zQ0ou6,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1943,2021,54,54,51,0,0,2.73
+https://lichess.org/rbYQCGFZ,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1631,1540,33,33,33,0,0,2.19
+https://lichess.org/VnwOiSkG,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1858,1878,42,42,42,0,0,2.69
+https://lichess.org/PeaJzLlC,Rated Bullet game,1762,1729,20,20,19,0,0,0.88
+https://lichess.org/kT8NyVsF,Rated Blitz tournament https://lichess.org/tournament/mf34jAyR,2048,1874,83,83,79,0,0,6.29
+https://lichess.org/w5w7wyXT,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1963,1926,76,76,70,0,0,7.06
+https://lichess.org/8WxJqBGs,Rated Bullet game,2234,2187,133,133,125,0,0,13.11
+https://lichess.org/unI1PTEf,Rated Bullet game,1932,1918,117,117,108,0,0,6.63
+https://lichess.org/eIU21L9p,Rated Bullet game,1704,1716,82,82,69,0,0,6.74
+https://lichess.org/SqlwuMBd,Rated Bullet game,1623,1641,60,60,60,0,0,3.85
+https://lichess.org/OoSFZ6wH,Rated Blitz tournament https://lichess.org/tournament/mf34jAyR,1613,2169,67,67,63,0,0,9.51
+https://lichess.org/tTw2hsxq,Rated Bullet game,1892,1895,54,54,51,0,0,3.87
+https://lichess.org/iS1U31VF,Rated Bullet game,2188,2084,67,67,63,0,0,3.28
+https://lichess.org/SUdH1O50,Rated Bullet game,1577,1592,70,70,70,0,0,3.72
+https://lichess.org/o72cEMoH,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,2227,2264,29,29,28,0,0,1.36
+https://lichess.org/WRi23qVE,Rated Blitz tournament https://lichess.org/tournament/SYGa4EQG,1948,1912,74,74,66,0,0,3.6
+https://lichess.org/vGhuPdhz,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,1639,1674,44,44,42,0,0,2.52
+https://lichess.org/Ey3xwccC,Rated Bullet game,1511,1576,80,80,76,1,0,12.01
+https://lichess.org/ZpMoLhOd,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1688,1691,87,87,83,0,0,4.95
+https://lichess.org/g46rbhyp,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1581,1588,63,63,62,0,0,4.24
+https://lichess.org/oeYAlEXq,Rated Bullet game,1682,1653,83,83,74,1,0,13.47
+https://lichess.org/8At5AL1o,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,1763,1856,55,55,53,0,0,7.79
+https://lichess.org/GJ5N80Sc,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,2096,2071,100,100,90,0,0,8.8
+https://lichess.org/8i4yOjQf,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1650,1634,62,62,61,0,0,4.02
+https://lichess.org/vy653KoT,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1632,1628,69,69,65,0,0,2.93
+https://lichess.org/Hh0Zj4Ux,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1602,1614,145,145,124,0,0,4.59
+https://lichess.org/iusNnn3T,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1516,1517,85,85,73,0,0,4.0
+https://lichess.org/3pt5TaY0,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1588,1597,71,71,67,0,0,5.67
+https://lichess.org/zU2QcJ2e,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1541,1540,63,63,62,0,0,4.68
+https://lichess.org/kgJZ4cVY,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1571,1579,116,116,112,0,0,4.71
+https://lichess.org/Z0Sxjpzg,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1511,1511,71,71,67,0,0,3.76
+https://lichess.org/HYzHfX6X,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,2010,2000,68,68,66,0,0,3.86
+https://lichess.org/zKaD2GfW,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1947,1948,30,30,29,0,0,1.37
+https://lichess.org/5jDYhVsq,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1966,1989,32,32,32,0,0,1.45
+https://lichess.org/50bsLRBz,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1944,1942,47,47,43,0,0,2.56
+https://lichess.org/bMki6CbJ,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1748,1741,41,41,41,0,0,1.97
+https://lichess.org/fTZ8sltp,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,2063,2071,81,81,79,0,0,6.15
+https://lichess.org/6cBx7LSX,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1732,1736,56,56,54,0,0,3.36
+https://lichess.org/VDrAyMBE,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,2074,2082,80,80,74,0,0,5.5
+https://lichess.org/aU4oRcRW,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1730,1727,39,39,38,0,0,2.23
+https://lichess.org/2DDZ0iem,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1847,1929,42,42,42,0,0,4.82
+https://lichess.org/wP0ffx1A,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1717,1710,121,121,108,0,0,3.88
+https://lichess.org/BRbYdzFR,Rated Blitz tournament https://lichess.org/tournament/uB8bCMse,1633,1500,31,31,31,0,0,1.97
+https://lichess.org/HqOHmMEl,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1635,1648,70,70,65,0,0,2.77
+https://lichess.org/c53lbvoD,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1657,1702,61,61,60,0,0,3.53
+https://lichess.org/Ls3OKrPe,Rated Blitz tournament https://lichess.org/tournament/jeWHsGEt,1871,1840,60,60,60,0,0,3.17
+https://lichess.org/QsAzkrQd,Rated Blitz tournament https://lichess.org/tournament/jeWHsGEt,1577,1521,63,63,61,0,0,3.37
+https://lichess.org/pKCcXnuU,Rated Blitz tournament https://lichess.org/tournament/jeWHsGEt,1586,1709,81,81,80,0,0,4.46
+https://lichess.org/TpRP83Vr,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1721,1720,145,145,136,0,0,7.39
+https://lichess.org/le94bJfL,Rated Blitz game,1727,1810,60,60,54,0,0,3.66
+https://lichess.org/4DbGbFBI,Rated Blitz game,1623,1626,106,106,91,0,0,4.6
+https://lichess.org/RrSS7sL0,Rated Blitz game,1522,1511,59,59,54,0,0,2.57
+https://lichess.org/W81qO4ZP,Rated Blitz game,2038,2052,80,80,77,0,0,3.58
+https://lichess.org/DaFFQpU9,Rated Blitz game,2207,2330,58,58,53,0,0,3.12
+https://lichess.org/KeJWWE07,Rated Blitz game,1646,1720,73,73,69,0,0,7.08
+https://lichess.org/E2h78kx8,Rated Blitz game,2266,2389,23,23,22,0,0,1.11
+https://lichess.org/bAvmId5E,Rated Blitz game,2106,2156,117,117,100,0,0,4.47
+https://lichess.org/o1U8fva6,Rated Blitz game,1877,1895,47,47,44,0,0,3.04
+https://lichess.org/fQG9RXur,Rated Blitz game,1859,1838,58,58,56,0,0,3.85
+https://lichess.org/EAAfvG4o,Rated Blitz game,1973,1924,77,77,73,0,0,5.77
+https://lichess.org/pim9XcOy,Rated Blitz game,1548,1544,132,132,104,0,0,4.5
+https://lichess.org/woJgGggp,Rated Blitz game,1580,1592,134,134,120,0,0,4.77
+https://lichess.org/lDZae5xX,Rapid swiss https://lichess.org/swiss/qdpnyHgc,1879,2142,193,193,173,0,0,5.42
+https://lichess.org/oWAAI2Nl,Rated Blitz game,1740,1752,29,29,28,0,0,1.47
+https://lichess.org/A67iRvgh,Rapid swiss https://lichess.org/swiss/qdpnyHgc,2117,2112,147,147,141,0,0,4.22
+https://lichess.org/MMTRVnwj,Rated Blitz game,2255,2150,20,20,20,0,0,1.07
+https://lichess.org/MxChML0s,Rapid swiss https://lichess.org/swiss/qdpnyHgc,2174,1983,71,71,66,0,0,4.98
+https://lichess.org/g9Z08g1L,Rated Blitz game,2017,1981,111,111,109,0,0,7.38
+https://lichess.org/NDC2UNBb,Rated Bullet game,2119,2142,40,40,36,0,0,1.95
+https://lichess.org/9MHXqJUt,Rated Bullet game,2285,2253,46,46,45,0,0,3.11
+https://lichess.org/itiBUmDZ,Rated Bullet game,2144,2144,70,70,67,0,0,4.38
+https://lichess.org/a2KScAtr,Rated Blitz game,1945,1844,75,75,72,0,0,6.47
+https://lichess.org/W0TImXR8,Rated Bullet game,2055,2111,47,47,46,0,0,2.79
+https://lichess.org/okbxKvVk,Rated Bullet game,2036,2018,48,48,46,0,0,3.2
+https://lichess.org/5Q89RoUi,Rated Bullet game,1827,1800,81,81,78,0,0,5.45
+https://lichess.org/hEhNTeTm,Rated Blitz game,1708,1707,64,64,59,0,0,7.95
+https://lichess.org/nf46cjGF,Rated Bullet game,2058,2038,83,83,73,0,0,2.66
+https://lichess.org/XVMqL0d4,Rated Bullet game,2165,2174,49,49,47,0,0,2.99
+https://lichess.org/eHwhzISz,Rated Bullet game,1575,1573,52,52,47,0,0,2.96
+https://lichess.org/SWsin7D8,Rated Bullet game,1894,1874,23,23,22,0,0,1.31
+https://lichess.org/Mn3bFCwX,Rated Bullet game,1846,1854,58,58,54,0,0,3.33
+https://lichess.org/kTvEBaGp,Rated Bullet game,1734,1737,57,57,54,0,0,3.57
+https://lichess.org/Id3uVNoR,Rated Bullet game,1980,1982,20,20,20,0,0,1.37
+https://lichess.org/Khue2Rcj,Rated Bullet game,2401,2379,61,61,58,0,0,4.18
+https://lichess.org/WbAqMOKS,Rated Bullet game,2008,2030,89,89,86,0,0,4.36
+https://lichess.org/Klv6QVk9,Rated Rapid game,1760,1764,58,58,55,0,0,3.84
+https://lichess.org/bQ1myTTV,Rated Rapid game,1646,1637,38,38,37,0,0,2.54
+https://lichess.org/izVxuGlC,Rated Bullet game,1702,1688,80,80,77,0,0,5.08
+https://lichess.org/VLAdpHJK,Rated Rapid game,1861,1851,15,15,15,0,0,0.74
+https://lichess.org/NjcScdSj,Rated Bullet game,2083,1800,147,147,135,0,0,6.32
+https://lichess.org/j3KO5ZhD,Rated Blitz game,1798,1765,35,35,32,0,0,1.71
+https://lichess.org/R9byoTMj,Rated Rapid game,1846,1896,49,49,46,0,0,3.05
+https://lichess.org/AhBs4gWN,Rated Bullet game,1757,1839,91,91,86,1,0,9.33
+https://lichess.org/ufGMcaW1,Rated Bullet game,2301,2380,54,54,52,0,0,3.2
+https://lichess.org/XBpqIBys,Rated Bullet game,2004,1999,35,35,35,0,0,2.21
+https://lichess.org/UOwbw9zK,Rated Bullet game,1766,1788,83,83,77,0,0,4.29
+https://lichess.org/00Vlwl7u,Rated Bullet game,2699,2894,40,40,34,0,0,1.7
+https://lichess.org/DocepKBf,Rated Bullet game,1760,1743,89,89,87,0,0,5.44
+https://lichess.org/fK4G8KG3,Rated Bullet game,1567,1570,79,79,77,0,0,5.49
+https://lichess.org/NeBpWlwZ,Rated Bullet game,1880,1900,55,55,53,0,0,4.02
+https://lichess.org/Pa0EY1KQ,Rated Bullet game,1967,1963,88,88,80,0,0,4.51
+https://lichess.org/5D3B85sD,Rated Bullet game,2285,2239,106,106,99,0,0,6.32
+https://lichess.org/Wrbx5wB1,Rated Bullet game,1818,1796,85,85,84,0,0,9.28
+https://lichess.org/Mn8GTP1y,Rated Bullet game,1952,1961,64,64,55,0,0,5.58
+https://lichess.org/en2xCh9U,Rated Bullet game,1893,1763,33,33,33,0,0,3.13
+https://lichess.org/Xhb7C8lM,Rated Bullet game,2004,2010,90,90,86,0,0,7.55
+https://lichess.org/pfO0sUu9,Rated Bullet game,1839,1829,99,99,92,0,0,8.05
+https://lichess.org/XS7RUsl8,Rated Bullet game,1512,1545,59,59,59,0,0,9.87
+https://lichess.org/6JN6R92L,Rated Bullet game,2931,2881,126,126,116,0,0,8.19
+https://lichess.org/e19TH2XU,Rated Bullet game,2009,2222,50,50,50,0,0,3.7
+https://lichess.org/YU8id7Ja,Rated Blitz game,1970,1942,58,58,56,0,0,7.46
+https://lichess.org/zvUVmmEt,Rated Blitz game,1930,1941,107,107,96,0,0,4.39
+https://lichess.org/w1DDnJqk,Rated Blitz game,2289,2372,53,53,48,0,0,3.65
+https://lichess.org/MCkwplUJ,Rated Blitz game,1930,1927,58,58,56,0,0,4.82
+https://lichess.org/jBIuqyGH,Rated Blitz game,1882,1870,16,16,14,0,0,0.63
+https://lichess.org/6HCu3Y35,Rated Blitz game,1845,1787,30,30,29,0,0,3.02
+https://lichess.org/MomUWnMS,Rated Blitz game,1502,1588,77,77,73,0,0,5.28
+https://lichess.org/4csbbygp,Rated Blitz game,1510,1522,71,71,65,0,0,3.1
+https://lichess.org/2464qGhy,Rated Bullet game,1623,1607,26,26,25,0,0,1.6
+https://lichess.org/i4A4FpdW,Rated Blitz game,1555,1527,100,100,90,0,0,8.27
+https://lichess.org/2MjlhdVw,Rated Blitz game,2206,2119,87,87,85,0,0,5.44
+https://lichess.org/imdiN3WO,Rated Blitz game,1956,1969,64,64,60,0,0,5.44
+https://lichess.org/LYc1UU2I,Rated Bullet game,1641,1641,61,61,58,0,0,6.48
+https://lichess.org/Vvbz4Sdg,Rated Bullet game,1782,1778,66,66,61,0,0,5.67
+https://lichess.org/ov7wU1xa,Rated Bullet game,2103,2068,79,79,72,0,0,5.39
+https://lichess.org/WgEGaBZO,Rated Bullet game,2126,2181,54,54,51,0,0,4.47
+https://lichess.org/LzeOky6c,Rated Blitz game,1789,1841,63,63,60,0,0,4.19
+https://lichess.org/3zwJtMIB,Rated Blitz game,1510,1500,96,96,87,0,0,4.88
+https://lichess.org/IMKn0utI,Rated Blitz game,1715,1681,49,49,47,0,0,4.06
+https://lichess.org/4ukmxDY7,Rated Blitz game,1830,1845,70,70,63,0,0,4.41
+https://lichess.org/G3FPeBgA,Rated Blitz game,2060,2098,41,41,39,0,0,2.35
+https://lichess.org/5P1QTZoL,Rated Blitz game,1754,1755,53,53,51,0,0,4.45
+https://lichess.org/jlHSdxLZ,Rated Blitz game,2004,1996,44,44,43,0,0,2.42
+https://lichess.org/nkouxOPF,Rated Blitz tournament https://lichess.org/tournament/NO8o3KVg,2045,2014,41,41,39,0,0,2.67
+https://lichess.org/blwjsQV1,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,2269,1806,28,28,28,0,0,2.7
+https://lichess.org/q525ZNDd,Rated Blitz game,1615,1641,62,62,59,0,0,5.0
+https://lichess.org/0J8b2iGb,Rated Blitz tournament https://lichess.org/tournament/SYGa4EQG,2070,1547,84,84,79,0,0,5.99
+https://lichess.org/kk83koRn,Rated Blitz game,1857,1872,82,82,78,0,0,8.42
+https://lichess.org/8lk18WXk,Rated Blitz game,1823,1783,11,11,11,0,0,0.46
+https://lichess.org/eH27PFPX,Rated Blitz game,2211,2122,84,84,76,0,0,4.24
+https://lichess.org/9DX8xdjb,Rated Blitz game,1654,1652,104,104,94,0,0,7.72
+https://lichess.org/4IYyMqLK,Rated Blitz game,1540,1631,42,42,40,0,0,2.53
+https://lichess.org/O1kucmS1,Rated Blitz game,2076,2094,134,134,129,1,0,8.32
+https://lichess.org/XLpGY3Dz,Rated Blitz game,2027,2034,104,104,91,0,0,5.61
+https://lichess.org/mxY9Kntf,Rated Blitz game,1859,2027,97,97,82,0,0,7.67
+https://lichess.org/qJRCueFV,Rated Blitz game,2501,2400,52,52,51,0,0,3.82
+https://lichess.org/Jq7Ijhcj,Rated Blitz game,1576,1580,112,112,99,0,0,5.2
+https://lichess.org/AfhVk88G,Rated Blitz game,1781,1671,127,127,127,0,0,11.55
+https://lichess.org/KZIQVUpe,Rated Blitz game,1525,1509,113,113,111,0,0,7.97
+https://lichess.org/GQHSOMQ2,Rated Blitz game,1966,1936,39,39,38,0,0,3.01
+https://lichess.org/u9HmNp3D,Rated Blitz game,1661,1596,36,36,34,0,0,2.32
+https://lichess.org/IWrfvutb,Rated Bullet game,1570,1606,88,88,67,0,0,5.16
+https://lichess.org/me5voOJR,Rated Blitz game,2335,2219,140,140,131,0,0,8.33
+https://lichess.org/VfEB5M5k,Rated Bullet game,1525,1526,48,48,48,0,0,3.15
+https://lichess.org/Vulm2hUj,Rated Bullet game,1825,1811,80,80,76,0,0,4.36
+https://lichess.org/miJTg3Dc,Rated Bullet game,1907,1909,80,80,75,0,0,3.07
+https://lichess.org/JfIxhBjO,Rated Blitz game,2091,2089,52,52,48,0,0,2.69
+https://lichess.org/T60Ecc6C,Rated Bullet game,2322,2359,71,71,68,0,0,3.65
+https://lichess.org/w9Br5ITa,Rated Bullet game,2033,2023,69,69,67,0,0,3.15
+https://lichess.org/lkpfgSUx,Rated Blitz game,1564,1561,16,16,14,0,0,0.85
+https://lichess.org/c1R9vZHi,Rated Bullet game,1996,1932,109,109,100,0,0,6.97
+https://lichess.org/ZgHAqJMO,Rated Bullet game,2084,2067,82,82,77,0,0,4.15
+https://lichess.org/RACeITHY,Rated Blitz game,2054,1955,77,77,73,0,0,3.34
+https://lichess.org/dV06zhH1,Rated Bullet game,1667,1685,38,38,36,0,0,1.86
+https://lichess.org/s9NLMl6p,Rated Bullet game,1985,1931,50,50,49,0,0,2.91
+https://lichess.org/ekh1FPC0,Rated Blitz game,1907,1902,73,73,72,0,0,4.09
+https://lichess.org/Awsxv1cb,Rated Bullet game,1824,1896,53,53,53,0,0,2.85
+https://lichess.org/3tQWTFOX,Rated Bullet game,2152,2155,98,98,88,0,0,4.33
+https://lichess.org/jfdLFcYR,Rated Bullet game,2102,2111,46,46,44,0,0,2.15
+https://lichess.org/hs8LpLLZ,Rated Bullet game,2510,2548,24,24,24,0,0,1.09
+https://lichess.org/TOXnD5yJ,Rated Bullet game,2065,2068,81,81,76,0,0,5.89
+https://lichess.org/7E7FVzpf,Rated Bullet game,1568,1588,91,91,87,0,0,4.05
+https://lichess.org/YnEqRczm,Rated Bullet game,2422,2336,71,71,66,0,0,4.43
+https://lichess.org/onvXxFir,Rated Bullet game,1686,1690,100,100,89,0,0,4.56
+https://lichess.org/4Y8V7b2R,Rated Bullet game,2212,2198,72,72,66,0,0,4.03
+https://lichess.org/hBMsHgMM,Rated Blitz game,1519,1528,24,24,24,0,0,1.09
+https://lichess.org/5tzBYY0D,Rated Bullet game,1657,1626,79,79,78,0,0,3.45
+https://lichess.org/Z0SoZg7S,Rated Bullet game,2099,2076,62,62,58,0,0,4.88
+https://lichess.org/PBqyXyiS,Rated Bullet game,2264,2287,86,86,79,0,0,2.61
+https://lichess.org/9tXkDcbk,Rated Blitz game,2200,2206,30,30,30,0,0,1.61
+https://lichess.org/9OVkcjnm,Rated Blitz game,2017,1991,52,52,50,0,0,2.91
+https://lichess.org/ZQBPtiBN,Rated Blitz game,2043,2129,59,59,50,0,0,3.3
+https://lichess.org/5o56pg69,Rated Blitz game,1639,1674,108,108,91,0,0,7.85
+https://lichess.org/8VysObGS,Rated Blitz game,1807,1787,76,76,74,0,0,6.35
+https://lichess.org/vGLVSM7m,Rated Blitz game,2179,2192,68,68,63,0,0,4.61
+https://lichess.org/ahrhrZFm,Rated Blitz game,1933,1921,93,93,87,0,0,6.9
+https://lichess.org/B1jLvy76,Rated Blitz game,1766,1773,100,100,83,0,0,5.56
+https://lichess.org/kurBbd8N,Rated Blitz game,1864,1918,40,40,36,0,0,1.59
+https://lichess.org/Y12lMWpY,Rated Blitz game,1935,1971,78,78,75,0,0,3.3
+https://lichess.org/u5u5cCH3,Rated Blitz game,1857,1822,43,43,40,0,0,2.57
+https://lichess.org/3qjUg8KG,Rated Blitz game,1824,1819,51,51,50,0,0,2.31
+https://lichess.org/KywT2JoP,Rated Blitz game,2355,2313,75,75,71,0,0,4.21
+https://lichess.org/fCK6AEfu,Rated Blitz game,1663,1548,127,127,110,1,0,9.37
+https://lichess.org/Pz6xusmJ,Blitz swiss https://lichess.org/swiss/XOLwvKei,1891,1660,93,93,89,0,0,3.33
+https://lichess.org/IiMeFBkO,Blitz swiss https://lichess.org/swiss/XOLwvKei,1973,1842,99,99,89,0,0,3.82
+https://lichess.org/yChSqD2a,Blitz swiss https://lichess.org/swiss/XOLwvKei,1984,1867,82,82,71,0,0,4.26
+https://lichess.org/RwK0ck3C,Rated Bullet game,1615,1582,57,57,52,0,0,3.09
+https://lichess.org/LKeUiglS,Blitz swiss https://lichess.org/swiss/XOLwvKei,2331,1905,127,127,124,0,0,4.34
+https://lichess.org/FSzX9fB8,Blitz swiss https://lichess.org/swiss/XOLwvKei,2241,2032,65,65,62,0,0,4.67
+https://lichess.org/G7La6lgW,Rated Bullet game,2203,2303,86,86,85,0,0,3.47
+https://lichess.org/ePnjFg47,Blitz swiss https://lichess.org/swiss/XOLwvKei,1828,1984,103,103,103,0,0,6.81
+https://lichess.org/P4EjSL9u,Rated Bullet game,1941,2004,66,66,64,0,0,5.15
+https://lichess.org/bTmxv1sj,Rated Bullet game,1691,1671,78,78,75,0,0,3.35
+https://lichess.org/B46xYUa2,Rated Bullet game,2603,2730,76,76,71,0,0,4.24
+https://lichess.org/pHdACSMB,Rated Bullet game,2185,2177,99,99,89,1,0,5.59
+https://lichess.org/JngagmDr,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1714,1708,79,79,77,0,0,4.6
+https://lichess.org/aS5IjkO1,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1566,1594,72,72,64,0,0,4.23
+https://lichess.org/X8pNDCFf,Rated Bullet game,1594,1593,58,58,58,0,0,2.54
+https://lichess.org/ag50ycu2,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1688,1671,96,96,92,0,0,5.34
+https://lichess.org/wIk6ajd6,Rated Bullet game,1788,1807,20,20,19,0,0,0.99
+https://lichess.org/oHasqRTx,Rated Bullet game,1589,1711,44,44,44,0,0,2.61
+https://lichess.org/RJhrGaOg,Rated Blitz game,1629,1607,105,105,90,0,0,5.0
+https://lichess.org/DcRo8gls,Rated Bullet game,1688,1750,51,51,45,0,0,3.39
+https://lichess.org/puQO2Dzo,Rated Bullet game,1784,1778,61,61,59,0,0,3.44
+https://lichess.org/lVWX2FAt,Rated Bullet game,1841,1878,41,41,40,0,0,2.55
+https://lichess.org/30AMsSIr,Rated Bullet game,2101,2111,69,69,63,0,0,4.31
+https://lichess.org/MxyDfnMe,Rated Rapid game,1972,1959,27,27,27,0,0,1.06
+https://lichess.org/5t2pTP7k,Rated Bullet game,2145,1911,71,71,66,0,0,4.26
+https://lichess.org/DoQaNut2,Rated Blitz game,2036,2016,50,50,49,0,0,4.39
+https://lichess.org/UtFvJ7k5,Rated Rapid game,2233,2350,44,44,43,0,0,4.44
+https://lichess.org/VuDeC19T,Rated Rapid game,1500,1519,113,113,104,1,0,4.54
+https://lichess.org/ibogFbvi,Rated Rapid game,1738,1721,34,34,34,0,0,2.14
+https://lichess.org/HxVuhe64,Rated Bullet game,1557,1574,60,60,58,0,0,10.07
+https://lichess.org/2HR5ay56,Rated Rapid game,2071,2156,139,139,124,0,0,4.9
+https://lichess.org/mblMGqct,Rated Rapid game,1838,1766,48,48,44,0,0,2.89
+https://lichess.org/Oi5Yy5Bl,Rated Rapid game,1847,1876,73,73,65,0,0,3.94
+https://lichess.org/0eXxQO3Q,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1751,1711,63,63,57,0,0,3.13
+https://lichess.org/48kgpZ57,Rated Rapid game,1785,1715,58,58,55,0,0,3.75
+https://lichess.org/phB5Bqbx,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2041,2012,54,54,51,0,0,2.91
+https://lichess.org/csMsVXRy,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1945,1964,82,82,76,0,0,4.68
+https://lichess.org/hFQGfzOS,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1603,1655,43,43,42,0,0,2.63
+https://lichess.org/0c9PMooU,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2212,2095,90,90,87,0,0,5.43
+https://lichess.org/RL2tmSO9,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1829,1935,138,138,129,0,0,6.0
+https://lichess.org/6Oze0Jwr,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1764,1820,75,75,75,0,0,5.58
+https://lichess.org/LvtPXfqD,Rated Blitz game,1892,1895,39,39,38,0,0,2.44
+https://lichess.org/33bZAkBt,Rated Blitz game,1840,1822,47,47,45,0,0,4.3
+https://lichess.org/uo0Iyzrv,Rated Blitz game,1713,1727,114,114,102,0,0,6.79
+https://lichess.org/jw6KInOQ,Rated Blitz game,2127,2155,119,119,117,0,0,6.44
+https://lichess.org/rf23nfMr,Rated Blitz game,1889,1857,64,64,63,0,0,3.92
+https://lichess.org/bBKs2MQk,Rated Blitz game,2081,1938,67,67,61,0,0,3.94
+https://lichess.org/uSAErDyN,Rated Blitz game,1670,1631,64,64,56,0,0,4.59
+https://lichess.org/DLnPCdm4,Rated Blitz game,2031,1996,144,144,123,0,0,5.21
+https://lichess.org/I1ef6Ysb,Rated Blitz game,1757,1708,70,70,67,0,0,3.65
+https://lichess.org/azl7EsPS,Rated Blitz game,1773,1949,58,58,55,0,0,4.65
+https://lichess.org/4RBaIeV8,Rated Blitz game,2131,2092,76,76,70,0,0,10.68
+https://lichess.org/iiUmouwf,Rated Blitz game,1827,1865,146,146,129,0,0,3.59
+https://lichess.org/sRLMM4cJ,Rated Blitz game,1950,1954,90,90,89,0,0,5.74
+https://lichess.org/YQ4GDPc7,Rated Blitz game,1697,1620,61,61,61,0,0,3.67
+https://lichess.org/KkuKUfTL,Rated Bullet game,1728,1729,22,22,22,0,0,1.06
+https://lichess.org/u6ocsuEG,Rated Blitz game,1579,1564,32,32,28,0,0,2.97
+https://lichess.org/qMYW48Ev,Rated Bullet game,1784,1786,32,32,26,0,0,1.83
+https://lichess.org/JmOY9fUp,Rated Blitz game,1917,1930,74,74,72,0,0,3.88
+https://lichess.org/42ooYGcC,Rated Bullet game,1741,1738,101,101,98,0,0,3.75
+https://lichess.org/hfY8KlJh,Rated Bullet game,1617,1587,61,61,60,0,0,4.12
+https://lichess.org/sA1h06PF,Rated Blitz game,2127,2145,53,53,52,0,0,5.75
+https://lichess.org/YKRoDGbw,Rated Bullet game,2048,2000,78,78,72,0,0,4.8
+https://lichess.org/WEStWN66,Rated Blitz game,1950,1905,80,80,74,0,0,5.53
+https://lichess.org/nnBbzNT2,Rated Blitz game,1816,1806,53,53,52,0,0,2.83
+https://lichess.org/lUdsDt2h,Rated Blitz game,1546,1579,45,45,44,0,0,3.65
+https://lichess.org/ic9tuZkJ,Rated Blitz game,2178,2277,116,116,108,0,0,7.52
+https://lichess.org/Q1Sa4sRW,Rated Blitz game,2021,2070,57,57,55,0,0,3.27
+https://lichess.org/foesigPL,Rated Blitz game,1772,1748,147,147,125,1,0,7.05
+https://lichess.org/kiw9F2ym,Rated Blitz game,1999,1991,115,115,105,0,0,7.25
+https://lichess.org/gQG8IxLP,Rated Blitz game,2375,2314,68,68,64,0,0,4.78
+https://lichess.org/aRrNutlq,Rated Blitz game,1857,1830,100,100,95,0,0,7.09
+https://lichess.org/e1gahhAM,Rated Blitz game,1762,1702,76,76,73,0,0,2.58
+https://lichess.org/y6R41PCJ,Rated Blitz game,1685,1672,68,68,63,0,0,2.72
+https://lichess.org/kji9YfOQ,Rated Blitz game,1894,1865,41,41,41,0,0,2.93
+https://lichess.org/6p36nX0d,Rated Blitz game,1951,1988,101,101,94,0,0,3.12
+https://lichess.org/01S7iqnr,Rated Blitz game,2222,2130,60,60,56,0,0,3.29
+https://lichess.org/8CGjYu6y,Rated Blitz game,1927,1916,92,92,87,0,0,9.02
+https://lichess.org/RzqIAeIv,Rated Blitz game,1753,1804,65,65,64,0,0,4.24
+https://lichess.org/wTWKX4LQ,Rated Blitz game,1822,1806,52,52,48,0,0,3.25
+https://lichess.org/ctcMCrg8,Rated Blitz game,2094,2089,43,43,41,0,0,3.56
+https://lichess.org/QmdVpgc7,Rated Blitz game,1596,1573,89,89,85,0,0,3.83
+https://lichess.org/lH50sGkf,Rated Blitz game,1559,1557,52,52,50,0,0,3.52
+https://lichess.org/5R480XNf,Rated Blitz game,1771,1784,56,56,50,0,0,3.72
+https://lichess.org/Nz5FCb4T,Rated Blitz game,1901,1863,55,55,51,0,0,5.38
+https://lichess.org/aIFtVqux,Rated Blitz game,1987,1971,81,81,77,0,0,7.56
+https://lichess.org/1VgLJZIg,Rated Bullet game,1528,1583,48,48,47,0,0,3.05
+https://lichess.org/khiFoZmT,Rated Blitz game,2013,1923,84,84,74,0,0,3.88
+https://lichess.org/5cV5YlNn,Rated Rapid game,1885,1777,46,46,43,0,0,3.12
+https://lichess.org/yp8hqRZI,Rated Bullet game,1664,1658,69,69,65,0,0,3.84
+https://lichess.org/esICQnPk,Rated Bullet game,2196,2217,62,62,61,0,0,4.05
+https://lichess.org/fCayAB8l,Rated Bullet game,1758,1681,41,41,41,0,0,3.12
+https://lichess.org/weL7pkpj,Rated Bullet game,2309,2254,100,100,91,0,0,3.95
+https://lichess.org/EToNV1hx,Rated Bullet game,2073,2170,69,69,67,0,0,4.0
+https://lichess.org/zHmn48OE,Rated Bullet game,1879,1895,68,68,63,0,0,4.73
+https://lichess.org/QERZKapz,Rated Blitz game,2506,2560,110,110,95,0,0,10.23
+https://lichess.org/Zaj7HNeR,Rated Bullet game,1805,1765,36,36,35,0,0,2.53
+https://lichess.org/nnRcE79r,Rated Bullet game,2485,2667,122,122,115,0,0,4.86
+https://lichess.org/1bu9nu5e,Rated Bullet game,1574,1637,74,74,72,0,0,4.73
+https://lichess.org/gehyic89,Rated Bullet game,1506,1526,113,113,109,0,0,9.62
+https://lichess.org/bMXsWNiy,Rated Bullet game,1661,1719,47,47,42,0,0,2.12
+https://lichess.org/oqUaocMt,Rated Bullet game,1845,1901,39,39,38,0,0,2.3
+https://lichess.org/Sr7QtOcG,Rated Bullet game,1805,1814,92,92,81,0,0,4.68
+https://lichess.org/W36XpyDQ,Rated Bullet game,1658,1560,68,68,66,0,0,6.03
+https://lichess.org/nAr2zOHe,Rated Bullet game,1992,2094,126,126,117,0,0,4.42
+https://lichess.org/P0o7bTJa,Rated Bullet game,2110,2098,75,75,71,0,0,4.37
+https://lichess.org/GUiGTA5r,Rated Blitz tournament https://lichess.org/tournament/ogYgTDQB,1889,1982,53,53,48,0,0,3.85
+https://lichess.org/yB8kgmPg,Rated Bullet game,2138,2153,137,137,125,0,0,4.9
+https://lichess.org/HlNcWkxS,Rated Blitz tournament https://lichess.org/tournament/ogYgTDQB,1871,1780,46,46,46,0,0,3.47
+https://lichess.org/aFf2AEFi,Rated Rapid game,1770,1849,60,60,58,0,0,4.36
+https://lichess.org/Sw8Kc7eN,Rated Rapid game,1507,1630,67,67,63,0,0,4.06
+https://lichess.org/nPbxiuZf,Rated Blitz game,1998,1988,100,100,92,0,0,8.84
+https://lichess.org/qjZaIPES,Rated Blitz tournament https://lichess.org/tournament/ogYgTDQB,1933,1714,110,110,95,0,0,6.36
+https://lichess.org/U2Fs3oQF,Rated Rapid game,1853,1917,77,77,71,0,0,4.46
+https://lichess.org/sNTVLgKK,Rated Blitz game,2035,2145,55,55,54,0,0,3.33
+https://lichess.org/OPTjktyp,Rated Blitz game,1506,1588,47,47,43,0,0,2.41
+https://lichess.org/Xw5G4Rxk,Rated Blitz game,1828,1845,43,43,40,0,0,2.51
+https://lichess.org/Sb58zU0O,Rated Blitz game,1981,2067,97,97,93,0,0,3.34
+https://lichess.org/zdDSZtA9,Rated Blitz game,1748,1735,145,145,140,0,0,5.64
+https://lichess.org/fRLj9EZo,Rated Blitz game,2090,2080,103,103,95,0,0,4.37
+https://lichess.org/KnFWVJIR,Rated Blitz game,2244,2231,96,96,91,0,0,6.7
+https://lichess.org/FmfIO0hg,Rated Blitz game,1657,1643,74,74,68,0,0,3.35
+https://lichess.org/lli8V3gm,Rated Blitz game,2433,2328,84,84,80,0,0,4.65
+https://lichess.org/3cFeDS4D,Rated Rapid game,1707,1702,71,71,68,0,0,3.8
+https://lichess.org/T01q2Xar,Rated Rapid game,1819,1840,43,43,42,0,0,2.64
+https://lichess.org/Iyh7Iuxi,Rated Rapid game,1787,1812,160,160,145,0,0,5.06
+https://lichess.org/iXchn5qF,Rated Rapid game,1769,1742,70,70,67,0,0,4.92
+https://lichess.org/eW4rueUh,Rated Rapid game,1807,1641,73,73,67,0,0,4.92
+https://lichess.org/yL3AY88i,Rated Bullet game,1861,1862,54,54,51,0,0,3.46
+https://lichess.org/UQknve6R,Rated Bullet game,1920,1906,32,32,32,0,0,2.27
+https://lichess.org/WrdLSFI4,Rated Bullet game,1807,1859,34,34,34,0,0,3.15
+https://lichess.org/pjsNLkbi,Rated Rapid game,1602,1551,55,55,54,0,0,5.21
+https://lichess.org/OZmaFZqJ,Rated Bullet game,2016,2018,45,45,39,0,0,2.2
+https://lichess.org/228pxD6s,Rated Bullet game,1976,1976,116,116,110,0,0,4.69
+https://lichess.org/d4sogKfl,Rated Bullet game,1638,1629,83,83,74,0,0,2.99
+https://lichess.org/kfbAga2V,Rated Bullet game,1661,1695,60,60,59,0,0,5.87
+https://lichess.org/tWUmujMI,Rated Bullet game,1507,1553,44,44,40,0,0,4.66
+https://lichess.org/Bxgl0XgN,Rated Bullet game,2083,2061,12,12,12,0,0,0.45
+https://lichess.org/OLReJsre,Rated Bullet game,1705,1749,48,48,46,0,0,5.28
+https://lichess.org/ipJ7MUUO,Rated Bullet game,1870,1892,86,86,77,0,0,3.59
+https://lichess.org/YnNgQcm1,Rated Blitz game,1813,1848,35,35,35,0,0,2.12
+https://lichess.org/6aq12gZi,Rated Rapid game,1912,1906,144,144,115,1,0,17.65
+https://lichess.org/oW8JQ4Qo,Rated Bullet game,1862,2051,72,72,67,0,0,3.66
+https://lichess.org/ixKEjexx,Rated Bullet game,1638,1662,28,28,28,0,0,1.72
+https://lichess.org/ID7mJEZS,Rated Bullet game,1601,1605,45,45,43,0,0,5.62
+https://lichess.org/sweqbBtf,Rated Bullet game,1626,1584,48,48,47,0,0,3.62
+https://lichess.org/wI4Rku6n,Rated Bullet game,1768,1779,52,52,49,0,0,2.65
+https://lichess.org/0EWqakpV,Rated Bullet game,1820,1788,48,48,46,0,0,2.71
+https://lichess.org/z0I36jUJ,Rated Bullet game,1570,1574,32,32,32,0,0,1.67
+https://lichess.org/aC4rRoaB,Rated Bullet game,2248,2285,63,63,62,0,0,3.6
+https://lichess.org/rzWF8TkP,Rated Bullet game,1956,1946,129,129,117,2,0,9.41
+https://lichess.org/BFCQyrnq,Rated Bullet game,2036,2026,51,51,50,0,0,4.04
+https://lichess.org/IS3omrIZ,Rated Bullet game,1877,1846,81,81,79,0,0,4.71
+https://lichess.org/eXObbaEb,Rated Bullet game,1873,1908,98,98,86,0,0,10.76
+https://lichess.org/GwumZ2Hu,Rated Bullet game,2057,2048,41,41,37,0,0,2.33
+https://lichess.org/wm2ZmHdq,Rated Bullet game,1937,1925,46,46,43,0,0,3.14
+https://lichess.org/HPodTqY9,Rated Bullet game,1880,1895,92,92,89,0,0,5.3
+https://lichess.org/Pw82VBRy,Rated Bullet game,2143,2118,34,34,33,0,0,5.49
+https://lichess.org/qGOF6IIP,Rated Bullet game,2086,2090,54,54,50,0,0,3.59
+https://lichess.org/UK8EVfSA,Rated Bullet game,1955,2014,96,96,92,0,0,4.67
+https://lichess.org/ewTnLnIm,Rated Bullet game,1952,1941,88,88,79,0,0,3.62
+https://lichess.org/PSdzIpIN,Rated Blitz game,1972,1958,70,70,69,0,0,3.53
+https://lichess.org/0HFC3l69,Rated Bullet game,2153,2227,50,50,49,0,0,3.68
+https://lichess.org/C11CtnGR,Rated Blitz game,1794,1802,70,70,60,0,0,2.75
+https://lichess.org/sHScYK3P,Rated Bullet game,1751,1707,69,69,66,0,0,6.33
+https://lichess.org/z4wH0ifa,Rated Blitz game,2332,2376,108,108,101,0,0,5.55
+https://lichess.org/3BRAHcYU,Rated Blitz game,1657,1618,72,72,69,0,0,2.98
+https://lichess.org/YLGrBbuZ,Rated Blitz game,1741,1664,78,78,74,0,0,5.59
+https://lichess.org/IGEatJkA,Rated Blitz game,1575,1528,105,105,90,0,0,3.49
+https://lichess.org/ph7jvRfx,Rated Blitz game,2133,2156,125,125,114,1,0,6.04
+https://lichess.org/16I4xp2U,Rated Blitz game,1955,1917,144,144,129,0,0,6.19
+https://lichess.org/CMwtjG21,Rated Blitz game,1831,1809,92,92,88,0,0,3.13
+https://lichess.org/3RWp0g4w,Rated Blitz game,1841,1851,35,35,35,0,0,1.7
+https://lichess.org/Vhs0uAa5,Rated Blitz game,2262,2277,92,92,86,0,0,4.21
+https://lichess.org/thzOc2iu,Rated Blitz game,2204,2194,129,129,118,0,0,5.54
+https://lichess.org/CnVfBnfO,Rated Blitz game,1890,1913,95,95,92,0,0,6.55
+https://lichess.org/yXsVxnSA,Rated Rapid game,1995,2077,132,132,127,0,0,5.47
+https://lichess.org/IGTP9FFR,Rated Bullet game,1665,1610,96,96,95,0,0,4.14
+https://lichess.org/tvPIqVRi,Rated Bullet game,1547,1560,73,73,64,0,0,3.15
+https://lichess.org/epph6Akz,Rated Blitz game,2042,1975,169,169,153,0,0,10.3
+https://lichess.org/vTc11gOd,Rated Bullet game,1681,1708,39,39,37,0,0,2.09
+https://lichess.org/Rysr3FQN,Rated Bullet game,1882,1858,70,70,69,0,0,4.18
+https://lichess.org/ExzJ90ei,Rated Bullet game,1734,1640,34,34,34,0,0,2.05
+https://lichess.org/3eE5UGgo,Rated Bullet game,2473,2581,67,67,61,0,0,3.19
+https://lichess.org/AhvoyvT6,Rated Blitz game,2065,2033,109,109,101,0,0,13.41
+https://lichess.org/TuJV7vew,Rated Bullet game,1783,1768,73,73,64,0,0,5.84
+https://lichess.org/z78tpdyt,Rated Bullet game,2435,2437,99,99,92,0,0,6.92
+https://lichess.org/IwOXByhx,Rated Bullet game,2273,2280,147,147,142,0,0,5.09
+https://lichess.org/mH0RNeHm,Rated Blitz game,2326,2231,43,43,41,0,0,2.27
+https://lichess.org/JKeX0Phb,Rated Blitz game,1932,1931,56,56,55,0,0,3.34
+https://lichess.org/KQL3V0uF,Rated Bullet game,1785,1795,103,103,98,0,0,6.11
+https://lichess.org/Bc9HuMeY,Rated Blitz game,2022,1952,69,69,63,0,0,5.77
+https://lichess.org/Lts0jq76,Rated Blitz game,1766,1763,142,142,134,0,0,5.28
+https://lichess.org/IfbLyXR1,Rated Blitz game,1600,1652,55,55,51,0,0,3.18
+https://lichess.org/Aqbq2tub,Rated Blitz game,1559,1626,134,134,123,0,0,3.81
+https://lichess.org/hndA9LAt,Rated Blitz game,1538,1558,76,76,74,0,0,4.0
+https://lichess.org/dC9CFdRA,Rated Blitz game,2018,2096,80,80,79,0,0,5.56
+https://lichess.org/PP4KChiB,Rated Rapid game,1840,1855,40,40,40,0,0,2.27
+https://lichess.org/d3vEHR2R,Rated Rapid game,1680,1639,60,60,57,0,0,3.55
+https://lichess.org/8OpbnkCh,Rated Bullet game,2042,2075,94,94,87,0,0,3.81
+https://lichess.org/plmS1Xa3,Rated Rapid game,2136,2140,62,62,59,0,0,4.35
+https://lichess.org/eIAHAidk,Rated Rapid game,2045,2047,46,46,43,0,0,2.83
+https://lichess.org/yAsWfXCJ,Rated Rapid game,2219,2326,68,68,63,0,0,4.5
+https://lichess.org/1HG1Owxp,Rated Rapid game,1731,1664,121,121,113,0,0,6.78
+https://lichess.org/Eu7e2mEE,Rated Blitz game,1935,1891,91,91,76,0,0,4.56
+https://lichess.org/garG8WkK,Rated Blitz game,1920,2001,56,56,55,0,0,2.91
+https://lichess.org/u2PPfedn,Rated Blitz game,1762,1779,86,86,85,0,0,6.62
+https://lichess.org/husFEtlX,Rated Blitz game,2164,2130,63,63,60,0,0,6.86
+https://lichess.org/ivU2cWZC,Rated Blitz game,1634,1660,89,89,88,0,0,4.55
+https://lichess.org/dxcsy0rm,Rated Blitz game,1586,1613,104,104,96,0,0,7.24
+https://lichess.org/tN0zTQaJ,Rated Blitz game,2104,2139,42,42,42,0,0,3.01
+https://lichess.org/L7Vyt8Dd,Rated Blitz game,1578,1530,48,48,47,0,0,5.15
+https://lichess.org/HjdWC4X9,Rated Bullet game,1901,1910,22,22,21,0,0,1.91
+https://lichess.org/9cg8GhOe,Rated Blitz game,1831,1837,138,138,131,1,0,6.16
+https://lichess.org/YAxLbJau,Rated Blitz game,1869,1890,70,70,67,0,0,6.14
+https://lichess.org/GXzFiC4R,Rated Bullet game,2346,2342,41,41,41,0,0,3.12
+https://lichess.org/Ao5Sf7zk,Rated Bullet game,2263,2260,52,52,49,0,0,4.68
+https://lichess.org/5wXAy4SW,Rated Bullet game,1631,1549,95,95,91,0,0,6.89
+https://lichess.org/u0evfyD3,Rated Bullet game,2298,2171,72,72,68,0,0,10.45
+https://lichess.org/juGgE7IS,Rated Bullet game,2416,2370,59,59,56,0,0,6.2
+https://lichess.org/zImstzp3,Rated Bullet game,1873,1872,79,79,77,0,0,6.46
+https://lichess.org/73ZNTbVL,Rated Bullet game,1998,2025,76,76,73,0,0,4.11
+https://lichess.org/PMzOSDgq,Rated Bullet game,1730,1732,24,24,23,0,0,1.39
+https://lichess.org/VJE6v6sb,Rated Bullet game,2366,2288,50,50,46,0,0,7.94
+https://lichess.org/QBVIWSk4,Rated Bullet game,2072,2040,39,39,39,0,0,2.67
+https://lichess.org/dzFfMdbN,Rated Bullet game,1969,1941,61,61,60,0,0,4.59
+https://lichess.org/sWr2DWDL,Rated Bullet game,1728,1712,108,108,98,0,0,4.22
+https://lichess.org/810FlOW1,Rated Bullet game,2124,2164,54,54,51,0,0,3.46
+https://lichess.org/qapOfLfG,Rated Bullet game,2148,2191,79,79,73,0,0,5.2
+https://lichess.org/LUlFsMND,Rated Blitz game,1637,1646,74,74,67,0,0,4.61
+https://lichess.org/MU5DDeGh,Rated Bullet game,2475,2661,108,108,101,1,0,6.24
+https://lichess.org/ethylCvE,Rated Blitz game,1709,1710,90,90,86,0,0,4.46
+https://lichess.org/jZvglOHf,Rated Blitz game,1785,1788,108,108,98,0,0,5.92
+https://lichess.org/La0ep17T,Rated Blitz game,1793,1841,63,63,61,0,0,4.12
+https://lichess.org/DLQQi0UU,Rated Blitz game,1738,1739,135,135,123,0,0,7.25
+https://lichess.org/FzUKWeiM,Rated UltraBullet game,2192,2019,104,104,95,1,0,8.48
+https://lichess.org/paRk2eF2,Rated Blitz game,2021,1982,59,59,50,0,0,3.81
+https://lichess.org/70PKEcJ4,Rated Blitz game,2620,2511,47,47,44,0,0,3.92
+https://lichess.org/DJxAjMAA,Rated Blitz game,2241,2186,165,165,154,0,0,10.01
+https://lichess.org/jLzq8rpp,Rated Blitz game,1887,1888,118,118,115,0,0,7.2
+https://lichess.org/zlRzWwnQ,Rated Blitz game,1850,1873,87,87,76,0,0,6.65
+https://lichess.org/0TI78VL3,Rated Blitz game,1751,1753,38,38,34,0,0,5.79
+https://lichess.org/aVmEi4Iz,Rated Blitz game,1793,1791,104,104,101,0,0,4.35
+https://lichess.org/tpYbjXmZ,Rated Blitz game,2059,2075,68,68,63,1,0,6.63
+https://lichess.org/TKOCI4mG,Rated Blitz game,1967,1993,118,118,111,0,0,5.64
+https://lichess.org/jk0NWsHB,Rated Blitz game,2024,2030,74,74,71,0,0,7.3
+https://lichess.org/E4170TwA,Rated Bullet game,1570,1606,34,34,32,0,0,2.39
+https://lichess.org/Ap4EB651,Rated Blitz game,1637,1604,133,133,93,0,0,4.45
+https://lichess.org/mlUaZxq6,Rated Bullet game,1949,1938,51,51,49,0,0,4.48
+https://lichess.org/Eb5YkZ8v,Rated Bullet game,1637,1606,42,42,42,0,0,2.75
+https://lichess.org/53kupFFH,Rated Bullet game,2266,2337,80,80,72,0,0,4.09
+https://lichess.org/kKD6mYsR,Rated Bullet game,1525,1527,69,69,68,0,0,3.85
+https://lichess.org/QGiW8RAq,Rated Bullet game,2249,2161,80,80,73,0,0,4.29
+https://lichess.org/kWd9NhLp,Rated Bullet game,1717,1748,53,53,50,0,0,4.35
+https://lichess.org/mf8cpl4j,Rated Bullet game,1824,1820,36,36,35,0,0,2.11
+https://lichess.org/TAz8OnVg,Rated Bullet game,1913,1882,89,89,85,0,0,8.85
+https://lichess.org/lVgcxeEG,Rated Bullet game,1758,1779,45,45,42,0,0,2.72
+https://lichess.org/lhrEVOKk,Rated Bullet game,1715,1714,85,85,77,0,0,4.68
+https://lichess.org/otryWeWr,Rated Bullet game,2001,1984,86,86,81,0,0,6.88
+https://lichess.org/aLKsUrng,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1913,1919,70,70,68,0,0,4.53
+https://lichess.org/kqg7wimQ,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1925,1959,75,75,68,0,0,3.77
+https://lichess.org/ZGHnzIZQ,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1909,1907,76,76,69,0,0,4.08
+https://lichess.org/RN5BZL68,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1995,1997,104,104,94,0,0,5.19
+https://lichess.org/By4ZV9kP,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1865,1875,52,52,49,0,0,2.72
+https://lichess.org/vBzfgKT3,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1893,1880,76,76,70,0,0,4.84
+https://lichess.org/YnGihOLg,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1851,1853,57,57,55,0,0,3.58
+https://lichess.org/o0ertJ6V,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1728,1740,69,69,60,0,0,3.51
+https://lichess.org/1mpbHw2e,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1842,1841,82,82,76,0,0,4.02
+https://lichess.org/wRexGBPK,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1786,1785,28,28,25,0,0,1.56
+https://lichess.org/QVgXx39H,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1743,1749,54,54,52,0,0,6.15
+https://lichess.org/TBwjuiyP,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1750,1785,56,56,52,0,0,3.3
+https://lichess.org/vPyoTXhZ,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1817,1810,130,130,124,1,0,7.05
+https://lichess.org/tQTwKkOm,Rated Blitz game,1508,1500,11,11,11,0,0,0.46
+https://lichess.org/50lOh9Xn,Rated Blitz game,1685,1672,38,38,37,0,0,3.32
+https://lichess.org/tJjbbWmv,Rated Blitz game,1590,1556,49,49,49,0,0,2.86
+https://lichess.org/1M9tDjuy,Rated Bullet game,2098,2102,122,122,112,2,0,23.1
+https://lichess.org/C5iXt011,Rated Blitz game,1781,1789,46,46,38,0,0,4.01
+https://lichess.org/JZ2nQ2Tj,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1801,1808,84,84,78,0,0,9.48
+https://lichess.org/KnP3S0FC,Rated Rapid game,1767,1784,75,75,73,0,0,3.55
+https://lichess.org/XLw3O1DB,Rated Blitz game,1803,1804,117,117,109,0,0,4.6
+https://lichess.org/BWoLYJo4,Rated Blitz game,1842,1882,53,53,49,0,0,4.97
+https://lichess.org/ZcyB51Be,Rated Rapid game,1559,1549,103,103,101,0,0,6.9
+https://lichess.org/qCGLWX8h,Rated Rapid game,1724,1719,94,94,85,0,0,6.25
+https://lichess.org/AeMtQWZi,Rated Rapid game,1973,1915,80,80,76,0,0,4.72
+https://lichess.org/fPL2WGIs,Rated Rapid game,1588,1588,53,53,44,0,0,7.08
+https://lichess.org/dQTWVYOH,Rated Rapid game,1694,1691,121,121,109,0,0,6.52
+https://lichess.org/VHocYdLc,Rated Blitz game,2028,1975,30,30,29,0,0,1.57
+https://lichess.org/oejJqntr,Rated Rapid game,1680,1651,164,164,150,0,0,8.22
+https://lichess.org/L0vDZqwr,Rated Blitz game,1665,1870,88,88,86,0,0,4.54
+https://lichess.org/twaLQIP4,Rated Blitz game,1859,1929,95,95,86,0,0,4.11
+https://lichess.org/m6BUUUwb,Rated Blitz game,1548,1514,28,28,27,0,0,1.66
+https://lichess.org/LRTTsbQd,Rated Rapid game,1603,1632,118,118,94,0,0,6.61
+https://lichess.org/RDlFE3k4,Rated Blitz game,2262,2304,58,58,56,0,0,4.38
+https://lichess.org/zQKCxtDz,Rated Bullet game,1536,1533,40,40,36,0,0,2.15
+https://lichess.org/TChVPmK5,Rated Blitz game,1559,1562,80,80,77,0,0,3.74
+https://lichess.org/TxsspRGt,Rated Blitz game,1763,1779,112,112,107,1,0,3.47
+https://lichess.org/NhHt6Xx4,Rated Blitz game,1629,1635,114,114,105,0,0,9.04
+https://lichess.org/ERyJdlaa,Rated Bullet game,2049,2038,43,43,43,0,0,2.53
+https://lichess.org/5rx2yHHU,Rated Bullet game,2036,2024,124,124,112,0,0,5.15
+https://lichess.org/gEwzYBT7,Rated Bullet game,1943,1962,46,46,44,0,0,2.51
+https://lichess.org/TZy9Tcqz,Rated Bullet game,1556,1575,90,90,83,0,0,2.97
+https://lichess.org/pdPU1Bs5,Rated Bullet game,1997,2020,23,23,23,0,0,1.09
+https://lichess.org/cGiWPg7s,Rated Bullet game,1611,1617,96,96,85,0,0,3.86
+https://lichess.org/y0pfJkhW,Rated Bullet game,1942,1916,48,48,43,0,0,2.79
+https://lichess.org/UrSvVn0g,Rated Bullet game,2236,2234,14,14,14,0,0,0.84
+https://lichess.org/fYUb5sw2,Rated Bullet game,1739,1716,93,93,89,0,0,3.56
+https://lichess.org/1tqmvspT,Rated Bullet game,1705,1661,74,74,68,0,0,4.07
+https://lichess.org/X6tqFS36,Rated Bullet game,2065,2031,69,69,65,0,0,4.28
+https://lichess.org/4Gt09zRc,Rated Bullet game,1610,1531,57,57,54,0,0,4.69
+https://lichess.org/luqJ3t1Z,Rated Bullet game,2083,2081,79,79,75,0,0,3.8
+https://lichess.org/ywlwmrdI,Rated Bullet game,1551,1656,79,79,74,0,0,3.52
+https://lichess.org/oGLUUrj0,Rated Bullet game,1522,1531,81,81,76,0,0,5.44
+https://lichess.org/MUMShgSC,Rated Bullet game,1903,1960,45,45,45,0,0,3.98
+https://lichess.org/7MSpSyTb,Rated Bullet game,2354,2393,84,84,76,0,0,9.42
+https://lichess.org/FrsGba3u,Rated Blitz game,1994,1958,85,85,77,0,0,5.3
+https://lichess.org/wsyiypwk,Rated Blitz game,1977,1975,57,57,55,0,0,3.65
+https://lichess.org/X0pSMtkv,Rated Blitz game,1761,1688,72,72,65,0,0,3.46
+https://lichess.org/ruiaR2yZ,Rated Rapid game,1724,1758,131,131,124,0,0,7.43
+https://lichess.org/DrVxmDAF,Rated Blitz game,1888,1881,104,104,98,0,0,3.8
+https://lichess.org/QPG1Oj7l,Rated Blitz game,1791,1806,81,81,77,0,0,6.73
+https://lichess.org/eS7eaA6k,Rated Blitz game,1552,1678,25,25,25,0,0,1.18
+https://lichess.org/PdwtdDdZ,Rated Blitz game,1735,1867,37,37,37,0,0,2.15
+https://lichess.org/HPtjlLjg,Rated Blitz game,1821,1835,66,66,64,0,0,3.69
+https://lichess.org/LlMRqydh,Rated Blitz game,1582,1611,51,51,49,0,0,2.55
+https://lichess.org/BoqtGj0K,Rated Bullet game,1911,1893,107,107,104,0,0,4.58
+https://lichess.org/VPAZ3iGY,Rated Blitz game,1984,1895,89,89,74,0,0,3.74
+https://lichess.org/hH1dga9x,Rated Blitz game,2335,2448,92,92,84,0,0,4.61
+https://lichess.org/AhjsZfA0,Rated Bullet game,1923,1941,48,48,47,0,0,2.55
+https://lichess.org/92zJ3REq,Rated Bullet game,2312,2202,32,32,29,0,0,1.35
+https://lichess.org/rODqcIte,Rated Blitz game,1728,1706,70,70,69,0,0,4.1
+https://lichess.org/dzdlH5KF,Rated Blitz game,1533,1527,76,76,74,0,0,3.49
+https://lichess.org/8PmaiDVz,Rated Bullet game,2080,2049,51,51,46,0,0,2.35
+https://lichess.org/WP9BV2tr,Rated Bullet game,2006,2002,96,96,89,0,0,3.87
+https://lichess.org/leK8AKHZ,Rated Bullet game,1508,1524,62,62,54,0,0,2.45
+https://lichess.org/gOUsJi4r,Rated Bullet game,1664,1755,40,40,39,0,0,3.55
+https://lichess.org/4kvpWLMQ,Rated Bullet game,1844,1775,42,42,40,0,0,2.3
+https://lichess.org/g6iSOnzI,Rated Bullet game,1626,1648,111,111,106,0,0,5.17
+https://lichess.org/2QqzCwTo,Rated Bullet game,1613,1545,73,73,69,0,0,6.28
+https://lichess.org/Gz338t2i,Rated Blitz game,1591,1598,25,25,23,0,0,1.28
+https://lichess.org/qveu9TM0,Rated Blitz game,1661,1615,73,73,67,0,0,2.96
+https://lichess.org/wvGkdIy5,Rated Bullet game,1948,1954,75,75,74,0,0,6.26
+https://lichess.org/mLGoZim8,Rated Blitz game,1696,1722,16,16,14,0,0,0.77
+https://lichess.org/zm2AiW1C,Rated Rapid game,2027,2152,160,160,156,0,0,4.85
+https://lichess.org/IlUrug84,Rated Blitz game,2137,2259,98,98,89,0,0,3.5
+https://lichess.org/HLOtHPsH,Rated Blitz game,2033,2033,61,61,59,0,0,3.01
+https://lichess.org/jyZc76JR,Rated Bullet game,1589,1583,44,44,42,0,0,2.43
+https://lichess.org/TUtu0dAQ,Rated Bullet game,1900,1882,50,50,44,0,0,10.71
+https://lichess.org/ijjaPkQ0,Rated Blitz game,2888,2594,53,53,46,0,0,2.8
+https://lichess.org/Y5oJwJ1d,Rated Bullet game,1539,1538,57,57,56,0,0,3.12
+https://lichess.org/tQi17t9S,Rated Blitz game,1780,1795,30,30,30,0,0,1.63
+https://lichess.org/C8YAHH3z,Rated Blitz game,1668,1662,33,33,32,0,0,3.71
+https://lichess.org/9nHjaB8x,Rated Blitz game,1896,1859,66,66,63,0,0,3.71
+https://lichess.org/xs2Oy4zG,Rated Blitz game,1758,1750,68,68,68,0,0,3.52
+https://lichess.org/OTMWV31R,Rated Blitz game,1635,1660,63,63,58,0,0,4.39
+https://lichess.org/GS8o7pzO,Rated Blitz game,1580,1591,143,143,128,0,0,5.84
+https://lichess.org/30recddl,Rated Blitz tournament https://lichess.org/tournament/HPB84g1c,1869,1885,129,129,121,0,0,4.55
+https://lichess.org/ixll2ZI9,Rated Blitz tournament https://lichess.org/tournament/HPB84g1c,1958,2117,85,85,81,0,0,5.55
+https://lichess.org/J4aTcVON,Rated Blitz game,1938,2006,98,98,92,0,0,6.63
+https://lichess.org/FIptaLhU,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1879,1869,42,42,36,0,0,1.79
+https://lichess.org/2kU5gj4m,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1766,1729,74,74,72,0,0,2.62
+https://lichess.org/hffF8BhD,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2023,2024,96,96,92,1,0,7.3
+https://lichess.org/zYRln77v,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2181,2406,92,92,86,0,0,4.42
+https://lichess.org/mYQmSNY5,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1988,2022,78,78,75,0,0,3.76
+https://lichess.org/UlQRdipP,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2111,2095,50,50,46,0,0,5.39
+https://lichess.org/Xk0lPvig,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,2048,2042,54,54,50,0,0,2.58
+https://lichess.org/cJsprccQ,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,2021,2027,48,48,47,0,0,2.7
+https://lichess.org/7PBa90MB,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,2270,2139,110,110,94,0,0,4.85
+https://lichess.org/lzb6MNER,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,2072,2072,98,98,85,0,0,4.74
+https://lichess.org/q3GQ9gXP,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1976,2013,91,91,87,0,0,3.21
+https://lichess.org/RIrDXCIz,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1890,1906,44,44,41,0,0,2.47
+https://lichess.org/cD40EOho,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,2120,2074,84,84,79,0,0,5.91
+https://lichess.org/FNglxnQ5,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1826,1837,78,78,77,0,0,3.58
+https://lichess.org/oqmGyyUL,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1921,1942,114,114,107,0,0,5.68
+https://lichess.org/6ZIXKy88,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1646,1639,108,108,103,0,0,3.62
+https://lichess.org/3oqE8s62,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1597,1637,73,73,72,0,0,3.04
+https://lichess.org/kdLYHQH9,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1761,1753,56,56,55,0,0,4.43
+https://lichess.org/yPEDo9jG,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1529,1507,107,107,91,0,0,3.84
+https://lichess.org/vbYCeAgR,Rated Blitz game,1688,1681,52,52,49,0,0,3.04
+https://lichess.org/4Djmx15L,Rated Blitz game,2131,2028,47,47,44,0,0,2.79
+https://lichess.org/PS80e57F,Rated Blitz game,1712,1719,65,65,57,0,0,3.45
+https://lichess.org/lwXgvm6G,Blitz swiss https://lichess.org/swiss/NFn8gQCg,2003,1947,19,19,19,0,0,0.93
+https://lichess.org/OzHYX6rq,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1665,1653,113,113,108,0,0,7.21
+https://lichess.org/gLZzf0uL,Rated Blitz game,1737,1741,167,167,155,0,0,5.13
+https://lichess.org/2tNuEwG2,Blitz swiss https://lichess.org/swiss/NFn8gQCg,1714,1880,57,57,53,0,0,3.24
+https://lichess.org/4to7zToq,Blitz swiss https://lichess.org/swiss/NFn8gQCg,1928,1704,63,63,56,0,0,2.92
+https://lichess.org/H1zazkpe,Blitz swiss https://lichess.org/swiss/NFn8gQCg,2049,1768,59,59,57,0,0,3.44
+https://lichess.org/zvpjet0a,Blitz swiss https://lichess.org/swiss/NFn8gQCg,1996,2035,54,54,51,0,0,3.34
+https://lichess.org/gZeQ09Qo,Rated Blitz game,1569,1554,60,60,52,0,0,2.75
+https://lichess.org/g5WTeNpS,Blitz swiss https://lichess.org/swiss/NFn8gQCg,2232,2119,157,157,131,0,0,4.16
+https://lichess.org/yeF4dpEo,Rated Blitz game,1748,1769,138,138,131,0,0,7.88
+https://lichess.org/i1W2I6dE,Blitz swiss https://lichess.org/swiss/NFn8gQCg,2132,2183,106,106,103,0,0,4.48
+https://lichess.org/2FyYFDJr,Rated Blitz game,1883,1878,104,104,86,0,0,3.77
+https://lichess.org/RWedjKBO,Rated Blitz game,1810,1860,96,96,91,0,0,4.46
+https://lichess.org/5NV3iRmX,Rated Blitz game,2018,1933,37,37,37,0,0,2.08
+https://lichess.org/sbLuYTSX,Rated Blitz game,1582,1596,75,75,70,0,0,3.44
+https://lichess.org/wolxFfsR,Rated Blitz game,1890,1903,57,57,50,0,0,2.58
+https://lichess.org/oe7N2vWU,Rated Blitz game,1883,2029,43,43,40,0,0,3.88
+https://lichess.org/BPa9nsmf,Rated Blitz game,1697,1695,103,103,88,0,0,5.44
+https://lichess.org/iSfUiSH4,Rated Blitz game,1858,1818,67,67,65,0,0,4.54
+https://lichess.org/KYHWPnfj,Rated Blitz game,1737,1729,54,54,53,0,0,4.5
+https://lichess.org/huOtNmga,Rated Blitz game,1659,1635,122,122,113,0,0,7.81
+https://lichess.org/2XIGvY2e,Rated Blitz game,2083,2066,59,59,53,0,0,4.23
+https://lichess.org/slYKHsAT,Rated Blitz game,2203,2278,82,82,75,0,0,3.91
+https://lichess.org/pvizjzz7,Rated Blitz game,1752,1757,126,126,123,0,0,4.31
+https://lichess.org/bNqu1n2S,Rated Blitz game,2100,2130,82,82,76,0,0,8.46
+https://lichess.org/Cm3MTbc1,Rated Blitz game,1500,1530,96,96,81,0,0,4.97
+https://lichess.org/8xo37Z7Q,Rated Blitz game,2005,2016,78,78,67,0,0,4.42
+https://lichess.org/Az4WqS7v,Rated Blitz game,1968,1977,55,55,52,0,0,2.84
+https://lichess.org/CSTTgn9w,Rated Blitz game,1663,1641,91,91,88,0,0,3.99
+https://lichess.org/dXRtNgqO,Rated Blitz game,1538,1518,28,28,28,0,0,1.6
+https://lichess.org/vgmpu3bY,Rated Blitz game,2143,2126,60,60,57,0,0,4.51
+https://lichess.org/Ry0sNbOa,Rated Blitz game,1648,1535,39,39,38,0,0,4.87
+https://lichess.org/aNK4UdUM,Rated Blitz game,1803,1779,10,10,10,0,0,0.31
+https://lichess.org/7uKRbkQg,Rated Blitz game,2090,2066,60,60,60,0,0,4.64
+https://lichess.org/JDBbvRKB,Rated Blitz game,1562,1593,179,179,146,0,0,6.61
+https://lichess.org/db5o2Ep2,Rated Blitz game,2034,2023,41,41,39,0,0,1.71
+https://lichess.org/V1xwTPds,Rated Blitz game,1691,1730,42,42,41,0,0,4.12
+https://lichess.org/0wao7kq4,Rated Blitz game,1924,1914,136,136,132,0,0,4.03
+https://lichess.org/20N0J4ho,Rated Bullet game,1688,1701,51,51,50,0,0,3.27
+https://lichess.org/OYVMdNVc,Rated Bullet game,1903,1905,53,53,49,0,0,2.55
+https://lichess.org/0zEnkmvq,Rated Bullet game,1988,1990,53,53,46,0,0,3.05
+https://lichess.org/UbaopZAY,Rated Bullet game,2553,2637,60,60,54,0,0,4.35
+https://lichess.org/qiDQnOrz,Rated Bullet game,1630,1649,107,107,103,0,0,5.9
+https://lichess.org/pXr8UPFo,Rated Bullet game,2111,2112,84,84,81,0,0,3.5
+https://lichess.org/96kEiKY6,Rated Bullet game,1947,1974,58,58,50,0,0,3.01
+https://lichess.org/V45CGWRE,Rated Bullet game,1922,1919,51,51,50,0,0,2.75
+https://lichess.org/jfebWXbX,Rated Bullet game,1863,1879,44,44,42,0,0,3.73
+https://lichess.org/CvGuK7Wl,Rated Bullet game,2318,2287,73,73,72,0,0,5.08
+https://lichess.org/nOdsRaBT,Rated Blitz game,2022,2002,122,122,110,0,0,4.1
+https://lichess.org/HgZk9gje,Rated Blitz game,1883,1866,61,61,59,0,0,4.8
+https://lichess.org/UKWsom51,Rated Blitz game,1809,1807,57,57,55,0,0,3.23
+https://lichess.org/RptURyFg,Rated Blitz game,1759,1781,123,123,118,0,0,3.86
+https://lichess.org/PZyl8eJK,Rated Bullet game,1820,1811,79,79,66,0,0,3.43
+https://lichess.org/bXo6npza,Rated Blitz game,1920,1926,75,75,72,0,0,7.52
+https://lichess.org/F65RwNif,Rated Bullet game,2161,2168,84,84,82,0,0,6.02
+https://lichess.org/ShWH4r3S,Rated Bullet game,1703,1716,102,102,94,0,0,4.22
+https://lichess.org/zFlFMcXF,Rated Bullet game,2011,2056,84,84,74,0,0,6.69
+https://lichess.org/KHrtXMko,Rated Bullet game,2248,2194,120,120,113,0,0,7.96
+https://lichess.org/SWAbeQcJ,Rated Bullet game,2124,2156,59,59,57,0,0,3.44
+https://lichess.org/O4PFyoEt,Rated Bullet game,1767,1793,64,64,56,0,0,5.67
+https://lichess.org/Z8KpLVl0,Rated Bullet game,1896,1809,118,118,106,0,0,12.03
+https://lichess.org/yWAxGt5B,Rated Bullet game,1674,1655,127,127,114,0,0,3.15
+https://lichess.org/i0XRuU78,Rated Bullet game,1998,1908,76,76,70,0,0,4.89
+https://lichess.org/0R8UhRYP,Rated Rapid game,1812,1776,39,39,39,0,0,2.34
+https://lichess.org/7pxM2PDw,Rated Bullet game,1865,1818,69,69,59,0,0,4.45
+https://lichess.org/gAWsjsou,Rated Rapid game,1535,1567,45,45,44,0,0,3.21
+https://lichess.org/XHpmmQGO,Rated Bullet game,1573,1583,53,53,50,0,0,5.95
+https://lichess.org/qNRlTSDM,Rated Bullet game,2102,2074,88,88,85,0,0,4.82
+https://lichess.org/LQFMXYvR,Rated Rapid game,1501,1627,78,78,69,0,0,3.48
+https://lichess.org/9y7QZw6s,Rated Rapid game,1660,1755,72,72,69,0,0,3.93
+https://lichess.org/tGcwZAN4,Rated Rapid game,2201,2283,74,74,67,0,0,4.53
+https://lichess.org/PAw1UuqW,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1618,1653,83,83,79,0,0,4.7
+https://lichess.org/wIrYVqpS,Rated Rapid game,1646,1641,96,96,89,0,0,5.38
+https://lichess.org/I4X2np0L,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2272,2178,107,107,104,0,0,5.4
+https://lichess.org/HxQU5oWV,Rated Blitz game,2062,2066,39,39,36,0,0,2.22
+https://lichess.org/VVvrtvqt,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1573,1565,38,38,36,0,0,3.48
+https://lichess.org/nOM8Jg56,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2203,1908,87,87,76,0,0,3.93
+https://lichess.org/DyMqToOD,Rated Bullet game,2007,2047,34,34,34,0,0,2.2
+https://lichess.org/LzHJIt09,Rated Bullet game,2244,2238,46,46,46,0,0,2.83
+https://lichess.org/9YgNkcdK,Rated Bullet game,1839,1831,77,77,73,0,0,4.91
+https://lichess.org/Ey3gkqWF,Rated Bullet game,2762,2667,97,97,89,0,0,5.56
+https://lichess.org/cVCDoPrr,Rated Rapid game,2137,2078,10,10,10,0,0,0.27
+https://lichess.org/WcJDVS5J,Rated Bullet game,1931,1944,124,124,112,0,0,4.67
+https://lichess.org/D36xdydr,Rated Bullet game,2062,2115,90,90,84,0,0,5.44
+https://lichess.org/q2atHAfG,Rated Rapid game,1655,1667,42,42,42,0,0,3.0
+https://lichess.org/v6NWPvHS,Rated Bullet game,1888,1916,45,45,42,0,0,4.85
+https://lichess.org/re0nVPmj,Rated Bullet game,2272,2351,77,77,73,0,0,9.71
+https://lichess.org/8bFvm6v9,Rated Bullet game,1766,1836,87,87,78,1,0,9.36
+https://lichess.org/Nm34Eejx,Rated Rapid game,1594,1527,88,88,84,0,0,3.47
+https://lichess.org/hYho9jMs,Rated Rapid game,1734,1737,74,74,71,0,0,3.33
+https://lichess.org/ZdaeGWxr,Rated Rapid game,2021,2019,63,63,58,0,0,3.42
+https://lichess.org/S7lD9TPu,Rated Blitz game,1717,1696,58,58,52,0,0,3.61
+https://lichess.org/2tozatMa,Rated Blitz game,2200,2143,23,23,21,0,0,1.12
+https://lichess.org/VFiYoH9k,Rated Rapid game,1810,1904,96,96,94,0,0,5.73
+https://lichess.org/eyXUoeT0,Rated Rapid game,2060,2123,95,95,93,0,0,8.06
+https://lichess.org/h3bbVhGd,Rated Blitz game,2052,2060,78,78,75,0,0,3.95
+https://lichess.org/nOuh6Jiy,Rated Blitz game,1658,1618,69,69,67,0,0,3.26
+https://lichess.org/eE10C4Vf,Rated Blitz game,1977,1877,104,104,101,0,0,4.53
+https://lichess.org/wbqYQaq4,Rated Bullet game,2229,2183,75,75,67,0,0,7.53
+https://lichess.org/ORRW3ndC,Rated Blitz game,2013,2048,25,25,24,0,0,1.55
+https://lichess.org/CeZkcR1z,Rated Blitz game,2263,2202,184,184,177,1,0,7.99
+https://lichess.org/jtZgjttI,Rated Blitz game,1871,1824,54,54,53,0,0,3.54
+https://lichess.org/Szk5KmkL,Rated Classical game,1676,1682,71,71,57,0,0,2.73
+https://lichess.org/3adOb90L,Rated Blitz game,1904,1939,93,93,88,0,0,5.22
+https://lichess.org/1ekRNueP,Rated Blitz game,2413,2495,150,150,137,0,0,7.13
+https://lichess.org/fXbu63zB,Rated Bullet game,2190,2171,62,62,58,0,0,3.74
+https://lichess.org/H4CzqhgG,Rated Classical game,1551,1592,91,91,79,0,0,5.77
+https://lichess.org/dcOlBMK3,Rated Rapid game,1807,1821,106,106,91,0,0,5.42
+https://lichess.org/zMvmKfF4,Rated Bullet game,1953,1992,39,39,36,0,0,3.06
+https://lichess.org/7bSGY2Ov,Rated Bullet game,1544,1522,58,58,55,0,0,3.21
+https://lichess.org/3E1haQ5I,Rated Bullet game,1606,1612,48,48,45,0,0,2.95
+https://lichess.org/F7sSFxdP,Rated Bullet game,1932,2006,53,53,50,0,0,3.41
+https://lichess.org/OuWLEJPM,Rated Blitz game,2318,2384,60,60,57,0,0,11.37
+https://lichess.org/Lrbm2BqL,Rated Bullet game,2123,2234,79,79,71,0,0,4.68
+https://lichess.org/dBnj5OVA,Rated Bullet game,2032,2057,70,70,67,0,0,2.24
+https://lichess.org/ko1IfigP,Rated Bullet game,1678,1678,85,85,80,0,0,5.75
+https://lichess.org/YtXhp0xL,Rated Bullet game,1874,1815,47,47,46,0,0,3.63
+https://lichess.org/WU4fB67n,Rated UltraBullet game,1720,1707,58,58,57,0,0,2.95
+https://lichess.org/she0PVQO,Rated Bullet game,2494,2558,74,74,72,0,0,8.52
+https://lichess.org/kMNx1BeM,Rated Bullet game,2576,2567,129,129,121,0,0,6.18
+https://lichess.org/4RUVxMG3,Rated Bullet game,2363,2420,53,53,52,0,0,7.14
+https://lichess.org/04mqr87R,Rated Bullet game,1654,1682,50,50,48,0,0,3.47
+https://lichess.org/rxSlUNa6,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1788,1890,53,53,50,0,0,3.11
+https://lichess.org/BMteozgT,Rated Bullet game,1573,1573,124,124,115,0,0,10.88
+https://lichess.org/NWWJfhpd,Rated Rapid game,1935,1911,26,26,25,0,0,1.48
+https://lichess.org/RUvo48oX,Rated Bullet game,2350,2300,85,85,81,0,0,8.9
+https://lichess.org/3QJtpmzH,Rated Rapid game,1543,1685,74,74,71,0,0,4.18
+https://lichess.org/D9r8xmKb,Rated Rapid game,1702,1660,54,54,53,0,0,2.87
+https://lichess.org/rnS4ig7x,Rated Rapid game,1747,1762,41,41,40,0,0,2.62
+https://lichess.org/kNJvOSod,Rated Rapid game,2032,1975,89,89,88,0,0,5.61
+https://lichess.org/kuCFSsSE,Rated Rapid game,2095,2050,74,74,70,0,0,6.68
+https://lichess.org/u7g5sfbv,Rated Blitz game,2289,2257,118,118,113,0,0,4.73
+https://lichess.org/gSScRUJn,Rated Rapid game,1681,1706,52,52,50,0,0,2.85
+https://lichess.org/THwUaE0z,Rated Bullet game,1586,1521,36,36,36,0,0,2.12
+https://lichess.org/cqNedS0n,Rated Bullet game,2135,2136,78,78,74,0,0,3.92
+https://lichess.org/xAtguxUX,Rated Bullet game,2262,2232,74,74,69,0,0,2.69
+https://lichess.org/0Ez6FL99,Rated Bullet game,2181,2228,132,132,121,0,0,5.25
+https://lichess.org/G6HadPFw,Rated Bullet game,1796,1907,102,102,99,0,0,3.65
+https://lichess.org/NR3INCkZ,Rated Bullet game,2218,2222,56,56,53,0,0,3.91
+https://lichess.org/3h3zGFUX,Rated Bullet game,2213,2327,81,81,74,0,0,4.27
+https://lichess.org/8AHVDg3y,Rated Bullet game,2190,2200,84,84,78,0,0,4.32
+https://lichess.org/ylkhn6jI,Rated Bullet game,2084,2141,74,74,71,0,0,4.5
+https://lichess.org/DGUxhAg7,Rated Bullet game,2181,2169,52,52,49,0,0,3.03
+https://lichess.org/rgccUn0Q,Rated Bullet game,1918,1925,79,79,70,0,0,7.06
+https://lichess.org/IAgndjVE,Rated Bullet game,1590,1595,46,46,42,0,0,2.08
+https://lichess.org/HxyPiSm9,Rated Bullet game,1766,1789,86,86,82,0,0,5.57
+https://lichess.org/MhZ1yMwy,Rated Bullet game,1609,1635,55,55,55,0,0,3.96
+https://lichess.org/lwVUZPrE,Rated Bullet game,2449,2472,74,74,73,0,0,5.32
+https://lichess.org/uCQe2HPH,Rated Bullet game,2027,2002,104,104,97,0,0,5.25
+https://lichess.org/JfeDFYvb,Rated Bullet game,2049,2147,130,130,116,0,0,2.89
+https://lichess.org/Q4Q1yCYi,Rated Bullet game,2078,2163,54,54,54,0,0,4.09
+https://lichess.org/PddA5QS4,Rated Classical game,1893,1825,72,72,69,0,0,3.53
+https://lichess.org/e9A5CK23,Rated Blitz game,2002,2002,50,50,48,0,0,3.26
+https://lichess.org/58AMHFzb,Rated Blitz game,1694,1674,75,75,73,0,0,3.85
+https://lichess.org/6YtFpgK6,Rated Bullet game,1727,1739,70,70,61,0,0,3.1
+https://lichess.org/dLYdzPEq,Rated Classical game,1706,1749,88,88,83,0,0,6.8
+https://lichess.org/n70Iypfn,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1790,1859,60,60,58,0,0,3.56
+https://lichess.org/vfDLjZVA,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1894,2073,74,74,70,0,0,4.94
+https://lichess.org/PguHqO3i,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1758,1685,55,55,55,0,0,3.4
+https://lichess.org/VRXlJV6l,Rated Blitz tournament https://lichess.org/tournament/2KYPnTVR,1675,1523,57,57,54,0,0,3.96
+https://lichess.org/oG6C3CAQ,Rated Blitz game,1709,1708,56,56,54,0,0,3.41
+https://lichess.org/V3DTJhTh,Rated Blitz game,1866,1751,16,16,16,0,0,0.74
+https://lichess.org/KgrupStI,Rated Blitz game,1732,1717,43,43,42,0,0,2.76
+https://lichess.org/7RrRvFKQ,Rated Blitz game,1684,1646,149,149,138,0,0,4.73
+https://lichess.org/WGJr9sT7,Rated Blitz game,1790,1769,64,64,63,0,0,6.27
+https://lichess.org/ndLVto3N,Rated Blitz game,1741,1747,117,117,108,0,0,4.1
+https://lichess.org/t3EetVly,Rated Blitz game,2008,1986,32,32,30,0,0,1.87
+https://lichess.org/shZfrCDK,Rated Blitz game,1534,1530,25,25,24,0,0,1.56
+https://lichess.org/w8fzwqln,Rated Blitz game,2021,2022,38,38,38,0,0,2.47
+https://lichess.org/JJ1a82b0,Rated Blitz game,1972,1900,119,119,112,0,0,4.51
+https://lichess.org/ucu1kjbJ,Rated Blitz game,1881,1865,51,51,51,0,0,3.14
+https://lichess.org/gEze7UlJ,Rated Blitz game,2149,2253,88,88,82,0,0,4.63
+https://lichess.org/Nus6rgiP,Rated Bullet game,1550,1550,49,49,45,0,0,2.62
+https://lichess.org/NnB7YKvt,Rated Bullet game,1560,1628,53,53,53,0,0,2.74
+https://lichess.org/d9G9Jb55,Rated Bullet game,1752,1785,98,98,95,0,0,4.46
+https://lichess.org/6YWsxDOF,Rated Blitz game,1914,1888,84,84,78,0,0,5.32
+https://lichess.org/pjVX4S34,Rated Bullet game,1964,1935,41,41,40,0,0,2.01
+https://lichess.org/b3vn3aQu,Rated Bullet game,2161,2135,102,102,100,0,0,4.21
+https://lichess.org/DdmnXogp,Rated Bullet game,1830,1803,55,55,53,0,0,3.03
+https://lichess.org/Qs59Qaso,Rated Blitz game,2107,2059,141,141,124,1,0,11.11
+https://lichess.org/TtAkTWV8,Rated Bullet game,2012,1994,116,116,109,0,0,3.59
+https://lichess.org/vyuqGBJ5,Rated Bullet game,1841,1882,73,73,63,0,0,3.33
+https://lichess.org/iGO9czOr,Rated Bullet game,2220,2166,35,35,35,0,0,2.33
+https://lichess.org/IHV5TBON,Rated Bullet game,2052,2046,84,84,80,0,0,4.59
+https://lichess.org/chP1Gn0V,Rated Bullet game,2073,2126,65,65,60,0,0,3.04
+https://lichess.org/nv2UIY1a,Rated Bullet game,2600,2640,102,102,96,0,0,4.29
+https://lichess.org/hTcvaMgr,Rated Rapid game,1562,1638,84,84,72,0,0,4.18
+https://lichess.org/b8lN83rj,Rated Bullet game,2781,2729,114,114,106,0,0,5.43
+https://lichess.org/KReo1MpS,Rated Rapid game,1810,1940,76,76,71,0,0,4.81
+https://lichess.org/yrbCgzYt,Rated Rapid game,1685,1677,79,79,67,0,0,4.49
+https://lichess.org/iGauD8i5,Rated Bullet game,1741,1715,40,40,38,0,0,6.74
+https://lichess.org/nylkCvKs,Rated Rapid game,2122,2135,39,39,36,0,0,2.21
+https://lichess.org/K0mNcOOS,Rated Rapid game,1788,1773,78,78,74,0,0,3.38
+https://lichess.org/AWHCTBoF,Rated Bullet game,2348,2335,96,96,80,0,0,2.89
+https://lichess.org/uEb7otKh,Rated Bullet game,2204,2156,48,48,47,0,0,3.16
+https://lichess.org/hrGEjHo9,Rated Bullet game,2009,2009,68,68,60,0,0,3.46
+https://lichess.org/v4jxxULy,Rated Bullet game,2349,2433,116,116,110,0,0,5.24
+https://lichess.org/IUyxkZko,Rated Bullet game,1875,1879,30,30,29,0,0,1.45
+https://lichess.org/fh3hOLWr,Rated Rapid game,2106,2084,142,142,134,0,0,7.35
+https://lichess.org/AV81hydy,Rated Bullet game,1723,1673,124,124,112,0,0,4.2
+https://lichess.org/EElZvxWi,Rated Bullet game,1946,1930,58,58,56,0,0,3.99
+https://lichess.org/9P8vDcUf,Rated Blitz game,1736,1764,52,52,51,0,0,2.58
+https://lichess.org/YR03WAZX,Rated Blitz game,1616,1570,61,61,61,0,0,3.77
+https://lichess.org/g1te1mBX,Rated Blitz game,1650,1654,62,62,59,0,0,4.18
+https://lichess.org/fQenk7Y1,Rated Bullet game,1929,1923,86,86,83,0,0,5.35
+https://lichess.org/IMwJq8Kw,Rated Correspondence game,1962,1500,44,44,40,0,0,2.37
+https://lichess.org/HPtIXJxR,Rated Bullet game,2034,2052,32,32,31,0,0,2.35
+https://lichess.org/MJx8gvLJ,Rated Bullet game,1864,1845,98,98,90,0,0,7.65
+https://lichess.org/JIGmLAUK,Rated Blitz game,1564,1537,64,64,62,0,0,5.75
+https://lichess.org/y3jszHR3,Rated Bullet game,1767,1720,86,86,78,0,0,3.72
+https://lichess.org/II9feStl,Rated Bullet game,2359,2358,40,40,38,0,0,3.16
+https://lichess.org/6kck6UuQ,Rated Bullet game,1769,1771,44,44,42,0,0,2.35
+https://lichess.org/LaLwTeih,Rated Bullet game,2143,2136,74,74,72,0,0,4.1
+https://lichess.org/ikbLGbYd,Rated Bullet game,1843,1863,56,56,53,0,0,3.63
+https://lichess.org/J9jbjnS1,Rated Bullet game,2123,2079,10,10,10,0,0,0.3
+https://lichess.org/mnHK8BAI,Rated Bullet game,2182,2181,82,82,78,0,0,5.1
+https://lichess.org/SnxZzhJq,Rated Bullet game,1813,1787,106,106,98,0,0,3.63
+https://lichess.org/zGeTo1bG,Rated Bullet game,1696,1578,91,91,88,0,0,4.04
+https://lichess.org/fyno8RSN,Rated Bullet game,2598,2643,61,61,60,0,0,4.54
+https://lichess.org/VJ7r2qyW,Rated Rapid game,1781,2286,66,66,62,0,0,3.85
+https://lichess.org/FwtZMXds,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1539,1563,36,36,35,0,0,2.27
+https://lichess.org/Mk0toqdc,Rated Blitz game,2058,2120,12,12,12,0,0,0.63
+https://lichess.org/Lf7iD1rj,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,2212,1678,57,57,52,0,0,3.08
+https://lichess.org/ZjwocFLE,Rated Blitz tournament https://lichess.org/tournament/XroiJuX2,1914,2000,66,66,64,0,0,4.15
+https://lichess.org/MslEDTz5,Rated Rapid game,1868,1816,85,85,74,0,0,5.57
+https://lichess.org/eE9J1adp,Rated Blitz game,1623,1618,29,29,29,0,0,1.71
+https://lichess.org/uJ1MP3bB,Rated Blitz game,1674,1685,52,52,51,0,0,3.86
+https://lichess.org/LvTkY614,Rated Blitz game,1983,2046,75,75,71,0,0,4.06
+https://lichess.org/oQFEhRiU,Rated Blitz game,2089,2058,141,141,126,0,0,6.07
+https://lichess.org/e7MYaSf8,Rated Blitz game,1729,1705,49,49,47,0,0,2.97
+https://lichess.org/vPAbkSiQ,Rated Blitz game,1737,1814,53,53,53,0,0,5.53
+https://lichess.org/XTbXERTT,Rated Blitz game,1824,1837,85,85,83,0,0,5.25
+https://lichess.org/jmKbke5F,Rated Bullet game,1859,1873,91,91,82,1,0,8.96
+https://lichess.org/5kPDal1F,Rated Blitz game,1669,1657,59,59,55,0,0,4.23
+https://lichess.org/ei3bvxSD,Rated Blitz game,1510,1501,56,56,52,0,0,3.7
+https://lichess.org/wr1LR08p,Rated Blitz game,1961,1950,89,89,85,0,0,3.92
+https://lichess.org/i7GVq8r0,Rated Blitz game,1884,1875,66,66,64,0,0,4.7
+https://lichess.org/03QKWrDj,Rated Rapid game,1759,1775,59,59,56,0,0,3.17
+https://lichess.org/N4UbKdGK,Rated Blitz game,2060,2034,69,69,64,0,0,4.87
+https://lichess.org/gG4O6XOi,Rated Blitz game,1693,1779,62,62,55,0,0,3.92
+https://lichess.org/e4lALR7s,Rated Bullet game,1722,1929,75,75,69,0,0,3.95
+https://lichess.org/zwYVRI4E,Rated Blitz game,1915,1907,60,60,59,0,0,3.73
+https://lichess.org/37xgZwog,Rated Blitz game,1864,1839,50,50,49,0,0,2.54
+https://lichess.org/XZZrR3rh,Rated Blitz game,1557,1530,77,77,61,0,0,4.27
+https://lichess.org/HyEnuXPv,Rated Blitz game,1509,1541,110,110,95,0,0,4.58
+https://lichess.org/GK0iCMGV,Rated Blitz game,1900,1914,38,38,38,0,0,5.51
+https://lichess.org/SDLnx8Gc,Rated Blitz game,1589,1583,74,74,61,0,0,3.67
+https://lichess.org/kR3zrUUa,Rated Blitz game,1866,1865,59,59,58,0,0,4.85
+https://lichess.org/cUDET2ma,Rated Blitz game,1885,1886,68,68,62,0,0,5.02
+https://lichess.org/v1OUzFtq,Rated Blitz game,1563,1542,44,44,43,0,0,3.33
+https://lichess.org/cvqQIseo,Rated Blitz game,1612,1613,66,66,63,0,0,4.49
+https://lichess.org/P9lyuWoD,Rated Blitz game,2088,2065,65,65,59,0,0,3.65
+https://lichess.org/FwSTtXy8,Rated Blitz game,1745,1707,51,51,48,0,0,3.55
+https://lichess.org/LrcsEzvL,Rated Blitz game,1602,1631,67,67,60,0,0,3.9
+https://lichess.org/AYEt7wCv,Rated Blitz game,1740,1732,74,74,62,0,0,4.22
+https://lichess.org/Y4ASGCwl,Rated Bullet game,1824,1774,85,85,79,0,0,1.79
+https://lichess.org/JEmzXBcg,Rated Bullet game,1773,1739,88,88,78,0,0,3.27
+https://lichess.org/mphSo8mh,Rated Bullet game,3081,3151,82,82,67,0,0,5.97
+https://lichess.org/3TRN3tgw,Rated Bullet game,2288,2149,48,48,46,0,0,6.08
+https://lichess.org/S9gppfW7,Rated Blitz game,2320,2377,74,74,71,0,0,10.46
+https://lichess.org/4wigeBWE,Rated Bullet game,1901,1881,79,79,72,0,0,3.5
+https://lichess.org/R81agfXs,Rated Bullet game,2103,2264,55,55,48,0,0,3.3
+https://lichess.org/7zPZTFaZ,Rated Bullet game,1762,1755,63,63,57,0,0,3.28
+https://lichess.org/XPzHD1VC,Rated Bullet game,2007,2036,70,70,64,0,0,4.92
+https://lichess.org/X2uvblGd,Rated Bullet game,1604,1510,72,72,71,0,0,6.88
+https://lichess.org/I5sypUHp,Rated Bullet game,1964,1908,79,79,78,0,0,5.12
+https://lichess.org/6JAHBE3X,Rated Bullet game,1904,1920,64,64,62,0,0,4.96
+https://lichess.org/TxyvllDV,Rated Bullet game,1864,1894,61,61,55,0,0,3.67
+https://lichess.org/yiduyrD1,Rated Bullet game,2166,2165,48,48,44,0,0,3.75
+https://lichess.org/soSRjn5h,Rated Bullet game,2471,2358,58,58,56,0,0,3.43
+https://lichess.org/YU50cMcy,Rated Bullet game,1535,1564,68,68,66,0,0,4.68
+https://lichess.org/IN7Cy4mV,Rated Bullet game,1682,1683,38,38,38,0,0,2.36
+https://lichess.org/pK8oszZ4,Rated Bullet game,1965,1987,85,85,80,0,0,6.92
+https://lichess.org/cjd86ONz,Rated Bullet game,2723,2729,96,96,94,0,0,5.9
+https://lichess.org/6C9IhYxu,Rated Bullet game,1638,1636,100,100,88,0,0,4.76
+https://lichess.org/O0M7aYeS,Rated Rapid game,1519,1616,58,58,54,0,0,3.91
+https://lichess.org/hymr3AUr,Rated Blitz game,1510,1511,135,135,128,0,0,4.55
+https://lichess.org/N8JXF63b,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1873,1871,87,87,83,0,0,3.79
+https://lichess.org/bsQCPcqF,Rated Bullet game,1904,1875,101,101,95,0,0,5.35
+https://lichess.org/tNQhFdH9,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1990,1941,53,53,51,0,0,5.53
+https://lichess.org/c9vsurx2,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1862,1863,48,48,46,0,0,3.75
+https://lichess.org/AsJ1Ms9J,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1774,1806,115,115,110,0,0,4.07
+https://lichess.org/5jwsS8t7,Rated UltraBullet game,1837,1869,56,56,54,0,0,2.05
+https://lichess.org/95MkrHKJ,Rated Blitz game,1719,1771,48,48,46,0,0,3.66
+https://lichess.org/MDTuqUMw,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1505,1527,78,78,72,0,0,5.46
+https://lichess.org/T7Q7gb61,Rated Rapid game,1734,1759,19,19,19,0,0,0.75
+https://lichess.org/UszMq8t1,Rated Bullet game,1946,1880,57,57,56,0,0,4.49
+https://lichess.org/FZVqh4B7,Rated Bullet game,1653,2042,43,43,42,0,0,3.05
+https://lichess.org/vlihk9eo,Rated Rapid game,1514,1500,46,46,44,0,0,2.06
+https://lichess.org/hHejvYbL,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1670,1654,117,117,108,0,0,9.66
+https://lichess.org/3MDxa8tF,Rated Rapid game,1988,1989,38,38,36,0,0,2.21
+https://lichess.org/zdS1eg7L,Rated Bullet game,1706,1734,92,92,87,0,0,7.85
+https://lichess.org/uoFkYPf4,Rated Rapid game,1831,1863,132,132,122,0,0,5.25
+https://lichess.org/uYt3rLBg,Rated Rapid game,1599,1583,62,62,60,0,0,5.28
+https://lichess.org/hn1Bs4B3,Blitz swiss https://lichess.org/swiss/VKM6U0oF,1949,1973,44,44,39,0,0,2.62
+https://lichess.org/LfOcIFvd,Rated Rapid game,1626,1724,85,85,83,0,0,4.59
+https://lichess.org/fnMcGlst,Rated Bullet game,1995,2012,81,81,70,0,0,3.63
+https://lichess.org/nYnnwHvC,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2466,2447,72,72,68,0,0,3.96
+https://lichess.org/Ep4iPT6P,Blitz swiss https://lichess.org/swiss/VKM6U0oF,2084,1811,61,61,59,0,0,5.59
+https://lichess.org/S8S6v3qG,Blitz swiss https://lichess.org/swiss/VKM6U0oF,2019,1755,101,101,91,0,0,7.05
+https://lichess.org/5BeW5lmD,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1807,1800,78,78,74,0,0,3.35
+https://lichess.org/KRJgjm4z,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1958,1991,97,97,96,0,0,5.18
+https://lichess.org/xD84VR1l,Rated Bullet game,1833,1820,86,86,82,0,0,5.38
+https://lichess.org/5fDzXIRi,Rated Bullet game,2382,2505,102,102,94,0,0,4.94
+https://lichess.org/IN4oBxFE,Rated Bullet game,2239,2213,51,51,50,0,0,5.54
+https://lichess.org/UMVxx8Xc,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,2301,2302,95,95,92,0,0,8.9
+https://lichess.org/1xEF2oKS,Rated Bullet game,1512,1511,101,101,93,0,0,2.79
+https://lichess.org/POaEyKH8,Rated Bullet game,2116,2096,47,47,41,0,0,2.81
+https://lichess.org/UhOPYzFG,Rated Bullet game,1659,1629,75,75,70,0,0,4.19
+https://lichess.org/gprNp4yQ,Rated Bullet game,2003,2050,88,88,85,0,0,3.78
+https://lichess.org/MACnhvYF,Rated Bullet game,1530,1580,70,70,65,0,0,3.43
+https://lichess.org/OwlSXmIJ,Rated Bullet game,2072,2085,59,59,58,0,0,4.98
+https://lichess.org/Ff8AkLLp,Rated Bullet game,1865,1838,60,60,59,0,0,2.77
+https://lichess.org/UO4MP0TT,Rated Rapid game,1606,1592,44,44,41,0,0,2.41
+https://lichess.org/oRBDwBTN,Rated Bullet game,1797,1783,96,96,90,0,0,3.67
+https://lichess.org/vPxFo7ZQ,Rated Bullet game,1843,1758,102,102,91,0,0,13.7
+https://lichess.org/DYpVYd0o,Rated Rapid game,1706,1697,76,76,57,0,0,3.66
+https://lichess.org/29V1Zblw,Rated Bullet game,1624,1575,30,30,28,0,0,1.59
+https://lichess.org/zrd1Z6t0,Blitz swiss https://lichess.org/swiss/NFn8gQCg,1513,1937,66,66,64,0,0,3.87
+https://lichess.org/3rwXnZGb,Blitz swiss https://lichess.org/swiss/NFn8gQCg,1755,1870,122,122,118,0,0,3.85
+https://lichess.org/4AiwIDo3,Rated Bullet game,2543,2701,123,123,119,0,0,4.09
+https://lichess.org/EGE9fSzE,Rated Blitz game,1592,1501,77,77,70,0,0,3.45
+https://lichess.org/gtOIqQGH,Rated Blitz game,1938,1938,32,32,31,0,0,2.26
+https://lichess.org/ljcefN0s,Rated Blitz game,1928,1924,98,98,89,0,0,3.86
+https://lichess.org/wwBngXgs,Rated Bullet game,1838,1815,84,84,77,0,0,5.8
+https://lichess.org/0cU1j635,Rated Blitz game,1657,1631,84,84,74,0,0,4.76
+https://lichess.org/ENTxLOir,Rated Bullet game,1791,1830,86,86,80,0,0,7.17
+https://lichess.org/bK2XHf4I,Rated Blitz game,1826,1843,46,46,44,0,0,3.3
+https://lichess.org/RjkOl3wV,Rated Blitz game,2068,2076,43,43,42,0,0,3.02
+https://lichess.org/9skpd60n,Rated Blitz game,1809,1780,69,69,63,0,0,3.85
+https://lichess.org/7GJXyRqL,Rated Blitz game,2137,2178,37,37,33,0,0,2.07
+https://lichess.org/bRIKIaxF,Rated Blitz game,2077,2079,51,51,50,0,0,5.83
+https://lichess.org/IeEJgmZO,Rated Blitz game,1685,1704,79,79,75,0,0,4.78
+https://lichess.org/7DVUvYgX,Rated Bullet game,2147,2114,48,48,48,0,0,2.79
+https://lichess.org/hd2J2lvP,Rated Bullet game,1587,1590,51,51,50,0,0,2.97
+https://lichess.org/FNNyECxW,Rated Bullet game,1996,1934,61,61,56,0,0,3.51
+https://lichess.org/5O0Klcjd,Rated Bullet game,2743,2805,92,92,88,0,0,5.6
+https://lichess.org/D4DwOZOa,Rated Bullet game,1759,1897,66,66,65,0,0,3.58
+https://lichess.org/PC4uyjYu,Rated Blitz game,1793,1760,22,22,22,0,0,1.53
+https://lichess.org/M7lOmzzu,Rated Blitz game,1636,1681,44,44,43,0,0,3.32
+https://lichess.org/xPifxVUS,Rated Blitz game,1960,1899,116,116,109,0,0,4.12
+https://lichess.org/DPXQusuf,Rated Bullet game,2418,2462,47,47,46,0,0,2.46
+https://lichess.org/sksxlhyj,Rated Blitz game,1889,1882,154,154,144,0,0,12.76
+https://lichess.org/M8MvdTSS,Rated Bullet game,1870,1840,27,27,27,0,0,2.05
+https://lichess.org/OyrXrRdO,Rated Bullet game,2678,2602,33,33,33,0,0,2.49
+https://lichess.org/TameMvDN,Rated Bullet game,1612,1661,69,69,62,0,0,3.61
+https://lichess.org/V9FeTprf,Rated Blitz game,1895,1883,82,82,80,0,0,9.28
+https://lichess.org/Q2VbSRsg,Rated Bullet game,2069,2031,57,57,53,0,0,5.12
+https://lichess.org/7VWwNOVW,Rated Bullet game,1897,1978,39,39,37,0,0,9.29
+https://lichess.org/b7crI8Ks,Rated Bullet game,1721,1828,54,54,50,0,0,4.12
+https://lichess.org/2H3kEJ3m,Rated Bullet game,2316,2331,75,75,74,0,0,4.47
+https://lichess.org/12VZwYgb,Rated Bullet game,2081,2082,87,87,80,0,0,6.48
+https://lichess.org/plGR4yaY,Rated Bullet game,2234,2231,64,64,60,0,0,7.56
+https://lichess.org/dPNfXBT0,Rated Bullet game,2022,2009,76,76,71,0,0,4.51
+https://lichess.org/XQe8ed23,Rated Bullet game,2181,2097,98,98,89,1,0,12.27
+https://lichess.org/r6Uhi6Cf,Rated Blitz game,1738,1815,65,65,58,0,0,3.66
+https://lichess.org/PW1LvT0y,Rated Bullet game,2003,1988,74,74,69,0,0,5.33
+https://lichess.org/w4oap2vg,Rated Blitz game,2087,2054,49,49,43,0,0,2.69
+https://lichess.org/XmrZYGZN,Rated Blitz game,1654,1741,47,47,46,0,0,2.94
+https://lichess.org/akK1cNmW,Rated Bullet game,1516,1527,76,76,72,0,0,7.45
+https://lichess.org/dMTf3aLE,Rated Blitz game,1897,1928,36,36,32,0,0,1.8
+https://lichess.org/C2ZALW6i,Rated Blitz game,1612,1533,140,140,125,0,0,7.88
+https://lichess.org/BjAiQVP6,Rated Blitz game,1614,1633,17,17,13,0,0,0.41
+https://lichess.org/TlRXELLf,Rated Blitz game,1978,1962,92,92,84,0,0,5.11
+https://lichess.org/gf6vvXeq,Rated Blitz game,1639,1641,58,58,52,0,0,3.44
+https://lichess.org/5FEaiQwC,Rated Blitz game,1759,1767,65,65,64,0,0,5.13
+https://lichess.org/R3qAWP57,Rated Bullet game,2063,2058,40,40,38,0,0,2.38
+https://lichess.org/DLVzGb1V,Rated Blitz game,1896,1853,63,63,61,0,0,8.95
+https://lichess.org/XPOT7oYV,Rated Blitz game,1792,1823,129,129,121,0,0,4.65
+https://lichess.org/rMDkC6CU,Rated Blitz game,1785,1762,102,102,93,0,0,5.78
+https://lichess.org/vCTL5ZsK,Rated Bullet game,1618,1681,70,70,66,0,0,4.28
+https://lichess.org/UIWF0D2A,Rated Bullet game,1794,1804,62,62,58,0,0,3.7
+https://lichess.org/2C5JNZ3V,Rated Bullet game,1805,1819,54,54,50,0,0,3.27
+https://lichess.org/p93N6r7l,Rated Bullet game,2293,2357,63,63,63,0,0,6.34
+https://lichess.org/Rlnfpzc3,Rated Bullet game,2440,2462,49,49,49,0,0,3.15
+https://lichess.org/4u8bEqRx,Rated Bullet game,1697,1689,135,135,127,0,0,5.59
+https://lichess.org/dYGZlu01,Rated UltraBullet game,1650,2035,62,62,58,0,0,3.53
+https://lichess.org/QhoNrGPq,Rated Bullet game,1959,2010,86,86,80,0,0,6.28
+https://lichess.org/vOg0TDzx,Rated Bullet game,1859,1835,66,66,62,0,0,4.02
+https://lichess.org/xRLCugw8,Rated Rapid game,1920,1960,56,56,55,0,0,3.74
+https://lichess.org/QvAhAPyf,Rated Rapid game,1911,1905,14,14,14,0,0,0.59
+https://lichess.org/XHTk71y0,Rated Rapid game,1543,1507,63,63,54,0,0,3.36
+https://lichess.org/Wf2lgy3S,Rated Rapid game,1965,1962,148,148,141,0,0,5.49
+https://lichess.org/7cdRssaG,Rated Rapid game,1598,1612,106,106,104,0,0,4.01
+https://lichess.org/RfxgfwW1,Rated Rapid game,2071,1925,50,50,49,0,0,3.39
+https://lichess.org/QFxbIAPv,Rated Bullet game,1677,1666,24,24,24,0,0,1.37
+https://lichess.org/jODpljnR,Rated Blitz game,1947,1961,58,58,55,0,0,4.03
+https://lichess.org/hNXzB5oF,Rated Bullet game,2108,2084,65,65,63,0,0,2.97
+https://lichess.org/RvlzwSAC,Rated Bullet game,2145,2124,47,47,44,0,0,2.29
+https://lichess.org/JjrJtt0w,Rated Bullet game,1733,1739,43,43,41,0,0,2.79
+https://lichess.org/AnC1F55I,Rated Bullet game,2190,2246,44,44,44,0,0,2.55
+https://lichess.org/xPT9Kcp0,Rated Bullet game,2039,2027,80,80,77,0,0,4.49
+https://lichess.org/eYFP3jbt,Rated Bullet game,1685,1623,44,44,41,0,0,2.36
+https://lichess.org/Ys63jByC,Rated Blitz game,1703,1713,84,84,77,0,0,4.15
+https://lichess.org/WwmhNJqh,Rated Bullet game,1709,1698,52,52,52,0,0,3.36
+https://lichess.org/AAImYRqC,Rated Blitz game,1736,1725,67,67,63,0,0,4.13
+https://lichess.org/68ykXCSf,Rated Rapid game,2029,2049,81,81,75,0,0,13.25
+https://lichess.org/HiKmChgq,Rated Bullet game,1592,1585,59,59,59,0,0,3.74
+https://lichess.org/QWhmC8iB,Rated Bullet game,1575,1523,61,61,55,0,0,3.0
+https://lichess.org/wt8n6Zgo,Rated Bullet game,2144,2197,108,108,97,0,0,3.18
+https://lichess.org/ibLYoMwn,Rated Bullet game,1758,1754,49,49,45,0,0,2.87
+https://lichess.org/MnNzYSDP,Rated Bullet game,1821,1795,85,85,81,0,0,3.71
+https://lichess.org/rKvDAaQF,Rated Bullet game,1779,1783,83,83,77,0,0,5.12
+https://lichess.org/Kc7UnpMu,Rated Bullet game,1750,1753,60,60,58,0,0,3.08
+https://lichess.org/wjpkHwKB,Rated Bullet game,1873,1917,75,75,74,0,0,5.12
+https://lichess.org/UJ1qE8uu,Rated Bullet game,2027,2037,103,103,92,0,0,9.02
+https://lichess.org/pfYiI3si,Rated Blitz game,1853,1806,90,90,86,0,0,6.05
+https://lichess.org/D4hVOre5,Rated Bullet game,2012,2017,57,57,57,0,0,7.61
+https://lichess.org/x8SPULjh,Rated Blitz game,1930,1922,22,22,22,0,0,1.77
+https://lichess.org/uTpoEpPO,Rated Bullet game,1866,1858,84,84,81,0,0,8.8
+https://lichess.org/ToohYAa1,Rated Blitz game,1552,1584,70,70,67,0,0,8.41
+https://lichess.org/cL5BrVjU,Rated Blitz game,2069,1981,73,73,72,0,0,9.52
+https://lichess.org/IU32desU,Rated Blitz game,1874,1865,88,88,84,0,0,3.15
+https://lichess.org/25icuNKy,Rated Blitz game,1649,1625,63,63,57,0,0,5.35
+https://lichess.org/h6T0R6V4,Rated Blitz game,1708,1632,35,35,34,0,0,3.26
+https://lichess.org/kijCxp5A,Rated Blitz game,2241,2317,71,71,66,0,0,5.59
+https://lichess.org/EcUeBIM3,Rated Blitz game,2125,2087,53,53,48,0,0,12.12
+https://lichess.org/kaEvYn7K,Rated Blitz game,1574,1673,63,63,56,0,0,3.4
+https://lichess.org/ix8m9B67,Rated Blitz game,2070,2032,97,97,91,0,0,4.71
+https://lichess.org/qFmBXR7q,Rated Blitz game,1566,1566,93,93,86,0,0,6.04
+https://lichess.org/fRChqI7t,Rated Blitz game,1518,1512,63,63,59,0,0,3.59
+https://lichess.org/x0FmClHY,Rated Blitz game,2276,2182,141,141,128,0,0,7.62
+https://lichess.org/SZCGHeE1,Rated Blitz game,1882,1914,102,102,91,0,0,14.48
+https://lichess.org/m2vMJndH,Rated Blitz game,2096,2023,102,102,96,0,0,5.06
+https://lichess.org/5sxUntBJ,Rated Blitz game,2100,2140,65,65,57,0,0,7.87
+https://lichess.org/RdCBXs8w,Rated Blitz game,1529,1531,116,116,107,0,0,4.62
+https://lichess.org/LB0rmSk6,Rated Blitz game,1546,1557,43,43,42,0,0,3.34
+https://lichess.org/VqOCEige,Rated Blitz game,2325,2283,68,68,65,0,0,8.02
+https://lichess.org/g4ELqcAp,Rated Classical game,2076,1956,75,75,71,0,0,3.91
+https://lichess.org/HiqmkPAC,Rated Bullet game,1750,1765,52,52,47,0,0,3.84
+https://lichess.org/pOdmxXjs,Rated Bullet game,1651,1685,48,48,44,0,0,3.78
+https://lichess.org/Iuh3VmTk,Rated Bullet game,1772,1735,165,165,157,0,0,5.83
+https://lichess.org/y8iX7pp1,Rated Bullet game,1689,1692,68,68,63,0,0,5.76
+https://lichess.org/cLBZLBDN,Rated Bullet game,1936,1959,65,65,62,0,0,8.23
+https://lichess.org/1ZuDFH0N,Rated Bullet game,2298,2248,28,28,26,0,0,1.21
+https://lichess.org/Nspb7Ypk,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2062,2021,39,39,37,0,0,2.27
+https://lichess.org/tbBztzEy,Rated Bullet game,1937,1951,60,60,55,0,0,5.91
+https://lichess.org/8f8jVY8Q,Rated Bullet game,2110,1831,21,21,21,0,0,1.59
+https://lichess.org/RD8Ycz4m,Rated Bullet game,1778,1856,78,78,75,0,0,7.42
+https://lichess.org/NuLGIqHM,Rated Blitz game,1902,1871,47,47,46,0,0,4.67
+https://lichess.org/i0ybe2IS,Rated Bullet game,1702,1705,110,110,96,0,0,8.34
+https://lichess.org/GB4mih83,Rated Bullet game,1833,1823,23,23,21,0,0,1.15
+https://lichess.org/lHzFp98K,Rated Blitz game,1576,1565,52,52,50,0,0,3.61
+https://lichess.org/Z3Rs41hW,Rated UltraBullet game,2027,2184,105,105,102,0,0,3.86
+https://lichess.org/BDLScrMr,Rated Bullet game,1541,1582,141,141,134,0,0,4.0
+https://lichess.org/REgRAPmY,Rated Bullet game,2264,2262,86,86,81,0,0,6.66
+https://lichess.org/rimo8wtI,Rated Bullet game,1756,1743,70,70,67,0,0,4.81
+https://lichess.org/M1djisH4,Rated Bullet game,1874,1855,102,102,93,0,0,6.43
+https://lichess.org/Qc0BVM8W,Rated Bullet game,2213,2018,53,53,51,0,0,10.86
+https://lichess.org/iTgtO2Ts,Rated Bullet game,2272,2235,40,40,37,0,0,3.68
+https://lichess.org/M2OeiqmA,Rated Bullet game,1643,1735,108,108,94,0,0,7.47
+https://lichess.org/Vl8XyCXi,Rated Bullet game,2114,2177,48,48,45,0,0,9.2
+https://lichess.org/LlQ0owqi,Rated Blitz game,1667,1617,66,66,55,0,0,5.26
+https://lichess.org/pP1QcEZY,Rated Blitz game,1754,1754,94,94,85,0,0,6.4
+https://lichess.org/traafAiG,Rated Blitz game,2027,2064,43,43,38,0,0,3.26
+https://lichess.org/K5GuY96s,Rated Blitz game,1944,1983,61,61,60,0,0,9.23
+https://lichess.org/dYRBeDAN,Rated Blitz game,2361,2353,80,80,78,0,0,7.23
+https://lichess.org/1z8EekXU,Rated Blitz game,1507,1522,33,33,32,0,0,2.26
+https://lichess.org/jOQfmyEx,Rated Blitz game,1581,1549,119,119,112,0,0,6.91
+https://lichess.org/qPIO5ZJ3,Rated Blitz game,1534,1531,92,92,80,0,0,9.31
+https://lichess.org/JpdWJ5kc,Rated Bullet game,2198,2194,107,107,103,0,0,15.68
+https://lichess.org/MECEo16e,Rated Blitz game,1740,1749,37,37,32,0,0,2.2
+https://lichess.org/DFHO8r2x,Rated Blitz game,1890,1892,36,36,33,0,0,2.6
+https://lichess.org/wLLgl5kY,Rated Blitz game,1926,1929,99,99,85,0,0,4.85
+https://lichess.org/X7fdmdpz,Rated Blitz game,1852,1879,54,54,51,0,0,6.11
+https://lichess.org/YSTtJ55U,Rated Blitz game,1530,1556,54,54,54,0,0,3.71
+https://lichess.org/OX1ao3Y3,Rated Blitz game,1775,1809,75,75,70,0,0,3.75
+https://lichess.org/US02PrO7,Rated Blitz game,1623,1574,45,45,41,0,0,2.83
+https://lichess.org/FAK4DZ7V,Rated Blitz game,1828,1826,53,53,52,0,0,3.75
+https://lichess.org/lC5SLPEz,Rated UltraBullet game,1943,1817,68,68,61,0,0,7.61
+https://lichess.org/jOCvBNQg,Rated Blitz game,1845,1994,42,42,42,0,0,2.91
+https://lichess.org/uDtm4rU9,Rated Blitz game,2122,2092,86,86,82,0,0,11.95
+https://lichess.org/Elw9higv,Rated Bullet game,1586,1607,61,61,56,0,0,3.17
+https://lichess.org/iZUUfMBG,Rated Blitz game,1568,1550,34,34,34,0,0,2.05
+https://lichess.org/kocflgFl,Rated Blitz game,1646,1708,84,84,78,0,0,4.71
+https://lichess.org/9iAMGMUb,Rated Blitz game,1754,1710,81,81,73,0,0,5.03
+https://lichess.org/Cj2Ghi4o,Rated Blitz game,2198,2102,91,91,77,0,0,4.88
+https://lichess.org/s2GXDegp,Rated Bullet game,2236,2196,87,87,86,0,0,3.64
+https://lichess.org/2HE4RnNO,Rated Blitz game,1930,1956,32,32,30,0,0,1.88
+https://lichess.org/0xzG6xV2,Rated Blitz game,2137,2218,44,44,40,0,0,2.74
+https://lichess.org/W7Rg2Y0l,Rated Blitz game,1728,1645,34,34,32,0,0,1.9
+https://lichess.org/QNhV0tx8,Rated Blitz game,1576,1673,75,75,71,0,0,3.68
+https://lichess.org/S6xVwgSu,Rated Blitz game,1662,1691,25,25,23,0,0,2.7
+https://lichess.org/2s9yDLvc,Rated Blitz game,1983,2004,114,114,101,0,0,5.29
+https://lichess.org/ATTfcjff,Rated Blitz game,1621,1626,37,37,34,0,0,1.76
+https://lichess.org/iiX6ZmbH,Rated Blitz game,1870,1899,52,52,49,0,0,3.74
+https://lichess.org/J6HMk65k,Rated Blitz game,1790,1801,90,90,78,0,0,5.68
+https://lichess.org/x3hSoXqe,Rated Blitz game,2274,2303,149,149,134,0,0,4.55
+https://lichess.org/C5vn1fGL,Rated Blitz game,1616,1602,54,54,49,0,0,2.7
+https://lichess.org/Qfi4u7SS,Rated Blitz game,2005,2011,71,71,69,0,0,5.55
+https://lichess.org/KmjUyDN0,Rated Blitz game,1548,1507,64,64,53,0,0,2.97
+https://lichess.org/gT4Z53s4,Rated Blitz game,1541,1543,82,82,79,0,0,5.06
+https://lichess.org/4CrydbPA,Rated Blitz game,1944,1983,66,66,58,0,0,3.96
+https://lichess.org/M3QCOFVI,Rated Blitz game,1861,1817,56,56,54,0,0,6.28
+https://lichess.org/pdxccuY4,Rated Bullet game,1722,1677,59,59,58,0,0,4.11
+https://lichess.org/XEQQ3uTG,Rated Bullet game,2194,2136,59,59,58,0,0,3.51
+https://lichess.org/6JRVHxtQ,Rated Blitz game,1916,1921,81,81,77,0,0,9.7
+https://lichess.org/zpdFwKfc,Rated Blitz game,2113,2205,48,48,48,0,0,3.14
+https://lichess.org/fIEBgyWV,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1924,1899,61,61,58,0,0,3.97
+https://lichess.org/WrUZA59B,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1792,1805,57,57,54,0,0,3.88
+https://lichess.org/FLhSUQcw,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1768,1501,103,103,100,0,0,5.79
+https://lichess.org/AELavl2c,Rated Bullet game,1929,1947,89,89,75,0,0,6.91
+https://lichess.org/e70hFKg2,Rated Bullet game,1765,1763,45,45,44,0,0,2.79
+https://lichess.org/Q7GKvu8p,Rated Bullet game,2285,2207,69,69,68,0,0,4.32
+https://lichess.org/UZxYIbiw,Rated Bullet game,2150,2193,42,42,39,0,0,2.86
+https://lichess.org/72N06WWm,Rated Bullet game,1650,1678,79,79,72,0,0,5.21
+https://lichess.org/bxx6KSnP,Rated Bullet game,2897,2709,76,76,70,0,0,3.7
+https://lichess.org/KbbTsTju,Rated Rapid game,1830,1913,60,60,59,0,0,8.61
+https://lichess.org/bg4R7ENd,Rated Bullet game,1967,1942,100,100,97,0,0,4.7
+https://lichess.org/G13pwcKP,Rated Bullet game,1802,1779,80,80,73,0,0,5.09
+https://lichess.org/CX8wF6yf,Rated Bullet game,2415,2340,51,51,48,0,0,2.93
+https://lichess.org/bKJzCXaJ,Rated Bullet game,2053,2065,38,38,36,0,0,2.18
+https://lichess.org/cQXGFnUC,Rated Bullet game,1739,1740,56,56,51,0,0,4.03
+https://lichess.org/dzrfzDKq,Rated Bullet game,1909,1853,35,35,34,0,0,2.06
+https://lichess.org/w4fzLts4,Rated Bullet game,1537,1564,63,63,63,0,0,3.63
+https://lichess.org/j7HCQd5x,Rated Bullet game,2039,2029,110,110,103,0,0,5.25
+https://lichess.org/eWv7Eb3Q,Rated Bullet game,1717,1765,12,12,9,0,0,0.2
+https://lichess.org/kiMTO9eA,Rated Bullet game,2097,2108,75,75,66,0,0,3.9
+https://lichess.org/IAhpKdLv,Rated Blitz game,1924,1880,38,38,34,0,0,1.47
+https://lichess.org/fvdWMfbI,Rated Bullet game,2043,2036,127,127,121,0,0,4.87
+https://lichess.org/KA1A12ze,Rated Bullet game,1611,1570,67,67,65,0,0,4.22
+https://lichess.org/rCAJggn2,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1870,1688,32,32,31,0,0,1.83
+https://lichess.org/9B8ymJDA,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1751,1826,51,51,49,0,0,3.4
+https://lichess.org/BNDHiGGf,Rated Bullet game,1633,1680,64,64,59,0,0,3.84
+https://lichess.org/1EFPYUtk,Rated Blitz game,2054,2066,98,98,93,0,0,4.28
+https://lichess.org/096vPKGw,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,2046,1978,91,91,88,0,0,4.71
+https://lichess.org/al9jOlft,Rated Blitz game,1852,1851,56,56,54,0,0,2.84
+https://lichess.org/gg5YlyTJ,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1683,1648,55,55,50,0,0,5.2
+https://lichess.org/7U7hlQj4,Rated Rapid tournament https://lichess.org/tournament/TRGANcv5,1561,1598,75,75,66,0,0,4.12
+https://lichess.org/ESOnk2PA,Rated Blitz game,1667,1722,54,54,52,0,0,3.84
+https://lichess.org/9OEGWi6q,Rated Bullet game,1881,1969,109,109,99,0,0,3.93
+https://lichess.org/UU27LUdn,Rated Bullet game,2078,2085,40,40,39,0,0,2.36
+https://lichess.org/lXH2kAtv,Rated Bullet game,2184,2166,54,54,49,0,0,3.02
+https://lichess.org/QNhHXjb1,Rated Bullet game,2066,2042,55,55,54,0,0,4.2
+https://lichess.org/WXuTcfbW,Rated Bullet game,2111,2115,90,90,84,0,0,5.17
+https://lichess.org/rOoCrmaE,Rated Bullet game,2021,2024,35,35,31,0,0,3.85
+https://lichess.org/5SGe8YM9,Rated Bullet game,2219,2218,87,87,84,0,0,5.12
+https://lichess.org/uioWpOK8,Rated Bullet game,2400,2389,107,107,99,1,0,5.28
+https://lichess.org/f8GEsT0k,Rated Bullet game,1578,1562,16,16,15,0,0,0.58
+https://lichess.org/3Yi5yX7m,Rated Bullet game,2298,2220,66,66,62,0,0,3.92
+https://lichess.org/zdmYmzIl,Rated Bullet game,1648,1594,91,91,87,0,0,4.94
+https://lichess.org/98jj6a5g,Rated Blitz game,1960,1927,44,44,42,0,0,3.51
+https://lichess.org/6gMmQDze,Rated Bullet game,1802,1931,78,78,75,0,0,2.62
+https://lichess.org/JP5CibQl,Rated Bullet game,2304,2272,50,50,48,0,0,2.64
+https://lichess.org/FHC8Yc6f,Rated Bullet game,1614,1587,46,46,45,0,0,2.63
+https://lichess.org/FJnrsDwt,Rated Bullet game,2230,2175,49,49,49,0,0,3.53
+https://lichess.org/Gt1jYF3b,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,2564,2095,55,55,55,0,0,3.53
+https://lichess.org/MJ963UBh,Rated Blitz tournament https://lichess.org/tournament/NO8o3KVg,1922,1631,94,94,90,0,0,4.55
+https://lichess.org/rTlDbyVP,Rated Bullet game,2140,2068,57,57,57,0,0,5.85
+https://lichess.org/gGL8yZ2N,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,1684,1561,49,49,47,0,0,4.77
+https://lichess.org/3bV51Yk8,Rated Bullet game,2705,2794,23,23,23,0,0,2.21
+https://lichess.org/rRYAgKdq,Rated Bullet game,1771,1774,92,92,84,0,0,4.45
+https://lichess.org/tmxcPLWD,Rated Bullet game,2876,2936,55,55,55,0,0,3.65
+https://lichess.org/bBL2yHLG,Rated Blitz tournament https://lichess.org/tournament/9VT6MAuP,2061,2189,112,112,110,0,0,6.37
+https://lichess.org/S3jDG8Dh,Rated Bullet game,1901,1857,99,99,94,0,0,4.71
+https://lichess.org/PrQ27QpN,Rated Bullet game,1589,1611,89,89,82,0,0,4.76
+https://lichess.org/Oxr7UvWR,Rated Bullet game,1518,1521,57,57,53,0,0,3.65
+https://lichess.org/iP0g2l8R,Rated Bullet game,1784,1784,53,53,48,0,0,3.32
+https://lichess.org/oR9pjjYR,Rated Bullet game,1929,1928,78,78,71,0,0,3.98
+https://lichess.org/ldcjrShw,Rated Bullet game,2170,2179,38,38,37,0,0,3.92
+https://lichess.org/drCV3H6j,Rated Bullet game,1791,1789,16,16,13,0,0,0.58
+https://lichess.org/Yzx7bAss,Rated Bullet game,2089,2114,20,20,19,0,0,1.11
+https://lichess.org/umf0SPeQ,Rated Bullet game,1935,1922,80,80,78,0,0,4.27
+https://lichess.org/f4W6CwTv,Rated Bullet game,1645,1623,110,110,107,0,0,4.58
+https://lichess.org/urwVaf84,Rated Bullet game,1539,1529,58,58,54,0,0,4.58
+https://lichess.org/KnSW712y,Rated Bullet game,1738,1758,81,81,75,0,0,5.52
+https://lichess.org/BfCSIrfm,Rated Bullet game,1802,1809,44,44,42,0,0,4.5
+https://lichess.org/XMzQ4Yd1,Rated Bullet game,1638,1734,42,42,39,0,0,4.14
+https://lichess.org/CzJdTMSU,Rated Bullet game,2219,2190,35,35,27,0,0,1.88
+https://lichess.org/4u4s9Nio,Rated Bullet game,1613,1638,47,47,43,0,0,2.74
+https://lichess.org/MyCt6wdg,Rated Bullet game,1992,1931,58,58,58,0,0,3.61
+https://lichess.org/9oKrH1hP,Rated Rapid game,1825,1824,52,52,47,0,0,2.81
+https://lichess.org/xmf616bV,Rated Rapid game,1603,1592,96,96,91,0,0,3.47
+https://lichess.org/994Opjnc,Rated Bullet game,1884,1866,49,49,46,0,0,4.5
+https://lichess.org/abx0xlMv,Rated Rapid game,1759,1734,19,19,18,0,0,0.95
+https://lichess.org/UsSC9wZP,Rated Rapid game,1972,2087,88,88,84,0,0,4.35
+https://lichess.org/1jkwibH5,Rated Bullet game,1557,1521,51,51,49,0,0,5.75
+https://lichess.org/1aAXH84m,Rated Rapid game,1987,2010,34,34,33,0,0,5.62
+https://lichess.org/0XVgs3nR,Rated Blitz game,2216,2265,33,33,29,0,0,1.9
+https://lichess.org/k831XhHd,Rated Rapid game,1517,1507,49,49,45,0,0,3.38
+https://lichess.org/DqGqph6a,Rated Bullet game,2032,1972,124,124,113,0,0,5.16
+https://lichess.org/ut4cBtFR,Rated Rapid game,1683,1669,62,62,61,0,0,6.94
+https://lichess.org/lkuZwMgi,Rated Blitz game,1953,1901,71,71,59,0,0,2.84
+https://lichess.org/4YFEy1Dl,Rated Blitz game,1967,1975,50,50,46,0,0,3.08
+https://lichess.org/DHFVrpMP,Rated Blitz game,2026,1973,96,96,92,0,0,6.7
+https://lichess.org/Qj6yYFBh,Rated Bullet game,3144,3172,84,84,67,0,0,6.81
+https://lichess.org/VIJYB6nT,Rated Blitz game,1516,1536,47,47,44,0,0,2.44
+https://lichess.org/R6GgPNa8,Rated Blitz game,2065,2116,61,61,56,0,0,3.74
+https://lichess.org/f44tWWio,Rated Blitz game,2388,2538,52,52,52,0,0,4.91
+https://lichess.org/l61zhNFT,Rated Blitz game,1619,1667,52,52,46,0,0,2.92
+https://lichess.org/pZAUyiNc,Rated Blitz game,2458,2512,88,88,85,0,0,7.11
+https://lichess.org/hIKDKDAQ,Rated Blitz game,1751,1782,95,95,90,0,0,6.64
+https://lichess.org/D7CGRBJs,Rated Blitz game,1575,1568,92,92,89,0,0,8.77
+https://lichess.org/XqmbluH7,Rated Bullet game,2024,2032,80,80,74,0,0,4.65
+https://lichess.org/GiSohBEt,Rated Bullet game,1655,1696,98,98,88,0,0,4.42
+https://lichess.org/oYjWAbpR,Rated Bullet game,2140,2169,102,102,84,0,0,3.46
+https://lichess.org/fWTd0zIy,Rated Bullet game,1981,1937,89,89,82,0,0,3.69
+https://lichess.org/pM0O7AyJ,Rated Blitz game,1825,1789,129,129,120,1,0,8.67
+https://lichess.org/ADZs6dfR,Rated Bullet game,2041,2037,19,19,19,0,0,1.3
+https://lichess.org/tebj1vB8,Rated Bullet game,1799,1706,72,72,72,0,0,4.99
+https://lichess.org/y1HzmQV6,Rated Bullet game,1743,1743,60,60,51,0,0,5.7
+https://lichess.org/E5pNQwZS,Rated Bullet game,2184,2262,111,111,98,2,0,8.08
+https://lichess.org/rqKrUwPV,Rated Bullet game,1647,1619,53,53,53,0,0,3.1
+https://lichess.org/fyzoAX1g,Rated Blitz game,1855,1880,22,22,22,0,0,0.85
+https://lichess.org/ZXQx3XBs,Rated Bullet game,1921,1852,98,98,95,0,0,4.49
+https://lichess.org/uqgfOQxn,Rated Bullet game,2343,2264,101,101,90,0,0,4.29
+https://lichess.org/uxVOIoCv,Rated Blitz game,1770,1768,76,76,68,0,0,1.99
+https://lichess.org/Amr9G4OZ,Rated Blitz game,1726,1734,114,114,109,0,0,4.66
+https://lichess.org/qDXiBPke,Rated Blitz game,2082,2097,20,20,20,0,0,1.12
+https://lichess.org/sLD1wvFV,Rated Blitz game,1694,1690,75,75,73,0,0,4.82
+https://lichess.org/AfuTKTwH,Rated Blitz game,1626,1622,106,106,97,0,0,4.4
+https://lichess.org/uU7yP7CE,Rated Blitz game,1680,1685,49,49,49,0,0,5.26
+https://lichess.org/DsNZeqcq,Rated Blitz game,1933,1954,27,27,26,0,0,1.5
+https://lichess.org/nSSpVXo1,Rated Blitz game,1775,1808,84,84,75,0,0,5.1
+https://lichess.org/WWLFdMVI,Rated Blitz game,1990,1995,107,107,96,0,0,5.1
+https://lichess.org/SmitJwYz,Rated Bullet game,2170,2149,61,61,55,0,0,3.46
+https://lichess.org/VopCngCW,Rated Blitz game,1903,1903,89,89,80,0,0,7.41
+https://lichess.org/LwxhPnRJ,Rated Bullet game,1858,1861,96,96,93,0,0,6.57
+https://lichess.org/ZRhJ6VGR,Rated Bullet game,2312,2270,102,102,94,0,0,5.12
+https://lichess.org/MJXb3beN,Rated Bullet game,1897,1900,71,71,63,0,0,6.48
+https://lichess.org/jhwSIhMV,Rated Bullet game,2658,2594,22,22,22,0,0,0.86
+https://lichess.org/8kiI8iuZ,Rated Bullet game,1965,1987,104,104,93,0,0,3.24
+https://lichess.org/iNH0Gtdp,Rated Bullet game,1685,1636,55,55,50,0,0,2.88
+https://lichess.org/ppAhgSmG,Rated Bullet game,1990,2079,26,26,25,0,0,1.14
+https://lichess.org/BFkDxASE,Rated Bullet game,1574,1600,55,55,50,0,0,5.88
+https://lichess.org/zKJ3Wfos,Rated Bullet game,2208,2173,66,66,65,0,0,3.65
+https://lichess.org/zaDyHH0d,Rated Bullet game,2483,2557,107,107,98,0,0,4.52
+https://lichess.org/kOQBi1pH,Rated Rapid game,2064,1923,60,60,57,0,0,3.25
+https://lichess.org/yqIcaudS,Rated Bullet game,2041,1948,73,73,71,0,0,4.37
+https://lichess.org/hkLqWiiF,Rated Bullet game,1533,1554,109,109,95,2,0,8.42
+https://lichess.org/iYi8jnky,Rated Rapid game,1509,1517,32,32,32,0,0,2.41
+https://lichess.org/X51phB9Q,Rated Blitz game,1628,1697,38,38,36,0,0,2.73
+https://lichess.org/0bZaOvqr,Rated Bullet game,1587,1895,55,55,48,0,0,2.17
+https://lichess.org/mBQF3bfg,Rated Rapid game,1563,1536,143,143,124,0,0,6.67
+https://lichess.org/2RcJtJSg,Rated Bullet game,2279,2314,52,52,52,0,0,2.66
+https://lichess.org/BbfZHzJZ,Rated Blitz game,1942,1934,34,34,32,0,0,1.85
+https://lichess.org/lhqZO6qB,Rated Bullet game,2090,2121,103,103,96,1,0,15.8
+https://lichess.org/IV1kICMD,Rated Blitz game,1557,1555,31,31,31,0,0,1.84
+https://lichess.org/QW2fffIo,Rated Bullet game,1678,1680,52,52,44,0,0,7.96
+https://lichess.org/XBx2fbbU,Rated Blitz game,1865,1872,56,56,55,0,0,3.61
+https://lichess.org/dqRhBvFD,Rated Blitz game,1839,1780,42,42,40,0,0,2.24
+https://lichess.org/9G7HYeKW,Rated Blitz game,1666,1658,85,85,80,0,0,3.71
+https://lichess.org/OgYzpIyt,Rated Blitz game,2045,1983,72,72,70,0,0,7.08
+https://lichess.org/fD1ojemw,Rated Blitz game,1645,1566,59,59,56,0,0,3.15
+https://lichess.org/6EXQb6AF,Rated Blitz game,1688,1673,111,111,100,0,0,3.5
+https://lichess.org/BorJqDr7,Rated Blitz game,1910,1910,82,82,78,0,0,7.14
+https://lichess.org/tXDZn922,Rated Blitz game,1718,1720,88,88,87,0,0,5.46
+https://lichess.org/bkEhHmuC,Rated Blitz game,1526,1545,94,94,91,0,0,6.14
+https://lichess.org/QqCQ105u,Rated Blitz game,1760,1737,105,105,99,0,0,5.53
+https://lichess.org/FD1d1cze,Rated Bullet game,1642,1630,71,71,70,0,0,5.09
+https://lichess.org/5fxPiFuP,Rated Bullet game,1823,1765,98,98,90,0,0,6.14
+https://lichess.org/hebzjzRn,Rated Bullet game,2511,2370,91,91,88,0,0,6.32
+https://lichess.org/X3OQMsm1,Rated Bullet game,1843,1901,74,74,67,0,0,4.04
+https://lichess.org/SFFAi7Fq,Rated Bullet game,2316,2334,64,64,62,0,0,3.99
+https://lichess.org/6nbIvdyI,Rated Bullet game,2007,2010,48,48,48,0,0,5.99
+https://lichess.org/mSj45mv4,Rated Blitz game,1613,1510,17,17,17,0,0,1.96
+https://lichess.org/iGQZpAwm,Rated Blitz game,1989,2078,50,50,49,0,0,3.71
+https://lichess.org/T2Glq9Qi,Rated Bullet game,2447,2437,48,48,48,0,0,3.24
+https://lichess.org/SQITz2K7,Rated Blitz game,2271,2307,125,125,122,0,0,3.39
+https://lichess.org/m0vZSS3r,Rated Bullet game,2458,2476,95,95,90,0,0,5.55
+https://lichess.org/1G3dRNfh,Rated Blitz game,1671,1712,80,80,75,0,0,3.46
+https://lichess.org/PDbqLghq,Rated Blitz game,1724,1742,75,75,74,0,0,4.14
+https://lichess.org/HldR6J9y,Rated Blitz game,2044,1911,72,72,71,0,0,4.45
+https://lichess.org/l8xHUrJZ,Rated Blitz game,2157,2227,88,88,85,0,0,6.11
+https://lichess.org/r9FMDzga,Rated Blitz game,1821,1812,68,68,65,0,0,4.71
+https://lichess.org/ddmxQsPf,Rated Bullet game,2083,2035,65,65,62,0,0,3.73
+https://lichess.org/BBs9AHcB,Rated Bullet game,1707,1705,33,33,30,0,0,2.33
+https://lichess.org/5GzZvzcX,Rated Bullet game,1880,1883,24,24,22,0,0,1.09
+https://lichess.org/7pZjxVhW,Rated Bullet game,1780,1796,47,47,47,0,0,2.41
+https://lichess.org/oamBzFlM,Rated Bullet game,1530,1533,30,30,28,0,0,1.42
+https://lichess.org/jyW32t8X,Rated Bullet game,2157,2099,49,49,49,0,0,2.96
+https://lichess.org/fe3z83WX,Rated Bullet game,2254,2251,58,58,57,0,0,3.81
+https://lichess.org/Bvzml3Cv,Rated Bullet game,2292,2312,114,114,108,0,0,5.14
+https://lichess.org/S3Cy8KHS,Rated Bullet game,2433,2424,49,49,48,0,0,2.93
+https://lichess.org/9nbFv4CS,Rated Bullet game,2243,2222,70,70,68,0,0,3.88
+https://lichess.org/Ax9sx2Gj,Rated Bullet game,1925,1965,95,95,92,0,0,7.27
+https://lichess.org/c21jHtgV,Rated Rapid game,1595,1590,100,100,86,0,0,4.79
+https://lichess.org/Lh9XYM3q,Rated Bullet game,2335,2356,103,103,101,0,0,5.93
+https://lichess.org/nJmGuRJG,Rated Blitz game,2285,2313,118,118,113,0,0,5.16
+https://lichess.org/oieacfEB,Rated Blitz game,1827,1836,107,107,100,0,0,3.58
+https://lichess.org/m6pdYOu6,Rated Blitz game,1682,1821,92,92,89,0,0,4.76
+https://lichess.org/iEer1Bkn,Rated Blitz game,1992,2030,30,30,28,0,0,1.73
+https://lichess.org/litj7lVT,Rated Rapid game,1782,1785,94,94,89,0,0,9.28
+https://lichess.org/GbhcqRps,Rated Blitz game,2095,2112,89,89,84,0,0,5.03
+https://lichess.org/fFvHC1wM,Rated Blitz game,2150,2219,75,75,72,0,0,6.47
+https://lichess.org/BnqwEuaf,Rated Blitz game,1875,1892,92,92,90,0,0,5.74
+https://lichess.org/FeDL4ZcP,Rated Blitz game,1658,1629,76,76,68,0,0,5.59
+https://lichess.org/YKiOzfWc,Rated Blitz game,1669,1669,94,94,86,0,0,5.78
+https://lichess.org/EXaIqYxk,Rated Blitz game,1550,1516,26,26,26,0,0,1.33
+https://lichess.org/0C3yzdXB,Rated UltraBullet game,2052,1880,73,73,68,0,0,3.35
+https://lichess.org/fqwL9sSN,Rated Blitz game,1510,1509,44,44,42,0,0,2.39
+https://lichess.org/BVpvle8V,Rated Bullet game,2183,2377,82,82,77,0,0,3.64
+https://lichess.org/3rRlBAki,Rated Rapid game,1519,1635,45,45,43,0,0,2.56
+https://lichess.org/BNEzq0ri,Rated Blitz game,1831,1797,118,118,110,0,0,5.33
+https://lichess.org/hVtQZn9L,Rated Bullet game,1900,1936,54,54,47,0,0,3.9
+https://lichess.org/Mmxuev3Y,Rated Blitz game,1667,1663,37,37,36,0,0,1.9
+https://lichess.org/S0S3So8n,Rated Blitz game,2144,2209,125,125,113,0,0,4.86
+https://lichess.org/6S06I4nr,Rated Rapid game,1642,1642,135,135,115,0,0,8.08
+https://lichess.org/6mYMk6w2,Rated Rapid game,1717,1735,118,118,114,0,0,8.52
+https://lichess.org/olGZagad,Rated Blitz game,1988,1989,64,64,61,0,0,3.06
+https://lichess.org/HPecE8vI,Rated Blitz game,1872,1882,52,52,52,0,0,3.47
+https://lichess.org/jb5KlSGx,Rated Blitz game,1935,1958,33,33,33,0,0,1.65
+https://lichess.org/vB2QqBAe,Rated Blitz game,1785,1727,132,132,123,0,0,3.53
+https://lichess.org/nQ3WT5Fn,Rated Blitz game,2261,2144,33,33,31,0,0,1.57
+https://lichess.org/bdGpoBx2,Rated Blitz game,1569,1552,32,32,29,0,0,1.36
+https://lichess.org/C304flJS,Rated Blitz game,1598,1575,24,24,22,0,0,1.16
+https://lichess.org/X3SYpq5V,Rated Blitz game,1916,1900,40,40,39,0,0,2.48
+https://lichess.org/EV1p7tXL,Rated Blitz game,1894,1922,58,58,54,0,0,3.22
+https://lichess.org/GSdkxntq,Rated Blitz game,2072,2108,57,57,53,0,0,3.07
+https://lichess.org/mxMCdQU5,Rated Blitz game,2460,2459,114,114,100,0,0,5.36
+https://lichess.org/mfqJVUj9,Rated Blitz game,1655,1633,42,42,39,0,0,2.31
+https://lichess.org/eD2tNZpn,Rated Blitz game,2249,2340,163,163,152,0,0,11.26
+https://lichess.org/wiuIBNh8,Rated Blitz game,1668,1662,62,62,62,0,0,3.02
+https://lichess.org/7Q5ExwpI,Rated Blitz game,1560,1527,44,44,41,0,0,2.94
+https://lichess.org/PFkkWgEb,Rated Blitz game,1640,1660,57,57,56,0,0,5.98
+https://lichess.org/m3vUssUS,Rated Blitz game,2029,1980,67,67,64,0,0,3.97
+https://lichess.org/AWZAQOAa,Rated Blitz game,1852,1855,74,74,72,0,0,4.15
+https://lichess.org/PjFVYxmH,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,2270,1771,83,83,76,0,0,2.64
+https://lichess.org/hzo9Crvf,Rated Blitz game,1865,1870,78,78,77,0,0,6.6
+https://lichess.org/iDLzRTIG,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,1849,1634,42,42,40,0,0,2.64
+https://lichess.org/tmfW5EYQ,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,1679,2474,68,68,61,0,0,3.26
+https://lichess.org/eVpnq5gG,Rated Bullet tournament https://lichess.org/tournament/pc13ng2z,3165,3148,149,149,139,0,0,5.26
+https://lichess.org/jbnmLkFW,Rated Bullet tournament https://lichess.org/tournament/6mCIROwH,1805,2221,62,62,59,0,0,4.04
+https://lichess.org/eqFfxUZ9,Rated Blitz tournament https://lichess.org/tournament/uB8bCMse,1858,1907,48,48,47,0,0,2.73
+https://lichess.org/pVyH3FK1,Rated Bullet game,1982,1986,43,43,41,0,0,2.78
+https://lichess.org/qwdJQrOd,Rated Bullet game,1580,1616,47,47,44,0,0,2.79
+https://lichess.org/cxBFoSbd,Rated Bullet game,2025,2029,100,100,95,0,0,3.73
+https://lichess.org/EIy7Ipgg,Rated Bullet game,1636,1641,63,63,56,0,0,3.4
+https://lichess.org/Wnt7n0nM,Rated Bullet game,1679,1687,70,70,61,0,0,3.55
+https://lichess.org/FdtLrX4V,Rated Bullet game,1814,1786,73,73,69,0,0,4.04
+https://lichess.org/qC427PMi,Rated Bullet game,2092,2128,58,58,52,0,0,3.32
+https://lichess.org/I3Jn77CW,Rated Bullet game,2271,2274,104,104,99,0,0,8.08
+https://lichess.org/igV6Pveb,Rated Bullet game,2472,2348,120,120,104,0,0,5.33
+https://lichess.org/p7s6p4xi,Rated Bullet game,2276,2294,52,52,51,0,0,4.14
+https://lichess.org/7kZ3HL4o,Rated Blitz game,2372,2289,81,81,80,0,0,3.36
+https://lichess.org/biP7s30T,Rated Bullet game,1672,1690,86,86,78,0,0,4.64
+https://lichess.org/Yd46mKj9,Rated Blitz game,1611,1522,30,30,29,0,0,2.22
+https://lichess.org/Kr6bRgxt,Rated Blitz game,1687,1669,68,68,62,0,0,3.32
+https://lichess.org/yXBgv3zz,Rated Blitz game,2013,2022,65,65,59,0,0,3.83
+https://lichess.org/Pk1TgQmt,Rated Blitz game,1773,1741,77,77,68,0,0,4.15
+https://lichess.org/K1o7AE8V,Rated Blitz game,1959,1871,41,41,40,0,0,4.02
+https://lichess.org/N2qBuLxA,Rated Bullet game,2507,2479,33,33,32,0,0,1.76
+https://lichess.org/RYanufof,Rated Blitz game,1966,2006,86,86,80,0,0,4.14
+https://lichess.org/yJ4PfaQH,Rated Blitz game,2284,2239,121,121,114,0,0,4.96
+https://lichess.org/kAWxNetP,Rated Blitz game,1636,1598,28,28,28,0,0,1.63
+https://lichess.org/V7dTBNOE,Rated Blitz game,1766,1788,100,100,92,0,0,3.53
+https://lichess.org/6npDvpBq,Rated Blitz game,2093,1982,60,60,57,0,0,3.94
+https://lichess.org/kx1NZGa3,Rated Blitz game,2109,2097,83,83,78,0,0,5.97
+https://lichess.org/DvmSfjN5,Rated Blitz game,1720,1669,100,100,86,0,0,5.67
+https://lichess.org/6YXKniVD,Rated Blitz game,1843,1896,85,85,82,0,0,4.58
+https://lichess.org/Na4DARue,Rated Blitz game,1735,1736,89,89,86,0,0,2.4
+https://lichess.org/wSmKQYQh,Rated Blitz game,2137,2217,40,40,40,0,0,2.79
+https://lichess.org/8c09B8jj,Rated Bullet game,2550,2577,76,76,74,0,0,5.4
+https://lichess.org/eLtAJEEx,Rated Blitz game,1970,2090,102,102,92,0,0,3.71
+https://lichess.org/RiFpAruN,Rated Blitz game,1925,1945,79,79,76,0,0,4.41
+https://lichess.org/Aqv1bcfH,Rated Blitz game,1524,1519,45,45,44,0,0,9.48
+https://lichess.org/LCLuKGgU,Rated Blitz game,1794,1747,123,123,114,0,0,6.28
+https://lichess.org/Hlm5nHCW,Rated Blitz game,1914,1848,64,64,61,0,0,3.26
+https://lichess.org/3wZEF4qF,Rated Blitz game,1549,1570,40,40,40,0,0,3.88
+https://lichess.org/evTrtRyY,Rated Blitz game,2156,2170,120,120,118,0,0,10.33
+https://lichess.org/yB41hbNP,Rated Blitz game,1573,1647,37,37,36,0,0,6.2
+https://lichess.org/GZIFSfpB,Rated Blitz game,1705,1714,105,105,98,0,0,5.29
+https://lichess.org/ZTvyvEgb,Rated Blitz game,1691,1688,88,88,82,0,0,4.54
+https://lichess.org/gtCofJx9,Rated Blitz game,1683,1679,84,84,68,0,0,3.93
+https://lichess.org/qkRA45kv,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1739,1716,80,80,78,0,0,2.09
+https://lichess.org/kAYRUbRb,Rated Blitz game,1528,1532,146,146,137,1,0,5.56
+https://lichess.org/4TjsdZNd,Rated Bullet game,2281,2326,71,71,69,0,0,4.43
+https://lichess.org/wMx8rcrx,Rated Blitz game,1738,1744,113,113,97,0,0,5.58
+https://lichess.org/iVn3LRT4,Rated Bullet game,1852,1785,50,50,46,0,0,3.13
+https://lichess.org/f1TNkDPk,Rated Bullet game,2475,2454,40,40,39,0,0,2.32
+https://lichess.org/J6gCMIal,Rated Bullet game,1618,1611,60,60,59,0,0,3.1
+https://lichess.org/HlaLMH7W,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1844,1810,87,87,80,0,0,7.95
+https://lichess.org/L3hBFIBh,Rated Blitz tournament https://lichess.org/tournament/1tb201Gs,1799,1761,93,93,91,0,0,7.15
+https://lichess.org/eOCG35FR,Rated Bullet game,1511,1511,37,37,37,0,0,2.15
+https://lichess.org/Glq2gNPh,Rated Bullet game,1697,1651,20,20,18,0,0,0.86
+https://lichess.org/TeqdpVY8,Rated Bullet game,2097,2073,25,25,23,0,0,1.19
+https://lichess.org/IiQcUW9R,Rated Bullet game,2072,2048,52,52,49,0,0,2.88
+https://lichess.org/EF6BM40N,Rated Bullet game,1971,1984,51,51,47,0,0,4.07
+https://lichess.org/g0ahpUm9,Rated Bullet game,2145,2117,71,71,70,0,0,8.27
+https://lichess.org/WYIu67XU,Rated Bullet game,2197,2170,83,83,72,0,0,4.21
+https://lichess.org/RTWMV7tK,Rated Bullet game,2259,2326,100,100,91,0,0,3.88
+https://lichess.org/kL7okJG4,Rated Bullet game,2601,2519,107,107,107,0,0,5.48
+https://lichess.org/q00W5JfT,Rated Bullet game,1907,1902,97,97,89,0,0,4.86
+https://lichess.org/ko2LB9bQ,Rated Bullet game,2123,2078,59,59,56,0,0,3.33
+https://lichess.org/J8r3aZKx,Rated Bullet game,1507,1504,47,47,44,0,0,2.46
+https://lichess.org/HtLjLzCA,Rated Rapid game,1646,1673,43,43,42,0,0,2.44
+https://lichess.org/0zLtYp2z,Rated Rapid game,1806,1766,43,43,42,0,0,2.54
+https://lichess.org/yYHCHKVr,Rated Rapid game,1938,1974,54,54,53,0,0,3.53
+https://lichess.org/FBBUC5Np,Rated Blitz game,1664,1647,72,72,68,0,0,4.06
+https://lichess.org/IfHAR4jF,Rated Blitz game,2460,2532,147,147,136,0,0,4.77
+https://lichess.org/wXV1tyCo,Rated Rapid game,1541,1569,77,77,72,0,0,4.7
+https://lichess.org/I3FrIfFH,Rated Blitz game,1777,1726,54,54,52,0,0,2.92
+https://lichess.org/UbxlPkUu,Rated Blitz game,1682,1694,56,56,53,0,0,3.33
+https://lichess.org/7YhG2fmR,Rated Bullet game,1908,2014,72,72,69,0,0,5.75
+https://lichess.org/rH7FTra2,Rated UltraBullet game,2181,2029,75,75,64,0,0,7.1
+https://lichess.org/i72YfNnm,Rated Blitz game,1826,1836,45,45,42,0,0,2.72
+https://lichess.org/dkbtwZJF,Rated Blitz game,1619,1567,46,46,43,0,0,2.67
+https://lichess.org/OCFTZpjG,Rated Blitz game,1893,1897,59,59,56,0,0,4.68
+https://lichess.org/PKsFIws7,Rated Blitz game,1565,1545,34,34,33,0,0,2.4
+https://lichess.org/JLYyKkeF,Rated Blitz game,2050,2043,62,62,60,0,0,5.6
+https://lichess.org/Bxlbbndh,Rated Blitz tournament https://lichess.org/tournament/SYGa4EQG,2543,1866,31,31,31,0,0,1.73
+https://lichess.org/yy8qKoll,Rated Blitz game,1510,1512,91,91,89,0,0,4.2
+https://lichess.org/ZIBoGISX,Rated Blitz game,2019,2012,98,98,93,0,0,4.0
+https://lichess.org/WOKJKHOn,Rated Blitz game,2141,2048,95,95,92,0,0,5.43
+https://lichess.org/nZOPvAMh,Rated Blitz tournament https://lichess.org/tournament/SYGa4EQG,1517,1667,59,59,56,0,0,3.07
+https://lichess.org/QlojULP4,Rated Blitz game,1849,1849,114,114,100,0,0,5.38
+https://lichess.org/IrR0y7Gq,Rated Rapid game,1665,1667,121,121,116,1,0,4.53
+https://lichess.org/J8ON0ikZ,Rated Bullet game,2014,2015,100,100,96,0,0,4.73
+https://lichess.org/BW8Rlsln,Rated Bullet game,2009,2106,128,128,117,1,0,17.6
+https://lichess.org/nddP2hmF,Rated Blitz tournament https://lichess.org/tournament/mf34jAyR,1967,1903,72,72,65,0,0,4.47
+https://lichess.org/7SCulfFG,Rated Blitz game,1875,1893,69,69,65,0,0,4.44
+https://lichess.org/DjxiCpNF,Rated Blitz game,1681,1630,25,25,24,0,0,1.22
+https://lichess.org/nuJxY2wV,Rated Blitz game,1704,1706,46,46,46,0,0,2.9
+https://lichess.org/QUUtqciE,Rated Blitz game,2179,2214,57,57,54,0,0,3.48
+https://lichess.org/8L2FrxX5,Rated Blitz tournament https://lichess.org/tournament/mf34jAyR,2080,2102,60,60,57,0,0,7.53
+https://lichess.org/xxPRSh3h,Rated Blitz game,2157,2045,61,61,56,0,0,2.84
+https://lichess.org/dDn6RV3u,Rated Blitz game,1952,1923,74,74,74,0,0,4.53
+https://lichess.org/fnzIDwNY,Rated Rapid game,1816,1826,73,73,72,0,0,3.77
+https://lichess.org/t3L1BcJr,Rated Blitz game,1643,1641,77,77,75,0,0,4.42
+https://lichess.org/9F50UIVP,Rated Rapid game,2097,2093,53,53,53,0,0,5.08
+https://lichess.org/oOC0osqi,Rated Rapid game,1856,1833,113,113,105,0,0,4.66
+https://lichess.org/GHmWBjpa,Rated Blitz game,1859,1830,98,98,94,0,0,6.1
+https://lichess.org/KpIa4BJ4,Rated Rapid game,1786,1785,39,39,38,0,0,2.55
+https://lichess.org/KMbK9KRd,Rated UltraBullet game,2037,1648,43,43,41,0,0,2.35
+https://lichess.org/xZQKi8Ff,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1600,1639,34,34,33,0,0,1.65
+https://lichess.org/iBaDladY,Rated Rapid game,1576,1618,96,96,85,0,0,4.34
+https://lichess.org/7sbrXpGL,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,1683,2142,62,62,57,0,0,3.35
+https://lichess.org/1qyQoLbJ,Rated Blitz tournament https://lichess.org/tournament/5tUDTThn,2020,1902,100,100,91,0,0,4.3
+https://lichess.org/4bq5lnVC,Rated Bullet game,1670,1691,24,24,23,0,0,0.94
+https://lichess.org/ROGLW3l6,Rated Rapid game,1727,1743,101,101,97,0,0,6.94
+https://lichess.org/s14tJ1LU,Rated Rapid game,1622,1569,103,103,95,0,0,7.55
+https://lichess.org/tAnZCDHi,Rated Bullet game,1862,1867,64,64,64,0,0,3.52
+https://lichess.org/b2ezbOKS,Rated Bullet game,1849,1792,86,86,81,0,0,4.39
+https://lichess.org/aKPzftls,Rated Bullet game,1669,1665,67,67,58,0,0,4.1
+https://lichess.org/Dfit2rrz,Rated Bullet game,2015,2068,80,80,79,0,0,5.05
+https://lichess.org/RAPLOff7,Rated Bullet game,2054,2024,46,46,43,0,0,2.78
+https://lichess.org/jvtJaLZP,Rated Bullet game,2007,2023,125,125,119,0,0,4.34
+https://lichess.org/wCxhXgxx,Rated Bullet game,1605,1652,74,74,73,0,0,5.82
+https://lichess.org/Oom1K9Hi,Rated Bullet game,1600,1646,62,62,56,0,0,5.12
+https://lichess.org/X875o042,Rated Bullet game,2350,2310,112,112,106,0,0,5.6
+https://lichess.org/x5ZJ8nOM,Rated Bullet game,2209,2237,93,93,91,0,0,4.97
+https://lichess.org/woXdnZu6,Rated Bullet game,2737,2703,92,92,84,0,0,5.92
+https://lichess.org/q3XrhEGl,Rated Bullet game,2254,2275,35,35,35,0,0,1.93
+https://lichess.org/x5nzG8SP,Rated Bullet game,1742,1734,44,44,43,0,0,8.77
+https://lichess.org/NsEx32RL,Rated Bullet game,2113,2172,54,54,51,0,0,3.31
+https://lichess.org/qLDoQqu2,Rated Bullet game,1868,1902,91,91,84,0,0,5.04
+https://lichess.org/gZ8CWuLh,Rated Bullet game,1572,1592,21,21,18,0,0,3.12
+https://lichess.org/QY6wlelD,Rated Bullet game,2185,2233,66,66,64,0,0,3.56
+https://lichess.org/MZc98cer,Rated Bullet game,2097,2148,34,34,34,0,0,4.1
+https://lichess.org/6NQQHmOC,Rated Bullet game,1679,1692,76,76,72,0,0,3.48
+https://lichess.org/N94ZXaUD,Rated Bullet game,1770,1752,53,53,51,0,0,3.7
+https://lichess.org/5orN9vX5,Rated Bullet game,2065,2068,54,54,52,0,0,3.24
+https://lichess.org/ZUbt7XlW,Rated Blitz game,1543,1531,95,95,91,0,0,3.09
+https://lichess.org/3BeMZYPG,Rated Bullet game,1895,1873,80,80,68,0,0,4.38
+https://lichess.org/KHbWQeEl,Rated Blitz game,1654,1608,60,60,58,0,0,3.35
+https://lichess.org/kWYWzdhb,Rated Bullet game,1947,1922,94,94,87,2,0,6.43
+https://lichess.org/it0VNqrC,Rated Blitz game,1715,1806,80,80,76,0,0,3.96
+https://lichess.org/I71AeZwh,Rated Blitz game,1586,1580,52,52,50,0,0,6.66
+https://lichess.org/7Sp5aPBA,Rated Blitz game,1930,1927,139,139,136,0,0,4.21
+https://lichess.org/xhsCnRwA,Rated Blitz game,1561,1577,17,17,17,0,0,1.0
+https://lichess.org/NTrI029S,Rated Blitz game,1856,1830,33,33,33,0,0,2.4
+https://lichess.org/ZVq32yd9,Rated Blitz game,1599,1619,73,73,69,0,0,4.83
+https://lichess.org/CNkOAfn8,Rated Blitz game,1909,1880,45,45,43,0,0,2.56
+https://lichess.org/pedrdTXa,Rated Blitz game,2110,2155,73,73,68,0,0,7.18
+https://lichess.org/pJZR8U6k,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1606,1534,42,42,41,0,0,2.06
+https://lichess.org/0d3M2NQA,Rated Blitz game,1630,1649,83,83,73,1,0,12.0
+https://lichess.org/bEMA2c9m,Rated Blitz game,1963,1959,72,72,59,0,0,4.69
+https://lichess.org/Is7ijBW9,Rated Blitz game,2101,2116,103,103,99,0,0,5.59
+https://lichess.org/ou189TcG,Rated Blitz tournament https://lichess.org/tournament/w1ZWXBjd,1534,1662,77,77,69,0,0,6.89
+https://lichess.org/hvBx1MSB,Rated Blitz game,2183,2347,92,92,91,0,0,9.44
+https://lichess.org/oKirrRx7,Rated UltraBullet game,1519,1519,77,77,68,0,0,3.37
+https://lichess.org/v0rMwqs2,Rated Classical game,1980,2168,181,181,170,0,0,7.19
+https://lichess.org/1tW2y5ep,Rated Blitz game,1732,1740,45,45,44,0,0,3.19
+https://lichess.org/17RSoEOI,Rated Bullet game,2280,2263,125,125,121,0,0,6.45
+https://lichess.org/EDKBB1Fg,Rated Blitz game,1714,1702,34,34,34,0,0,1.65
+https://lichess.org/NxhKDAlK,Rated Blitz game,1994,2048,74,74,71,0,0,2.82
+https://lichess.org/saCIJhRo,Rated Blitz game,1526,1532,90,90,83,0,0,5.12
+https://lichess.org/wEr9pnYQ,Rated Blitz game,2064,2194,90,90,85,0,0,6.15
+https://lichess.org/YntgmPPu,Rated Blitz game,1773,1762,16,16,16,0,0,0.67
+https://lichess.org/PyjIKGcY,Rated Blitz game,1985,1981,115,115,108,0,0,8.29
+https://lichess.org/wTkmjRLr,Rated Blitz game,1887,1850,32,32,32,0,0,2.58
+https://lichess.org/OuZuxaHK,Rated Blitz game,2123,2129,78,78,76,0,0,4.21
+https://lichess.org/bNP4yOHt,Rated Rapid tournament https://lichess.org/tournament/kAuTJVlt,1517,1706,33,33,31,0,0,2.18
+https://lichess.org/6pBZqv9V,Rated Bullet game,1948,1944,42,42,41,0,0,2.3
+https://lichess.org/ox3xwR44,Rated Bullet game,1599,1612,73,73,70,0,0,3.21
+https://lichess.org/4ASFQOS4,Rated Bullet game,1688,1666,73,73,71,0,0,4.91
+https://lichess.org/8NpI7lr7,Rated Blitz game,1910,1949,158,158,149,0,0,5.88
+https://lichess.org/SKnlNAmN,Rated Bullet game,1707,1746,57,57,56,0,0,2.67
+https://lichess.org/X6rP2p5I,Rated Bullet game,2149,2125,115,115,107,0,0,5.4
+https://lichess.org/TxKGDK4k,Rated Bullet game,1683,1630,43,43,43,0,0,3.39
+https://lichess.org/vA4KJDHA,Rated Bullet game,2096,2055,84,84,79,0,0,6.85
+https://lichess.org/A3dTtRhZ,Rated Bullet game,1790,1806,66,66,63,0,0,4.04
+https://lichess.org/o0q36FlS,Rated Bullet game,1842,1814,37,37,37,0,0,2.11
+https://lichess.org/Ls4C7PBf,Rated Blitz game,1578,1580,36,36,36,0,0,2.39
+https://lichess.org/n2wqoFON,Rated Bullet game,1590,1519,62,62,58,0,0,7.11
+https://lichess.org/yuauBUfs,Rated Bullet game,1942,1920,73,73,70,0,0,4.41
+https://lichess.org/CeRZMnHk,Rated Rapid game,1558,1525,103,103,99,0,0,4.11
+https://lichess.org/OlaIlRGv,Rated Rapid game,1766,1723,83,83,75,0,0,4.2
+https://lichess.org/5f8hWg1H,Rated Rapid game,1988,1979,62,62,58,0,0,3.77
+https://lichess.org/vZ9w7YqK,Rated Rapid game,2273,2314,40,40,38,0,0,1.98
+https://lichess.org/9UChpgIB,Rated Rapid game,1850,1605,56,56,53,0,0,7.23
+https://lichess.org/nJOYJFNW,Rated Rapid game,1898,1912,76,76,71,0,0,4.64
+https://lichess.org/aujq4ObO,Rated Rapid game,1875,1903,234,234,194,0,0,5.92
+https://lichess.org/ZDcKkkVy,Rated Rapid game,1922,1942,82,82,80,0,0,4.78
+https://lichess.org/1CH91at0,Rated Blitz game,1673,1653,51,51,49,0,0,3.04
+https://lichess.org/iBB5QMFK,Rated Rapid game,1502,1524,125,125,116,0,0,4.28
+https://lichess.org/UiGn34Ny,Rated Blitz game,1889,1857,43,43,43,0,0,3.02
+https://lichess.org/0tjjAwYE,Rated Rapid game,1871,1872,90,90,77,0,0,4.7
+https://lichess.org/zIDRiSNd,Rated Blitz game,1737,1718,90,90,86,0,0,4.67
+https://lichess.org/uE8xnO9n,Rated Blitz game,2292,2296,51,51,50,0,0,3.08
+https://lichess.org/HRqDknVt,Rated Blitz game,1819,1801,93,93,89,0,0,3.7
+https://lichess.org/OnXywPsD,Rated Blitz game,1626,1535,81,81,72,0,0,4.96
+https://lichess.org/KqBN1shB,Rated Bullet game,2880,2965,110,110,101,0,0,4.8
+https://lichess.org/9fAsTp3m,Rated Blitz game,2010,1966,47,47,45,0,0,2.48
+https://lichess.org/4iOp8HVg,Rated Blitz game,1781,1862,63,63,59,0,0,3.95
+https://lichess.org/XtQYmIj3,Rated Blitz game,2326,2440,85,85,82,0,0,4.98
+https://lichess.org/ZUIZRaSl,Rated Blitz game,2064,2070,111,111,107,0,0,4.41
+https://lichess.org/wY5m1qBf,Rated Blitz game,2293,2236,71,71,65,0,0,10.49
+https://lichess.org/37Ttit0E,Rated Blitz game,1530,1587,70,70,66,0,0,4.68
+https://lichess.org/YcMqXSz1,Rated Blitz game,1697,1694,77,77,73,0,0,7.13
+https://lichess.org/7hljlmAV,Rated Blitz game,1753,1744,87,87,76,0,0,5.01
+https://lichess.org/xPWhve3A,Rated Blitz game,1653,1660,53,53,48,0,0,3.62
+https://lichess.org/ak1NdS2z,Rated Blitz game,2047,2066,88,88,85,0,0,4.89
+https://lichess.org/d0uLgX5l,Rated Blitz game,1858,1910,88,88,83,0,0,4.88
+https://lichess.org/gMdZngNI,Rated Blitz game,1785,1746,53,53,51,0,0,2.88
+https://lichess.org/hJa0aWKv,Rated Blitz game,1625,1598,89,89,75,0,0,2.99
+https://lichess.org/zkRso2j2,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1730,2267,43,43,40,0,0,2.55
+https://lichess.org/5OvRyH6G,Rated Blitz game,1577,1523,86,86,68,0,0,8.19
+https://lichess.org/E3D8ERt8,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1982,2036,56,56,54,0,0,3.45
+https://lichess.org/gX05UPOL,Rated Blitz game,1685,1718,114,114,94,0,0,5.31
+https://lichess.org/WHX6jV9S,Rated Bullet game,2137,2143,83,83,74,0,0,3.06
+https://lichess.org/VXemrcLz,Rated Bullet game,1781,1793,86,86,79,0,0,4.02
+https://lichess.org/qi0zqZSv,Rated Bullet tournament https://lichess.org/tournament/3ur3F6Cg,1626,1736,75,75,70,0,0,5.35
+https://lichess.org/TSFE2rO6,Rated Bullet game,2340,2261,100,100,93,0,0,4.48
+https://lichess.org/nEpeBpWx,Rated Bullet game,1707,1730,58,58,54,0,0,4.84
+https://lichess.org/Tb6e3OaX,Rated Bullet game,1562,1690,93,93,86,0,0,5.6
+https://lichess.org/evy9HuCW,Rated Bullet game,1989,2111,73,73,72,0,0,4.73
+https://lichess.org/d1GXcrng,Rated Bullet game,1889,1881,78,78,75,0,0,5.39
+https://lichess.org/YWb97fIf,Rated Bullet game,1748,1759,76,76,66,0,0,3.98
+https://lichess.org/XinVIpOW,Rated Bullet game,1855,1850,64,64,59,0,0,8.41
+https://lichess.org/qhuTFRPV,Rated Bullet game,1821,1821,92,92,86,0,0,3.58
+https://lichess.org/XfrkZTtx,Rated Bullet game,1798,1803,45,45,43,0,0,2.22
+https://lichess.org/TuqPAAvs,Rated Bullet game,2568,2538,108,108,103,0,0,4.84
