@@ -1,0 +1,37 @@
+{
+ "script_sha256_raw": "58acccdeff9a9e7884853f9c31b93f0dd8f08cdf81c8c5baf7511b769215228f",
+ "embed_census_sha256_raw": "42271874bfbcfb44dcb1bf2c75df7244cb5f177c4b46e76b53a71026a292affa",
+ "corner_window_sha256_raw": "0f493ded8617feb390dbfe5c973e0f3e206c34daed5a200036f35fe74b3d60c5",
+ "oracle": "C:\\Users\\44777\\einstellung-chess\\oracle.py",
+ "oracle_sha256_raw": "c89dbbaf58e401b02e4c4c3c527800cbcd80af0351b89f58aee745030c00ec36",
+ "args": {
+  "run": "mini_worlds\\embed_boards_4x4_k2_sample",
+  "small": 4,
+  "k": 2,
+  "mode": "sample",
+  "samples": 200000,
+  "seed": 3,
+  "bigs": "6,7,8,9,10,11,12,13,14",
+  "ref_min": 7,
+  "oracle": "oracle.py",
+  "outdir": "mini_worlds\\corner_anomaly_probe_4x4_k2_seed3",
+  "budget": 5000000,
+  "workers": 6
+ },
+ "python": "3.14.5",
+ "python_chess": "1.11.2",
+ "platform": "Windows-11-10.0.26100-SP0",
+ "seconds": 2687.0,
+ "gate_ok": true,
+ "command": [
+  "probe_corner_anomaly.py",
+  "--run",
+  "mini_worlds\\embed_boards_4x4_k2_sample",
+  "--oracle",
+  "oracle.py",
+  "--outdir",
+  "mini_worlds\\corner_anomaly_probe_4x4_k2_seed3",
+  "--workers",
+  "6"
+ ]
+}
