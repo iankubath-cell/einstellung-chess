@@ -1,0 +1,2 @@
+0d3a4c64744a503287d27fb8098caa79a35890a4aec6b1b12c9aab28fdbd240f  mini_duels_bundle.json
+0a7df5b0254987c4ac7713588a2541f6e1e5162bb7ae24e7110b176aa25cf84d  export_mini_duels.py
