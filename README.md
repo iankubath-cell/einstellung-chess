@@ -14,6 +14,7 @@ This repository has produced two successive generations of Einstellung instrumen
 | Solver's choice | At a fork *within* a line | At the very first move |
 | Certified set | C1, C2, C4, S1, S3 (+ fixtures S2, G1–G5) | 44 strict-certified composed duels + 333 real-game duels = 377 (see below) |
 | Status | Campaign closed 2026-10-27 | Active; base-rate collection closed 2026-12-10; study preparation |
+
 Generation 2 operationalizes the two-solution paradigm of Bilalić, McLeod & Gobet more literally: the position offers the familiar checking pattern (which works — mate in 3) and a quieter, faster win (mate in 2) that the checking habit is expected to mask.
 
 ## The strict duel predicate (Generation 2)
@@ -61,6 +62,7 @@ Replicated across all six months:
 - April and May both ran low (35.8, 36.7): real month-to-month variance, absorbed by the pooled interval.
 
 Results are tied to the predicate as defined; alternative readings of "loud"/"quiet" remain untested (see Limitations).
+
 ## Verification pipeline (shared by both generations)
 
 Nothing enters a certified set without passing every applicable gate below. The pipeline — not any model, author, or reviewer — is the authority.
@@ -142,6 +144,8 @@ Placing each small-board duel at every legal offset on a larger empty board (8×
 Repeating the embedding on empty boards from 5×5 to 12×12 (`embed_boards.py`, 7e3f058, b58f1c7, 2845850):
 
 - Corner survival **saturates** at a constant survivor **count** from 7×7 upward (1,048 survivors per sweep for the 4×4 k=2 sample on every board tested, 7×7–14×14); interior rates are flat at ~1.1% per offset from 7×7 up for k=2. The constant count conceals membership churn: six margin-sensitive corner trials flip between survival regimes at specific margins (see "8×8 corner anomaly" under Open items, resolved), so the plateau is a count coincidence over non-identical survivor sets — distinct from the interior-rate claim, which stands.
+- The hypothesis that interior placements need ~3 empty squares of margin is **falsified** (2845850): interior survival does not depend on the margin.
+- On 8×8 the corner sweep shows 1,051 survivors where every other board ≥7×7 shows 1,048 — resolved as a margin-window effect (see Open items).
 
 ### The honest null in the real corpus
 
@@ -212,96 +216,3 @@ The psychological claim remains untested in participants. A pre-registered, anon
 6. **Cause of the emptied `recovered_records.json`** — the file was restored byte-identical and re-verified (28/28, b9a4d1b); "environmental" cause is an inference, not a finding.
 
 ## Repository layout
-
-```
-einstellung-chess/
-├── README.md                  # this file
-├── LICENSE                    # GPL-3.0-or-later
-├── docs/
-│   ├── AUDIT_TRAIL.md         # incident chronology, cast table, evidence discipline
-│   ├── CLAIMS_LEDGER.md       # tier-labelled summary of every corpus claim
-│   ├── corpus/                # certified corpus files, adjudications, receipts
-│   ├── estimation_runs/       # sampled estimation batches (SHA256SUMS one level up)
-│   └── outputs/               # dated run archives — the evidence
-├── mini_worlds/               # census and embedding runs, per-placement outputs
-├── positions/
-│   └── canonical.json         # Gen-1 instruments, fixtures, graveyard (data, not code)
-├── archive/                   # quarantined drift vectors (documented, kept)
-├── src/                       # legacy directory from early generation
-│
-│   # Generation 1 pipeline
-├── Stockfish_gate.py          # certification gate battery (A–E + controls)
-├── load_positions.py          # validates IDs, parses FENs, single source of truth
-├── engine_gate.py             # layer 2: root eval, MultiPV, known-line replay
-├── forced_mate_gate.py        # layer 3: tree gate over all defensive replies
-├── falsification_controls.py  # layer 4: negative controls (G1 harness)
-├── s2_query.py / fen_tool.py / verify_seed.py / testChess.py
-│
-│   # Generation 2 core
-├── oracle.py                  # v0.4: per-search engine reset, time cap, tri-state verdicts
-├── corpus_solver_check.py      # independent pawn-capable solver vs the project oracle
-├── claimed_keys_check.py       # claimed keys vs oracle roots (v1.1)
-├── adjudicate_base44.py        # adjudicates exported records clause-by-clause
-├── adapt_base44_export.py     # checksum-verifying export adapter (v1.0)
-├── embed_census.py            # small-board census + embedding onto 8×8
-├── embed_boards.py            # embedding onto boards 5×5 to 12×12
-├── corner_window.py / corner_window_v02.py      # window/translatability analysis
-├── posthoc_v02_retally.py / _v2.py              # post-hoc re-tallies (v2 supersedes v1)
-├── ep_gen.py / triage_base44_r2.py / fen_eval.py # definition-born scan tooling
-├── probe_search.py / probe_replay.py            # engine-stall probes (b5da108)
-└── composer.py / composer_skeleton.py / pipeline.py (+ config)  # generation & pipeline
-```
-
-## Getting started
-
-Requires Python 3.9+ (certified runs used 3.14.5) and a Stockfish binary.
-
-```bash
-pip install chess
-```
-
-Point at your Stockfish build:
-
-```bash
-# Linux/macOS
-export STOCKFISH_PATH=/path/to/stockfish
-# Windows cmd
-set STOCKFISH_PATH=C:\path\to\stockfish.exe
-
-python load_positions.py validate
-python engine_gate.py
-python forced_mate_gate.py
-python falsification_controls.py
-```
-
-Exit codes are CI-friendly: 0 on success, 1 if any gate fails.
-
-Stockfish is not vendored. Install it separately and point `STOCKFISH_PATH` at it.
-
-## Continuous integration
-
-Recommended split:
-
-- **On every push** — replay gate and falsification controls. Fast, deterministic, no engine binary required for the replay portion.
-- **Nightly or manual** — engine gate and tree gate. The full Gen-1 certification battery (depth 24, controls included) measures ~7 hours on commodity hardware; see `docs/outputs/run_full_depth24.log`.
-
-## Licence
-
-GPL-3.0-or-later.
-
-This project depends on python-chess (GPL-3.0-or-later) and drives Stockfish (GPL-3.0-or-later). Since python-chess is imported directly, GPL-3.0 for this repository is the straightforward, obligation-compatible choice. Stockfish is invoked as a separate process via UCI and is not redistributed here.
-
-If you redistribute Stockfish binaries alongside this code, GPL-3.0 requires you to include the licence and either the corresponding source or a pointer to it.
-
-## Provenance
-
-Positions were generated by a multi-model ensemble acting as independent consultants, with a local test harness as the sole arbiter of truth. Consultant outputs were treated as hypotheses throughout and cross-checked against the pipeline; several were rejected, including by the consultants themselves. Contributions are recorded in `docs/AUDIT_TRAIL.md` and `docs/CLAIMS_LEDGER.md` by claim and by test result rather than by model reputation — quality varied by question, not by source.
-
-## Limitations
-
-- Depth-limited engine search is not proof. #+N at depth 24 is strong evidence, not a theorem.
-- The tree gate enumerates legal replies, not reasonable ones. A defence that loses instantly still counts and still must be handled.
-- **Predicate sensitivity.** Every Generation 2 result uses one chosen definition of a duel. Alternative readings of "loud" and "quiet" moves have not been tested.
-- Mini-world results hold for **pawnless** positions only and do not transfer to the pawn-bearing real corpus, where the wall-gradient test was underpowered.
-- Positions are composed for demonstrating the Einstellung effect. No claim is made that they are novel relative to published study material.
-- The psychological claim is untested: no human solver data have been collected against this corpus.
