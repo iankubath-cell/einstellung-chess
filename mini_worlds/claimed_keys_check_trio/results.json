@@ -1,0 +1,107 @@
+{
+ "records": 3,
+ "pass": 2,
+ "fail": 1,
+ "per_root_ids_not_in_records": [],
+ "gate_passed": false,
+ "results": [
+  {
+   "roots": 51,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Rd8"
+   ],
+   "oracle_check_roots": [
+    "Nxf7+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Rd8"
+   ],
+   "mine_check_roots": [
+    "Nxf7+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Rd8"
+   ],
+   "claimed_check": [
+    "Nxf7+"
+   ],
+   "id": "l1",
+   "fen": "1nb3qk/pp3ppp/3R3N/8/7Q/1BN4P/PPPP1PPP/R1B3K1 w - - 0 1",
+   "pass": true
+  },
+  {
+   "roots": 53,
+   "problems": [],
+   "oracle_quiet_roots": [
+    "Qc7"
+   ],
+   "oracle_check_roots": [
+    "Nc8+"
+   ],
+   "oracle_check_claim_equals_all": true,
+   "mine_quiet_roots": [
+    "Qc7"
+   ],
+   "mine_check_roots": [
+    "Nc8+"
+   ],
+   "mine_check_claim_equals_all": true,
+   "claimed_quiet": [
+    "Qc7"
+   ],
+   "claimed_check": [
+    "Nc8+"
+   ],
+   "id": "l2",
+   "fen": "1n6/kp2N2p/p2Q3P/2N4K/8/8/P1PP1PPP/2B2B1R w - - 0 1",
+   "pass": true
+  },
+  {
+   "roots": 50,
+   "problems": [
+    "oracle: claimed check_keys ['Qb4', 'Re8+', 'Rxb7'] are not all checking mate-in-3 roots ['Re8+']",
+    "mine: claimed check_keys ['Qb4', 'Re8+', 'Rxb7'] are not all checking mate-in-3 roots ['Re8+']"
+   ],
+   "oracle_quiet_roots": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "oracle_check_roots": [
+    "Re8+"
+   ],
+   "oracle_check_claim_equals_all": false,
+   "mine_quiet_roots": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "mine_check_roots": [
+    "Re8+"
+   ],
+   "mine_check_claim_equals_all": false,
+   "claimed_quiet": [
+    "Qa6",
+    "Qc6",
+    "Qc7",
+    "Qd5",
+    "Qd7"
+   ],
+   "claimed_check": [
+    "Qb4",
+    "Re8+",
+    "Rxb7"
+   ],
+   "id": "l3",
+   "fen": "k6n/pn2R3/3QR3/8/8/2K5/PPPPPPPP/N1BN1B2 w - - 0 1",
+   "pass": false
+  }
+ ]
+}
