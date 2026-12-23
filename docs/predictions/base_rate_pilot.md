@@ -14,7 +14,7 @@
 
 
 
-| 2025-04 | Registered block, committed as 66b0eda at 2026-12-10 11:22:22 UTC, before the run (\~11:49 UTC) | Yes, file-attested | 1, 2, 7, 8 held; strata 3, 4, 5 and games-with-one pending findings.md scoring |
+| 2025-04 | Registered block, committed as 66b0eda at 2026-12-10 11:22:22 UTC, before the run (~11:49 UTC) | Yes, file-attested | 9/9 held. Strata scored from base_rate_pilot_2025-04_2000g/findings.md: 97.9% at ≤16 pieces, 0 at ≥25 (cl. 3); none before ply 41, 97.9% at ply 61+ (cl. 4); low-material bands combined 357.9 per 100k, within 350–700 (cl. 5); games-with-one 43 of 2,000, within 35–55 (cl. 2) |
 
 
 
