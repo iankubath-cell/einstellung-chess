@@ -237,16 +237,6 @@ python engine_gate.py
 python forced_mate_gate.py
 python falsification_controls.py
 
-# Linux/macOS
-export STOCKFISH_PATH=/path/to/stockfish
-# Windows cmd
-set STOCKFISH_PATH=C:\path\to\stockfish.exe
-
-python load_positions.py validate
-python engine_gate.py
-python forced_mate_gate.py
-python falsification_controls.py
-
 Continuous integration
 
 Recommended split:
