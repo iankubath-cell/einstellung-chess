@@ -60,3 +60,10 @@ venv.bak/
 
 # PyPI configuration file
 .pypirc
+
+runs/
+smoke_run1/
+v03_staging/
+composed_sample/
+composed_u142/
+composed_u212/
