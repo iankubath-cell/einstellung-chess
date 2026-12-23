@@ -12,9 +12,8 @@ This repository has produced two successive generations of Einstellung instrumen
 |---|---|---|
 | Property | Same first move for both solutions; familiar line forced but slower, superior line faster | **Two forced wins in one position**: a quiet first move forcing mate in exactly 2 *and* a checking first move forcing mate in exactly 3 |
 | Solver's choice | At a fork *within* a line | At the very first move |
-| Certified set | C1, C2, C4, S1, S3 (+ fixtures S2, G1–G5) | 44 strict-certified duels (see below) |
-| Status | Campaign closed 2026-10-27 | Active; density and distribution under measurement |
-
+| Certified set | C1, C2, C4, S1, S3 (+ fixtures S2, G1–G5) | 44 strict-certified composed duels + 333 real-game duels = 377 (see below) |
+| Status | Campaign closed 2026-10-27 | Active; base-rate collection closed 2026-12-10; study preparation |
 Generation 2 operationalizes the two-solution paradigm of Bilalić, McLeod & Gobet more literally: the position offers the familiar checking pattern (which works — mate in 3) and a quieter, faster win (mate in 2) that the checking habit is expected to mask.
 
 ## The strict duel predicate (Generation 2)
@@ -36,6 +35,32 @@ The predicate is a definition this project chose; results are tied to it, and al
 - **Claimed keys verified**: `claimed_keys_check.py` v1.1 confirms the claimed quiet and checking keys against the oracle's roots — the library-3 trio 3/3 PASS (2b62e3c); the 8-record Base44 corpus export 8/8 PASS (bf2e235), with the export's SHA-256 over the records array (61d38356…) recomputing to the same value (d5c1584); `adjudicate_base44.py` 5/5 PASS on the records it can read, root and defence counts matching the export's logged proofs.
 - **The gate itself is tested**: four deliberately broken solvers were all caught by the corpus check's gate (mutation testing) — the verification machinery demonstrably can fail.
 
+### The real-game base rate (closed 2026-12-10)
+
+How common are strict duels in actual play? Six independent monthly samples of real Lichess games (January–June 2025, min-Elo 1500, 2,000 games per month, identical frozen settings across all six runs; 12,000 games, 795,149 eligible positions):
+
+| Month | Eligible positions | Duels | Per 100k | Verification |
+|---|---|---|---|---|
+| 2025-01 | 131,825 | 57 | 43.2 | 57/57 solver-agree |
+| 2025-02 | 133,445 | 58 | 43.5 | 57/57 + D16 engine-PASS |
+| 2025-03 | 133,478 | 62 | 46.4 | 62/62 |
+| 2025-04 | 134,135 | 48 | 35.8 | 48/48 |
+| 2025-05 | 130,677 | 48 | 36.7 | 48/48 |
+| 2025-06 | 131,589 | 60 | 45.6 | 59/59 + D19 engine-PASS |
+| Series | 795,149 | 333 | 41.9 | all certified |
+
+**41.9 strict duels per 100,000 eligible positions** (Wilson 95%: 39.5–44.3) — roughly one game in 47 contains at least one (254 of 12,000 games; mean 0.028 duels per game). All 36 registered predictions across the six months held (zero misses); the prediction record, including its attestation status, is `docs/predictions/base_rate_pilot.md`.
+
+For the 331 duels the independent pure-Python solver can judge (it refuses castling-rights positions), it agrees with the project oracle on every verdict, 0 disagreements. The two castling-rights positions (D16, D19; one each in February and June) were refused by the solver by design and engine-arbitrated instead (Stockfish 19, all clauses PASS). Certified corpus total: 44 composed + 333 real-game = **377 strict duels**.
+
+Replicated across all six months:
+
+- Density falls about five orders of magnitude with material: pooled ≤6 pieces ≈678/100k; 7–10 ≈432; 11–16 ≈65; 17–24 ≈4.9; 25–32 ≈0.27.
+- Duels are endgame-bound: essentially none before ply 41; ~95% past ply 61.
+- The predicate conjunction filters out about 3 of every 4 quiet-mate-in-2 positions.
+- April and May both ran low (35.8, 36.7): real month-to-month variance, absorbed by the pooled interval.
+
+Results are tied to the predicate as defined; alternative readings of "loud"/"quiet" remain untested (see Limitations).
 ## Verification pipeline (shared by both generations)
 
 Nothing enters a certified set without passing every applicable gate below. The pipeline — not any model, author, or reviewer — is the authority.
@@ -99,6 +124,8 @@ To measure how common strict duels are and how board geometry shapes them, the p
 
 (embed_census.py, gates locked via `EXPECTED` sums; 11b11c9, 82e0210. The 4×4 k=3 case is sampled: 366 duels among 37,998 legal sampled positions, 854a5e4.)
 
+**Witness status.** The census counts are two-implementation matched: the pure-Python solver in `embed_census.py` (written independently of the C census) reproduces the C-census legal and duel counts in exact mode. Archived output (`mini_worlds/embed_4x4_k2_exact/findings.md`): "Small-board stage A: legal 386176, duels 6008 … Stage C cross-checked 15020, disagreements 0 … Gate passed." The embedded 8×8 trial categories are additionally cross-checked against the project oracle on every 10th trial (15,020 of 150,200 for k=2, 0 disagreements). Caveats: the gate compares counts, not duel sets; boards other than 8×8 in the board-size sweeps rest on the pure-Python solver alone, validated on 8×8 in-run.
+
 ### Embedding: where a duel survives on a bigger board
 
 Placing each small-board duel at every legal offset on a larger empty board (8×8 shown; class denominators follow from the offset geometry — e.g. 4 corner / 12 edge / 9 interior offsets for a 4×4 window on 8×8):
@@ -114,9 +141,7 @@ Placing each small-board duel at every legal offset on a larger empty board (8×
 
 Repeating the embedding on empty boards from 5×5 to 12×12 (`embed_boards.py`, 7e3f058, b58f1c7, 2845850):
 
-- Corner survival **saturates** at a constant survivor count from 7×7 upward (e.g. 1,048 survivors per sweep for the 4×4 k=2 sample on every board 7×7–12×12); interior rates are flat at ~1.1% per offset from 7×7 up for k=2.
-- The hypothesis that interior placements need ~3 empty squares of margin is **falsified** (2845850): interior survival does not depend on the margin.
-- On 8×8, one open anomaly: the corner sweep shows 1,051 survivors where every other board ≥7×7 shows exactly 1,048. Unprobed — see Open items.
+- Corner survival **saturates** at a constant survivor **count** from 7×7 upward (1,048 survivors per sweep for the 4×4 k=2 sample on every board tested, 7×7–14×14); interior rates are flat at ~1.1% per offset from 7×7 up for k=2. The constant count conceals membership churn: six margin-sensitive corner trials flip between survival regimes at specific margins (see "8×8 corner anomaly" under Open items, resolved), so the plateau is a count coincidence over non-identical survivor sets — distinct from the interior-rate claim, which stands.
 
 ### The honest null in the real corpus
 
@@ -165,7 +190,7 @@ The authoritative, tier-labelled summary of every corpus result is **`docs/CLAIM
 
 ### Human study status
 
-The psychological claim remains untested in participants. A pre-registered, anonymized online study (registration `duel-study/1.0.0`, frozen 2026-11-27) is in preparation; no human data are included in this repository, and nothing here should be read as evidence about how humans solve these positions.
+The psychological claim remains untested in participants. A pre-registered, anonymized online study (registration `duel-study/1.0.0`, frozen 2026-11-27; amendment `duel-study/1.0.1` in preparation) is in preparation; no human data are included in this repository, and nothing here should be read as evidence about how humans solve these positions.
 
 ## Known failure modes (both generations)
 
@@ -182,7 +207,7 @@ The psychological claim remains untested in participants. A pre-registered, anon
 1. **OI-5 (Kh8 dispute)** — an unresolved historical disagreement over one defensive reply; formally open pending fresh run evidence.
 2. **S2 tree_gate** — corpus-wide tree-gate coverage of S2's current FEN is unconfirmed against archived output; documented both ways in-file.
 3. **Encoding fix** — permanent UTF-8 patch drafted but not deployed to disk (certified runs used the `PYTHONIOENCODING` workaround).
-4. **8×8 corner anomaly** — embedding sweep shows 1,051 corner survivors on 8×8 vs exactly 1,048 on 7×7–12×12; unprobed (oracle-vs-solver disagreement or genuine 8×8 effect).
+4. **8×8 corner anomaly** — RESOLVED (`probe_corner_anomaly.py` v1.0, commit 796b915; run folder `corner_anomaly_probe_4x4_k2_seed3`). Not a counting error: a margin-window effect. Of 3,388 corner trials, 1,045 survive uniformly; six are margin-sensitive in two opposing families. Family A (duels 97, 337, 791 of the sample): alive at margins 3–4 only — at margin ≥5 the checking mate-in-3 root accelerates to a checking mate-in-2 and clause 2 fails. Family B (duels 406, 476, 574): dead at margin 3 (no checking mate-in-3 fits), alive at margin ≥4. Margin 4 is occupied by 8×8 uniquely, so 8×8 alone retains both families: 1,051 = 1,045 + 6; boards 7 and 9–14 each retain exactly one family (1,048). The project oracle agrees with the pure-Python solver root-by-root on all six 8×8 FENs (0 disagreements). Off-8×8 verdicts are pure-Python-solver-only (tier B); a full rerun reproduced all counts and all six trials identically.
 5. **Tier A promotion** — most Generation 2 corpus positions are certified at tier B (Python-only); the two-engine pass has been run on a sample of 8. `oracle.py` itself remains unreviewed; the independent solver (3c64d61) covers that gap for the 41 corpus positions but does not constitute a tier A pass.
 6. **Cause of the emptied `recovered_records.json`** — the file was restored byte-identical and re-verified (28/28, b9a4d1b); "environmental" cause is an inference, not a finding.
 
