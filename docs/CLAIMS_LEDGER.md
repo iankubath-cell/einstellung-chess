@@ -1,6 +1,6 @@
 # Einstellung toolkit: claims ledger
 
-Nov 29, 2026 · @Ian
+Dec 24, 2026 · @Ian
 
 ## How to read this ledger
 
@@ -132,10 +132,12 @@ No claim is made about whether real players fall for these positions, because no
 
 ## Source index
 
-Every tier A and B claim above traces to one of these commits in iankubath-cell/einstellung-chess, listed newest first.
+Every tier A and B claim above traces to one of these commits in iankubath-cell/einstellung-chess, listed newest first. A ledger revision cannot name its own commit, so the commit that carries a revision is listed in the next revision; the date at the top is the date of the latest revision.
 
 | Commit | What it holds |
 | --- | --- |
+| 9bcb1b6 | docs/CLAIMS\_LEDGER.md, revision 70, whole-file replacement (45,987 bytes, SHA-256 38b595db...f4667df). On Ian’s machine certutil gives the same hash as Claude’s export of revision 70, and git log shows 9bcb1b6 as HEAD, origin/main and origin/HEAD (tier B for the file on disk and the log line). Claude saw the one-line log only, not the commit itself. |
+| 1be4dc6 | Restored docs/CLAIMS\_LEDGER.md from d213ae4 after the damaged web edits b98ab3f (“Revise claims ledger with new verification details”) and fada452 (“Revise claims ledger to revision 70”); the one-line git log shows these four commits and the older snapshot 635bd37. Relayed by Lumo, tier D, not seen by Claude: b98ab3f and fada452 were GitHub web edits made by Ian; b98ab3f was a partial in-place edit and fada452 cut the file to a 456-byte stub; the restored d213ae4 version was 29,391 bytes (hash 9aeadd13...); d213ae4 is a D16 commit that restored mini\_worlds/d16\_engine\_arbitration/probe\_output.txt and added game\_move33\_check.md and lichess\_XS5PWImn\_move33.png. The erratum 793ad76 names a1f6a45 as the D16 arbitration commit, so d213ae4 would be a later D16 commit; Claude has not seen it. |
 | 793ad76 | Erratum commit, dated 2026-12-09, author iankubath-cell, no Co-Authored-By trailer: probe script hashes for commits d8d5c82 and a1f6a45 (the two engine arbitration commits), whose messages carried placeholder text where the hashes belonged. Full message shown to Claude (git show, 2026-12-17). |
 | d8d5c82 | Engine arbitration of D19 (June, https://lichess.org/bBLHgJtV), named in the erratum 793ad76; Claude has not seen this commit. |
 | a1f6a45 | Engine arbitration of D16 (February, https://lichess.org/XS5PWImn), named in the erratum 793ad76; Claude has not seen this commit. |
