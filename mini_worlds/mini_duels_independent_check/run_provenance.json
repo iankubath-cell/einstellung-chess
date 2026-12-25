@@ -1,0 +1,20 @@
+{
+ "script_sha256": "7451946292716b43a834c4bc758fbcb0f277a2bcd1c85afcd627093f5a2e6fa8",
+ "argv": [
+  "mini_duels_independent_check.py",
+  "--bundle",
+  "mini_worlds\\mini_duels_export\\mini_duels_bundle.json",
+  "--outdir",
+  "mini_worlds\\mini_duels_independent_check",
+  "--repo-root",
+  ".",
+  "--workers",
+  "6"
+ ],
+ "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+ "platform": "Windows-11-10.0.26100-SP0",
+ "workers": 6,
+ "started_utc": "2026-12-24T12:39:54.200452+00:00",
+ "finished_utc": "2026-12-24T12:40:26.363256+00:00",
+ "seconds": 32.3
+}
