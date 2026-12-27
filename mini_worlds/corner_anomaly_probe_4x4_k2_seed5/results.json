@@ -1,0 +1,606 @@
+{
+ "version": "1.0",
+ "n_duels": 873,
+ "small": 4,
+ "k": 2,
+ "mode": "sample",
+ "samples": 200000,
+ "seed": 5,
+ "bigs": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  12
+ ],
+ "gate_ok": true,
+ "problems": [],
+ "corner_survivors_by_board": {
+  "6": 1129,
+  "7": 1091,
+  "8": 1092,
+  "9": 1090,
+  "10": 1090,
+  "12": 1090
+ },
+ "boards_compared_for_oddness": [
+  7,
+  8,
+  9,
+  10,
+  12
+ ],
+ "survival_patterns_over_those_boards": {
+  "00000": 2400,
+  "01111": 1,
+  "11000": 2,
+  "11111": 1089
+ },
+ "odd_trials": 3,
+ "roots_changing_length_between_boards": [
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-2,0)",
+   "length_by_board": {
+    "7": "3",
+    "8": "3",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {}
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-4,3)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "2",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-5,-3)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-5,3)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-6,-4)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-6,3)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-7,-5)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-7,3)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-8,-6)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(1,3)>(-8,3)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(2,3)>(2,-4)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "2",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(2,3)>(2,-5)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(2,3)>(2,-6)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(2,3)>(2,-7)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 44,
+   "corner": "hi_hi",
+   "root_relative_to_block": "(2,3)>(2,-8)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(1,0)>(1,10)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(1,0)>(1,11)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(1,0)>(1,7)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "2",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(1,0)>(1,8)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(1,0)>(1,9)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(10,0)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(10,8)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(11,0)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(11,9)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "absent",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(5,3)",
+   "length_by_board": {
+    "7": "3",
+    "8": "3",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {}
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(7,0)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "2",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(8,0)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(8,6)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "2",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(9,0)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "duel_index": 313,
+   "corner": "lo_lo",
+   "root_relative_to_block": "(2,0)>(9,7)",
+   "length_by_board": {
+    "7": "absent",
+    "8": "absent",
+    "9": "absent",
+    "10": "2",
+    "12": "2"
+   },
+   "refutations": {},
+   "not_a_legal_move_on_boards": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "duel_index": 713,
+   "corner": "lo_hi",
+   "root_relative_to_block": "(1,0)>(3,-2)",
+   "length_by_board": {
+    "7": "none",
+    "8": "3",
+    "9": "3",
+    "10": "3",
+    "12": "3"
+   },
+   "refutations": {
+    "7": {
+     "root_is_mate_in_on_board": [
+      8,
+      3
+     ],
+     "black_replies_that_refute": [
+      {
+       "piece": "K",
+       "from": "g4",
+       "to": "f5",
+       "rel_from": [
+        3,
+        3
+       ],
+       "rel_to": [
+        4,
+        2
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

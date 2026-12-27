@@ -51,3 +51,5 @@ mini_worlds/embed_boards_4x4_k2_sample_seed4/** -text
 mini_worlds/piece_deletion_count/** -text
 mini_worlds/embed_boards_4x4_k2_sample_seed5/** -text
 docs/CLAIMS_LEDGER.header.json -text
+mini_worlds/corner_anomaly_probe_4x4_k2_seed4/** -text
+mini_worlds/corner_anomaly_probe_4x4_k2_seed5/** -text
