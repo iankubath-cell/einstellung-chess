@@ -1,0 +1,76 @@
+{
+ "gate": {
+  "mate_checked": 243,
+  "mate_mismatches": 0,
+  "recursion_seed": 20261227,
+  "stalemate_checked": 243,
+  "stalemate_mismatches": 0,
+  "xchecked": 1144,
+  "xdisagreements": 0
+ },
+ "inputs": {
+  "sduel4": {
+   "lines": 168,
+   "sha256": "2fc9908e984dfc2e863c8b89207961563188f1b14f1b98e6e021f436df9f13d0"
+  },
+  "sduel5": {
+   "lines": 452,
+   "sha256": "f19b5390960055c60c09b665ba84689362a1afdaff62e2fbb6f493909aa78869"
+  }
+ },
+ "oracle_sha256": "c89dbbaf58e401b02e4c4c3c527800cbcd80af0351b89f58aee745030c00ec36",
+ "pools": {
+  "A_4x4_k1": {
+   "by_class": {
+    "corner": {
+     "survivors": 144,
+     "trials": 672
+    },
+    "edge": {
+     "survivors": 136,
+     "trials": 2016
+    },
+    "interior": {
+     "survivors": 0,
+     "trials": 1512
+    }
+   },
+   "survivors": 280,
+   "trials": 4200
+  },
+  "B_5x5_k1": {
+   "by_class": {
+    "corner": {
+     "survivors": 568,
+     "trials": 1808
+    },
+    "edge": {
+     "survivors": 352,
+     "trials": 3616
+    },
+    "interior": {
+     "survivors": 0,
+     "trials": 1808
+    }
+   },
+   "survivors": 920,
+   "trials": 7232
+  }
+ },
+ "predictions": {
+  "E1_holds": true,
+  "E2_holds": true,
+  "E3_holds": false,
+  "E4_holds": true
+ },
+ "script": "sduel_embed.py",
+ "script_sha256": "84e79fb28655eda86d7bfcf176b30ca97810e7ed17deabfaa2b20d0dd1b8d0a1",
+ "seconds": 1218.7,
+ "totals": {
+  "interior_survivors": 0,
+  "noncorner_survivors": 488,
+  "survivors": 1200
+ },
+ "trials": 11432,
+ "version": "1.0"
+}

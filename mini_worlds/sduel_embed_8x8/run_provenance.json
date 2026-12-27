@@ -1,0 +1,9 @@
+{
+ "end_utc": "2026-12-27T21:07:21Z",
+ "script": "sduel_embed.py",
+ "seed": 20261227,
+ "start_utc": "2026-12-27T20:47:02Z",
+ "version": "1.0",
+ "workers": 6,
+ "xevery": 10
+}
