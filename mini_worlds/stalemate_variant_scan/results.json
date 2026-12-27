@@ -1,0 +1,1393 @@
+{
+ "script": "stalemate_variant_scan.py",
+ "version": "1.1",
+ "pools": [
+  {
+   "board": 4,
+   "extra": 2,
+   "candidates_weighted": 1397760,
+   "legal": 386176,
+   "strict": 6008,
+   "sduel": 3224,
+   "sduel_examples": [
+    [
+     4,
+     "Ka1 Rb2 Rb3 kc1"
+    ],
+    [
+     4,
+     "Ka1 Rb2 Ra3 kc1"
+    ],
+    [
+     4,
+     "Ka1 Qa4 Nc4 kc1"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Rc3 kd1"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Rc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Qa3 kd1"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Qc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qa2 Nc2 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qc3 kd1 ba2"
+    ],
+    [
+     4,
+     "Ka1 Qa2 Bd2 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qa2 Nd2 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qc4 kd1 na2"
+    ],
+    [
+     4,
+     "Ka1 Qa2 Bd4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qb2 Nc2 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qc3 kd1 nb2"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Rc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Bb2 Rc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Nc2 Qc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Rc2 Rb4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Nd2 Qa3 kd1"
+    ],
+    [
+     4,
+     "Ka1 Nd2 Qc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Ba3 Ra4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Ba3 Rb4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qc3 kd1 bb3"
+    ],
+    [
+     4,
+     "Ka1 Ra3 Bc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Ba3 Rc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Rb3 Bc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Bc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qc3 kd1 nd4"
+    ],
+    [
+     4,
+     "Ka1 Bd3 Rd4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qc4 kd1 ba4"
+    ],
+    [
+     4,
+     "Ka1 Qc4 kd1 nd4"
+    ],
+    [
+     4,
+     "Ka1 Rd1 Rb3 kc2"
+    ],
+    [
+     4,
+     "Ka1 Bc3 Qd4 kc2"
+    ],
+    [
+     4,
+     "Ka1 Nc3 Qd4 kc2"
+    ],
+    [
+     4,
+     "Ka1 Rd3 Rd4 kc2"
+    ],
+    [
+     4,
+     "Ka1 Qb1 Nc1 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rb1 Bb3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Rc3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Rb4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Ra4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Rb3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Bb3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Ra3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Na3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Qa3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Rc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Rb4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Ra4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bd1 Rc3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bd1 Qa3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nd1 Qa3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nd1 Qb3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nd1 Qc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Qa4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Qc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qb3 nb2 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nc2 Qa4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nc2 Qc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Na3 Rc3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Na3 Rb3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Bd3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Ba4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Nd4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qb3 Nd3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Ra3 Bc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rb3 Bc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Nd4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Bc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nd3 Qa4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Bb4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Bd3 Rd4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nd3 Rd4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Nb4 Rc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qc4 kd2 nd4"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Rb2 ka3"
+    ],
+    [
+     4,
+     "Ka1 Qd1 Nd3 ka3"
+    ],
+    [
+     4,
+     "Ka1 Rb2 Rc2 ka3"
+    ],
+    [
+     4,
+     "Ka1 Rc2 Ra4 kb3"
+    ],
+    [
+     4,
+     "Ka1 Bc3 Qd4 kb3"
+    ],
+    [
+     4,
+     "Ka1 Nc3 Qd4 kb3"
+    ],
+    [
+     4,
+     "Ka1 Rc4 Rd4 kb3"
+    ],
+    [
+     4,
+     "Ka1 Qd1 Nc2 kc3"
+    ],
+    [
+     4,
+     "Ka1 Qd1 Nb3 kc3"
+    ],
+    [
+     4,
+     "Ka1 Nc2 Qa4 kc3"
+    ],
+    [
+     4,
+     "Ka1 Nb3 Qa4 kc3"
+    ],
+    [
+     4,
+     "Ka1 Rb1 Rb2 kd3"
+    ],
+    [
+     4,
+     "Ka1 Rb1 Bb3 kd3"
+    ],
+    [
+     4,
+     "Ka1 Rb1 Rb4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Rb1 Ra4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Bc3 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Nc3 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Ba3 kd3"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Bb3 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qc1 ba2 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qa2 Bd4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qb2 Nd2 kd3"
+    ],
+    [
+     4,
+     "Ka1 Rb2 Rc4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Na3 Rb4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Nc3 Qa4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Bb3 Rc4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qb1 Nb3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc3 bb1 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qd3 nb1 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qb1 Bd4 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qb1 Bb4 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qb1 Nb4 ka4"
+    ],
+    [
+     4,
+     "Ka1 Bc1 Rd1 ka4"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Rd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Na3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Nb4 ka4"
+    ],
+    [
+     4,
+     "Ka1 Bc1 Rd2 ka4"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Bd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Bc1 Rd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qd3 bd1 ka4"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Rc3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Rd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc3 nb2 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qb2 Nb3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Bb2 Rd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc3 bc2 ka4"
+    ],
+    [
+     4,
+     "Ka1 Rc2 Bd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Rd2 Rb3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Na3 Qd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Nb3 Qd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc3 ka4 nd4"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Bd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qd3 Nb4 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qd3 ka4 nd4"
+    ],
+    [
+     4,
+     "Ka1 Bc4 Rd4 ka4"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Qd1 kb4"
+    ],
+    [
+     4,
+     "Ka1 Bb1 Qd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Rc2 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Na3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Ra3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Ra3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Bd1 kb4"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Rc3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc1 Bd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Ba4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Na4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Nd4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rd1 Ba2 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Bc4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qd1 Nb3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rd1 Ra3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Ra2 Bc2 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qd1 Nc4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Rc3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qa2 Na3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc2 nb2 kb4"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Rd2 kb4"
+    ],
+    [
+     4,
+     "Ka1 Ba2 Rd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc2 Ra3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Bc2 Ra3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc2 Bd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rd2 Ra3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc2 Na4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Bd2 Rc3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Nd2 Rd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qc2 Nc4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Nb3 Qd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Ba4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Nd4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Rc3 Bd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qd3 Na4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Bc4 Rd4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Nc4 Rd4 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qd3 kb4 nd4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 bb1 kc4"
+    ],
+    [
+     4,
+     "Ka1 Nc1 Rd2 kc4"
+    ],
+    [
+     4,
+     "Ka1 Bc1 Qa3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qb1 Bd4 kc4"
+    ],
+    [
+     4,
+     "Ka1 Rd1 Ra2 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qd1 Nc3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Ra2 Rb2 kc4"
+    ],
+    [
+     4,
+     "Ka1 Ra2 Bc2 kc4"
+    ],
+    [
+     4,
+     "Ka1 Ra2 Rd2 kc4"
+    ],
+    [
+     4,
+     "Ka1 Rb2 Rd3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Bc2 Ra3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qb2 Nb4 kc4"
+    ],
+    [
+     4,
+     "Ka1 Bc2 Rd3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Bc3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Nc3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Rb1 Bb3 kd4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Nd3 kd4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Nc4 kd4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 Ba4 kd4"
+    ],
+    [
+     4,
+     "Ka1 Bd1 Qa3 kd4"
+    ],
+    [
+     4,
+     "Ka1 Ra2 Bc2 kd4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Nd3 kd4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 Nc4 kd4"
+    ],
+    [
+     8,
+     "Kb1 Nc1 Ra2 kd1"
+    ],
+    [
+     8,
+     "Kb1 Nc1 Rb2 kd1"
+    ],
+    [
+     8,
+     "Kb1 Nc1 Rc2 kd1"
+    ],
+    [
+     8,
+     "Kb1 Ra4 Bc4 kd1"
+    ],
+    [
+     8,
+     "Kb1 Rb4 Bc4 kd1"
+    ],
+    [
+     8,
+     "Ra1 Kb1 Nd1 kd2"
+    ],
+    [
+     8,
+     "Ba1 Kb1 Rc1 kd2"
+    ],
+    [
+     8,
+     "Kb1 Qa3 ba1 kd2"
+    ]
+   ]
+  },
+  {
+   "board": 4,
+   "extra": 1,
+   "candidates_weighted": 26880,
+   "legal": 11184,
+   "strict": 116,
+   "sduel": 168,
+   "sduel_examples": [
+    [
+     4,
+     "Ka1 Qc4 kd1"
+    ],
+    [
+     4,
+     "Ka1 Qa3 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qc4 kd2"
+    ],
+    [
+     4,
+     "Ka1 Qa4 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qd3 ka4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 kd3"
+    ],
+    [
+     4,
+     "Ka1 Qd3 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 kb4"
+    ],
+    [
+     4,
+     "Ka1 Qd1 kc4"
+    ],
+    [
+     4,
+     "Ka1 Qc1 kd4"
+    ],
+    [
+     4,
+     "Ka1 Qa3 kd4"
+    ],
+    [
+     8,
+     "Kb1 Rc3 kd2"
+    ],
+    [
+     8,
+     "Kb1 Qd3 ka4"
+    ],
+    [
+     8,
+     "Kb1 Qd3 kb4"
+    ],
+    [
+     8,
+     "Qa1 Kb1 kb4"
+    ],
+    [
+     8,
+     "Kb1 Qc1 kb4"
+    ],
+    [
+     8,
+     "Kb1 Qc1 kd4"
+    ],
+    [
+     8,
+     "Kb1 Qd1 kc4"
+    ],
+    [
+     8,
+     "Kb1 Qa3 kd4"
+    ],
+    [
+     8,
+     "Kb1 Qa3 kc4"
+    ],
+    [
+     4,
+     "Kb2 Rc4 kd3"
+    ],
+    [
+     4,
+     "Ra2 Kb2 kd3"
+    ],
+    [
+     4,
+     "Kb2 Rc2 kd3"
+    ],
+    [
+     4,
+     "Ra2 Kb2 kd2"
+    ],
+    [
+     4,
+     "Kb2 Ra4 kd3"
+    ],
+    [
+     4,
+     "Kb2 Rb4 kd3"
+    ],
+    [
+     4,
+     "Kb2 Rd3 kc4"
+    ],
+    [
+     4,
+     "Rd1 Kb2 kc4"
+    ],
+    [
+     4,
+     "Rb1 Kb2 kb4"
+    ],
+    [
+     4,
+     "Kb2 Rd2 kc4"
+    ],
+    [
+     4,
+     "Kb2 Rb3 kc4"
+    ],
+    [
+     4,
+     "Rb1 Kb2 kc4"
+    ]
+   ]
+  },
+  {
+   "board": 5,
+   "extra": 1,
+   "candidates_weighted": 110400,
+   "legal": 58656,
+   "strict": 232,
+   "sduel": 452,
+   "sduel_examples": [
+    [
+     8,
+     "Kb1 Qb2 ke1"
+    ],
+    [
+     8,
+     "Kb1 Qa4 ke1"
+    ],
+    [
+     8,
+     "Kb1 Qd4 ke1"
+    ],
+    [
+     8,
+     "Kb1 Qc5 ke1"
+    ],
+    [
+     8,
+     "Kb1 Qd5 ke1"
+    ],
+    [
+     8,
+     "Kb1 Qd4 ke2"
+    ],
+    [
+     8,
+     "Kb1 Qd5 ke2"
+    ],
+    [
+     8,
+     "Kb1 Qb5 ka3"
+    ],
+    [
+     8,
+     "Kb1 Qd4 ka3"
+    ],
+    [
+     8,
+     "Kb1 Qb4 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qe1 ka2"
+    ],
+    [
+     4,
+     "Qa1 Kc1 ke2"
+    ],
+    [
+     4,
+     "Qb1 Kc1 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qc4 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qd4 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qb5 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qe2 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qd5 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qe5 ka3"
+    ],
+    [
+     4,
+     "Kc1 Qd1 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qa2 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qa5 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qb5 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qb4 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qc4 ke3"
+    ],
+    [
+     4,
+     "Kc1 Qd5 ke3"
+    ],
+    [
+     4,
+     "Qa2 Kb2 ke1"
+    ],
+    [
+     4,
+     "Kb2 Qd4 ke1"
+    ],
+    [
+     4,
+     "Kb2 Qa4 ke1"
+    ],
+    [
+     4,
+     "Kb2 Qc5 ke1"
+    ],
+    [
+     4,
+     "Kb2 Qd5 ke1"
+    ],
+    [
+     4,
+     "Qb1 Kb2 ke2"
+    ],
+    [
+     4,
+     "Kb2 Qb3 ke2"
+    ],
+    [
+     4,
+     "Kb2 Qc5 ke2"
+    ],
+    [
+     4,
+     "Kb2 Qd5 ke2"
+    ],
+    [
+     4,
+     "Kb2 Qd4 ke2"
+    ],
+    [
+     4,
+     "Kb2 Qd5 ke3"
+    ],
+    [
+     4,
+     "Kb2 Qb4 ke3"
+    ],
+    [
+     4,
+     "Qd1 Kb2 ke4"
+    ],
+    [
+     4,
+     "Kb2 Qd2 ke4"
+    ],
+    [
+     4,
+     "Qb1 Kb2 ka5"
+    ],
+    [
+     4,
+     "Qd1 Kb2 ka5"
+    ],
+    [
+     4,
+     "Kb2 Qa5 ke4"
+    ],
+    [
+     4,
+     "Kb2 Qb5 ke4"
+    ],
+    [
+     4,
+     "Kb2 Qd4 ka5"
+    ],
+    [
+     4,
+     "Kb2 Qe4 ka5"
+    ],
+    [
+     4,
+     "Kb2 Qe3 ka5"
+    ],
+    [
+     4,
+     "Kb2 Qe3 kb5"
+    ],
+    [
+     4,
+     "Qa2 Kb2 kb5"
+    ],
+    [
+     4,
+     "Kb2 Qc2 kb5"
+    ],
+    [
+     4,
+     "Kb2 Qd4 kb5"
+    ],
+    [
+     4,
+     "Kb2 Qe4 kb5"
+    ],
+    [
+     4,
+     "Kb2 Qe4 kc5"
+    ],
+    [
+     4,
+     "Kb2 Qd2 kc5"
+    ],
+    [
+     4,
+     "Qe1 Kb2 kd5"
+    ],
+    [
+     4,
+     "Qd1 Kb2 ke5"
+    ],
+    [
+     4,
+     "Kb2 Qa4 kd5"
+    ],
+    [
+     4,
+     "Kb2 Qb4 kd5"
+    ],
+    [
+     4,
+     "Kb2 Qe2 kd5"
+    ],
+    [
+     4,
+     "Kb2 Qb4 ke5"
+    ],
+    [
+     4,
+     "Kb2 Qd2 ke5"
+    ],
+    [
+     4,
+     "Kb2 Qa4 ke5"
+    ],
+    [
+     4,
+     "Kc2 Qe2 ka3"
+    ],
+    [
+     4,
+     "Kc2 Qe4 ka3"
+    ],
+    [
+     4,
+     "Qd1 Kc2 ka3"
+    ],
+    [
+     4,
+     "Kc2 Rb4 ka3"
+    ],
+    [
+     4,
+     "Qa2 Kc2 ke3"
+    ],
+    [
+     4,
+     "Qb1 Kc2 ke3"
+    ],
+    [
+     4,
+     "Qb1 Kc2 ka4"
+    ],
+    [
+     4,
+     "Kc2 Qa4 ke3"
+    ],
+    [
+     4,
+     "Kc2 Rd4 ke3"
+    ],
+    [
+     4,
+     "Qd1 Kc2 ke4"
+    ],
+    [
+     4,
+     "Qb1 Kc2 ka5"
+    ],
+    [
+     4,
+     "Qd1 Kc2 ka5"
+    ],
+    [
+     4,
+     "Qb2 Kc2 ka5"
+    ],
+    [
+     4,
+     "Kc2 Qe3 ka5"
+    ],
+    [
+     4,
+     "Kc2 Qd4 ka5"
+    ],
+    [
+     4,
+     "Kc2 Qe4 ka5"
+    ],
+    [
+     4,
+     "Qe1 Kc2 kb5"
+    ],
+    [
+     4,
+     "Qa2 Kc2 kb5"
+    ],
+    [
+     4,
+     "Kc2 Qe3 kb5"
+    ],
+    [
+     4,
+     "Qa1 Kc2 kb5"
+    ],
+    [
+     4,
+     "Qc1 Kc2 kb5"
+    ],
+    [
+     4,
+     "Kc2 Qd4 kb5"
+    ],
+    [
+     4,
+     "Kc2 Qe4 kb5"
+    ],
+    [
+     4,
+     "Kc2 Qa4 kc5"
+    ],
+    [
+     4,
+     "Kc2 Qe4 kc5"
+    ],
+    [
+     4,
+     "Qc1 Kc2 kd5"
+    ],
+    [
+     4,
+     "Qe1 Kc2 kd5"
+    ],
+    [
+     4,
+     "Kc2 Qa4 kd5"
+    ],
+    [
+     4,
+     "Kc2 Qb4 kd5"
+    ],
+    [
+     4,
+     "Qa1 Kc2 kd5"
+    ],
+    [
+     4,
+     "Qb2 Kc2 kc5"
+    ],
+    [
+     4,
+     "Kc2 Qd2 kc5"
+    ],
+    [
+     4,
+     "Qb1 Kc2 ke5"
+    ],
+    [
+     4,
+     "Kc2 Qe2 kd5"
+    ],
+    [
+     4,
+     "Kc2 Qa3 kd5"
+    ],
+    [
+     4,
+     "Qd1 Kc2 ke5"
+    ],
+    [
+     4,
+     "Kc2 Qb4 ke5"
+    ],
+    [
+     4,
+     "Kc2 Qa4 ke5"
+    ],
+    [
+     4,
+     "Kc2 Qd2 ke5"
+    ],
+    [
+     4,
+     "Kc2 Qa3 ke5"
+    ],
+    [
+     1,
+     "Kc3 Qc4 kc1"
+    ],
+    [
+     1,
+     "Kc3 Qd3 ka3"
+    ],
+    [
+     1,
+     "Qb3 Kc3 ke3"
+    ],
+    [
+     1,
+     "Qc2 Kc3 kc5"
+    ]
+   ]
+  }
+ ],
+ "limit": 0
+}
