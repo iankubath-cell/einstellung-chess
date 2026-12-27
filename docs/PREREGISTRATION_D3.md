@@ -84,3 +84,35 @@ both input hashes checked by the script; output in a new folder
 
 mini\_worlds/piece\_deletion\_k3 with its own SHA256SUMS.txt.
 
+
+
+\## Addendum 1 (2026-12-27, before any result was computed)
+
+
+
+The pre-registered k=3 list (366 lines) was found to contain 3 duplicated lines
+
+(same position, same tokens): 'Kc3 Nd2 Nb4 Rc4 kc1', 'Kc1 Ra1 Ba3 Bb3 kd3',
+
+'Kc4 Na3 Qb3 kd2 na1'. This is a sampling artifact of the k=3 sampled run
+
+(854a5e4): the list holds 363 distinct strict duels. It was found by the
+
+script's fail-closed duplicate check, which stopped the run before any output
+
+was written; no count or inheritance result was computed before this addendum.
+
+
+
+Amendment: the run keeps the first occurrence of each position and drops the
+
+three repeats, so n = 363 duels and 3 x 363 = 1,089 reduced positions. The
+
+dropped lines are recorded in results.json (duplicates\_dropped). D3b is
+
+re-scored on the 363-duel base: the same 5% to 40% band is 19 to 145 duels.
+
+D3a and D3c are unchanged. The file hash of the 366-line k=3 list
+
+(ddce6d3d...78b3) is unchanged; no input file was edited.
+
