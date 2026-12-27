@@ -1,0 +1,25 @@
+{
+ "n": 4,
+ "k": 1,
+ "legal": 11184,
+ "counts": {
+  "legal": 11184,
+  "nomate2": 9964,
+  "degenerate": 300,
+  "nocheck3": 456,
+  "mate1": 304,
+  "duel+": 116,
+  "loud2+": 44
+ },
+ "strict": 116,
+ "nocheck3": 456,
+ "S": 168,
+ "Sm": 168,
+ "overlap_S": 80,
+ "overlap_Sm": 116,
+ "dis_AB": 0,
+ "dis_examples": [],
+ "seconds": 15.3,
+ "gate_failures": [],
+ "gate_ok": true
+}

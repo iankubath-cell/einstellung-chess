@@ -53,3 +53,6 @@ mini_worlds/embed_boards_4x4_k2_sample_seed5/** -text
 docs/CLAIMS_LEDGER.header.json -text
 mini_worlds/corner_anomaly_probe_4x4_k2_seed4/** -text
 mini_worlds/corner_anomaly_probe_4x4_k2_seed5/** -text
+mini_worlds/h1_sdual_4x4_k1/** -text 
+mini_worlds/h1_sdual_5x5_k1/** -text 
+mini_worlds/h1_sdual_4x4_k2/** -text
