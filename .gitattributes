@@ -48,3 +48,4 @@ mini_worlds/mini_duels_export/** -text
 mini_worlds/mini_duels_independent_check/** -text
 mini_worlds/stalemate_variant_scan/** -text
 mini_worlds/embed_boards_4x4_k2_sample_seed4/** -text
+mini_worlds/piece_deletion_count/** -text

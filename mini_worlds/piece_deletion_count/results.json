@@ -1,0 +1,50 @@
+{
+ "n_duels": 6008,
+ "n_reductions": 12016,
+ "n_any": 1076,
+ "n_both": 16,
+ "n_none": 4932,
+ "share_any": 0.17909454061251665,
+ "reached_of_k1": 116,
+ "k1_total": 116,
+ "inherited_by_deleted_type": {
+  "B": [
+   480,
+   1760
+  ],
+  "N": [
+   492,
+   2120
+  ],
+  "Q": [
+   8,
+   2788
+  ],
+  "R": [
+   48,
+   4700
+  ],
+  "b": [
+   40,
+   376
+  ],
+  "n": [
+   24,
+   248
+  ],
+  "r": [
+   0,
+   24
+  ]
+ },
+ "n_inherited_reductions": 1092,
+ "k2_file_sha256": "ef517fadd116c3fa525b6a3b59054bcf1fd25186810e3b024b2e072a0a67eccf",
+ "k1_file_sha256": "03b2aab3f038fc7cb46d89fe733a5e7fa03d0dbb40932b2639362d8970283b33",
+ "script_version": "1.0",
+ "prediction_D1_holds": true,
+ "prediction_D2_range": [
+  301,
+  2403
+ ],
+ "prediction_D2_holds": true
+}
