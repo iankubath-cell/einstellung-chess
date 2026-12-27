@@ -56,3 +56,4 @@ mini_worlds/corner_anomaly_probe_4x4_k2_seed5/** -text
 mini_worlds/h1_sdual_4x4_k1/** -text 
 mini_worlds/h1_sdual_5x5_k1/** -text 
 mini_worlds/h1_sdual_4x4_k2/** -text
+mini_worlds/piece_deletion_k3/** -text

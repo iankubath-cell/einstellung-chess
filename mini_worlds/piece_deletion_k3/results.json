@@ -1,0 +1,76 @@
+{
+ "duplicates_dropped": [
+  {
+   "dropped": "Kc3 Nd2 Nb4 Rc4 kc1",
+   "kept": "Kc3 Nd2 Nb4 Rc4 kc1"
+  },
+  {
+   "dropped": "Kc4 Na3 Qb3 kd2 na1",
+   "kept": "Kc4 Na3 Qb3 kd2 na1"
+  },
+  {
+   "dropped": "Kc1 Ra1 Ba3 Bb3 kd3",
+   "kept": "Kc1 Ra1 Ba3 Bb3 kd3"
+  }
+ ],
+ "inherited_by_deleted_type": {
+  "B": [
+   79,
+   227
+  ],
+  "N": [
+   79,
+   246
+  ],
+  "Q": [
+   2,
+   193
+  ],
+  "R": [
+   10,
+   285
+  ],
+  "b": [
+   14,
+   65
+  ],
+  "n": [
+   10,
+   64
+  ],
+  "q": [
+   0,
+   1
+  ],
+  "r": [
+   3,
+   8
+  ]
+ },
+ "k2_file_sha256": "ef517fadd116c3fa525b6a3b59054bcf1fd25186810e3b024b2e072a0a67eccf",
+ "k2_total": 6008,
+ "k3_file_sha256": "ddce6d3d747e542e89efd8b3f86ddcddfd01fde0eef895acc51149b2164b78b3",
+ "n_all_three": 0,
+ "n_any": 166,
+ "n_duels": 363,
+ "n_inherited_reductions": 197,
+ "n_none": 197,
+ "n_reductions": 1089,
+ "prediction_D3a_holds": true,
+ "prediction_D3b_holds": false,
+ "prediction_D3b_range": [
+  19,
+  145
+ ],
+ "prediction_D3c_evaluable": true,
+ "prediction_D3c_holds": true,
+ "prediction_D3c_rates": {
+  "B": 0.34801762114537443,
+  "N": 0.32113821138211385,
+  "Q": 0.010362694300518135,
+  "R": 0.03508771929824561
+ },
+ "reached_of_k2": 195,
+ "script_version": "1.0",
+ "share_any": 0.4573002754820937
+}

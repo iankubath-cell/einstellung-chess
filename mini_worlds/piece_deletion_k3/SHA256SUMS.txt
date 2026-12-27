@@ -1,0 +1,3 @@
+fc1a8cec556b301ddaef50aa8d56daf58d907ccc731d0548a57f8533f54a6179  k2_duels_reached.txt
+d78fa1c96b2d365d2b5be64f0dfcfdd94d18aed0ce7777e272ddc844ac0ffb3d  per_duel.csv
+07237c25d0d5b8ce65cd0c6d1075030965cb0accd48abace8eda42af0e9ebca4  results.json
