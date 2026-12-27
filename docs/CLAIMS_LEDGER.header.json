@@ -1,0 +1,13 @@
+{
+ "bytes": 74503,
+ "bytes_lf": 74503,
+ "doc_rev": 108,
+ "final_newline": true,
+ "ledger_file": "CLAIMS_LEDGER.md",
+ "line_endings": "LF",
+ "note": "The commit that holds this file and the ledger is recorded in the next ledger revision, not here.",
+ "sha256": "1b0a4d7109c1e0ff44d6bc3069b8d3be9fc7204fff7b9476405af3ef62ff5052",
+ "sha256_lf": "1b0a4d7109c1e0ff44d6bc3069b8d3be9fc7204fff7b9476405af3ef62ff5052",
+ "tool": "ledger_sidecar.py v1.0",
+ "written_utc": "2026-12-27T17:24:37Z"
+}
