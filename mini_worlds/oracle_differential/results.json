@@ -1,0 +1,390 @@
+{
+ "anchor_table": [
+  {
+   "form": "Solver(board).len_after(move, cap)",
+   "ok": false,
+   "results": [
+    {
+     "anchor": "example1 Qd8",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example1 Qe7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example1 Re4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example1 Rf4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example2 Rd7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example2 Rd8+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example3 Qg2",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example3 Rxg7+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    }
+   ]
+  },
+  {
+   "form": "Solver(board).len_after(move, maxn=cap)",
+   "ok": false,
+   "results": [
+    {
+     "anchor": "example1 Qd8",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example1 Qe7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example1 Re4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example1 Rf4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example2 Rd7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example2 Rd8+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example3 Qg2",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    },
+    {
+     "anchor": "example3 Rxg7+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'mv'"
+    }
+   ]
+  },
+  {
+   "form": "Solver(board).len_after(mv=move, maxn=cap)",
+   "ok": false,
+   "results": [
+    {
+     "anchor": "example1 Qd8",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example1 Qe7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example1 Re4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example1 Rf4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example2 Rd7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example2 Rd8+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example3 Qg2",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    },
+    {
+     "anchor": "example3 Rxg7+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'b'"
+    }
+   ]
+  },
+  {
+   "form": "Solver().len_after(board, move, cap)",
+   "ok": true,
+   "results": [
+    {
+     "anchor": "example1 Qd8",
+     "expected": 2,
+     "got": 2
+    },
+    {
+     "anchor": "example1 Qe7",
+     "expected": 2,
+     "got": 2
+    },
+    {
+     "anchor": "example1 Re4+",
+     "expected": 3,
+     "got": 3
+    },
+    {
+     "anchor": "example1 Rf4+",
+     "expected": 3,
+     "got": 3
+    },
+    {
+     "anchor": "example2 Rd7",
+     "expected": 2,
+     "got": 2
+    },
+    {
+     "anchor": "example2 Rd8+",
+     "expected": 3,
+     "got": 3
+    },
+    {
+     "anchor": "example3 Qg2",
+     "expected": 2,
+     "got": 2
+    },
+    {
+     "anchor": "example3 Rxg7+",
+     "expected": 3,
+     "got": 3
+    }
+   ]
+  },
+  {
+   "form": "Solver(board).len_after(move)",
+   "ok": false,
+   "results": [
+    {
+     "anchor": "example1 Qd8",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example1 Qe7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example1 Re4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example1 Rf4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example2 Rd7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example2 Rd8+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example3 Qg2",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    },
+    {
+     "anchor": "example3 Rxg7+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 2 required positional arguments: 'mv' and 'maxn'"
+    }
+   ]
+  },
+  {
+   "form": "Solver().len_after(board, move)",
+   "ok": false,
+   "results": [
+    {
+     "anchor": "example1 Qd8",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example1 Qe7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example1 Re4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example1 Rf4+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example2 Rd7",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example2 Rd8+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example3 Qg2",
+     "expected": 2,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    },
+    {
+     "anchor": "example3 Rxg7+",
+     "expected": 3,
+     "got": "raised TypeError: Solver.len_after() missing 1 required positional argument: 'maxn'"
+    }
+   ]
+  }
+ ],
+ "cap": 3,
+ "elapsed_s": 122.9,
+ "error_detail": [],
+ "errors": 0,
+ "fens": [
+  "1N5R/8/8/k7/8/8/K6n/8 w - - 0 1",
+  "8/BP5K/4Q3/6k1/4P3/8/8/B7 w - - 0 1",
+  "6kn/8/6P1/1P6/3K4/8/6n1/1B6 w - - 0 1",
+  "8/5K2/8/5p2/8/7q/4k3/8 w - - 0 1",
+  "7N/2p5/8/4k1K1/8/8/8/4N3 w - - 0 1",
+  "8/8/2b4K/P7/4r3/8/8/5kN1 w - - 0 1",
+  "2K4k/8/2N5/3P2N1/8/1P6/8/8 w - - 0 1",
+  "4N3/3P2Bk/8/3Q4/8/7K/8/5B2 w - - 0 1",
+  "1n5R/8/6Q1/q7/8/k7/5K2/8 w - - 0 1",
+  "8/8/8/7B/3k4/K7/1n6/6q1 w - - 0 1",
+  "2N5/8/8/8/3P4/5B2/8/1K2k3 w - - 0 1",
+  "7b/1p5K/8/8/k7/8/5q2/8 w - - 0 1",
+  "8/2q5/8/5R2/K1R5/8/2n4k/8 w - - 0 1",
+  "8/8/5k2/K7/6p1/4Q3/5p2/6q1 w - - 0 1",
+  "2n1r1B1/2K5/8/8/1p6/4k3/8/4q3 w - - 0 1",
+  "8/8/6N1/7K/1k5B/8/2p5/8 w - - 0 1",
+  "8/3P4/8/8/4k2K/8/1Q6/2B5 w - - 0 1",
+  "2B5/5R2/5p2/R6K/8/8/8/6k1 w - - 0 1",
+  "8/7k/8/6K1/7n/4B3/8/6n1 w - - 0 1",
+  "n1k5/P7/1p6/b7/8/8/8/4B1K1 w - - 0 1",
+  "3K4/N7/8/8/8/6P1/2k4r/8 w - - 0 1",
+  "8/5b2/k7/6r1/8/p7/5p1R/3K4 w - - 0 1",
+  "6k1/5p2/5K2/8/2Q5/8/7r/8 w - - 0 1",
+  "8/8/8/5k2/8/1p6/1p6/1K6 w - - 0 1",
+  "8/k7/5K2/1p6/4q3/4b3/8/n6b w - - 0 1",
+  "8/8/3P2K1/1k3p2/N2P4/8/8/n7 w - - 0 1",
+  "3N4/1Rp5/k7/8/1b6/1p1K4/8/8 w - - 0 1",
+  "3K2B1/8/8/1k6/8/5p2/8/5q2 w - - 0 1",
+  "K7/8/8/8/8/4nP2/8/2k5 w - - 0 1",
+  "8/8/7r/2K4p/1P6/6k1/6b1/8 w - - 0 1",
+  "1R4r1/6k1/2p5/8/7K/8/8/1b6 w - - 0 1",
+  "K1n5/8/8/1R6/8/2k1b3/8/8 w - - 0 1",
+  "5b2/8/3Q1Q2/8/6K1/3Q4/5r2/7k w - - 0 1",
+  "8/3n4/8/8/4kN2/8/4K3/8 w - - 0 1",
+  "8/8/8/8/3K4/8/2k5/rn3n2 w - - 0 1",
+  "8/1p6/8/8/8/2BK4/8/1N1k4 w - - 0 1",
+  "3K4/8/8/6k1/8/8/8/1N2N3 w - - 0 1",
+  "1b6/1B6/8/3K4/k7/8/8/8 w - - 0 1",
+  "8/6P1/4pp2/8/8/6k1/8/7K w - - 0 1",
+  "8/8/8/Q1K5/8/6Q1/1k6/8 w - - 0 1",
+  "2Q4q/4P3/n7/N7/8/8/8/3k1K2 w - - 0 1",
+  "1K6/8/7B/1B6/8/BN6/8/1k3n2 w - - 0 1",
+  "8/8/8/4n3/2k5/6q1/p3K3/4b3 w - - 0 1",
+  "8/2k5/4p2n/K3n3/8/8/7b/8 w - - 0 1",
+  "6r1/8/7k/4r3/4n3/8/8/2K5 w - - 0 1",
+  "5K2/4p3/8/q7/1q6/8/1k6/8 w - - 0 1",
+  "3N4/4K3/r7/5Pk1/4B3/3P4/8/8 w - - 0 1",
+  "6n1/2k5/q6B/2K5/8/7n/8/8 w - - 0 1",
+  "8/4n1p1/8/8/8/p1K4p/3r4/1k6 w - - 0 1",
+  "6n1/1P6/8/8/6N1/N7/1Q6/3K2k1 w - - 0 1",
+  "3Nk2b/8/1p5r/8/8/8/8/6K1 w - - 0 1",
+  "8/1p6/8/8/3K4/8/3k3b/8 w - - 0 1",
+  "6K1/q7/2r3B1/8/8/6B1/8/n5k1 w - - 0 1",
+  "8/8/p7/3b4/2n5/P1K5/k3P3/8 w - - 0 1",
+  "6K1/8/8/6p1/6Pr/7R/5k2/8 w - - 0 1",
+  "8/8/nK6/8/3p4/1k6/8/8 w - - 0 1",
+  "8/8/8/7Q/1n2k3/8/6K1/8 w - - 0 1",
+  "n7/8/8/B2K4/8/4N3/8/k6n w - - 0 1",
+  "1R4r1/2K5/R7/3B4/8/3k4/6P1/8 w - - 0 1",
+  "4k3/8/8/1NK5/6q1/p7/P7/8 w - - 0 1",
+  "1Kb5/8/3k4/8/8/8/PP6/4n3 w - - 0 1",
+  "N7/k2b4/8/8/8/3K4/7P/8 w - - 0 1",
+  "2n5/k7/8/8/8/K7/4q3/8 w - - 0 1",
+  "2B5/1b6/5p2/8/8/4K3/8/2n4k w - - 0 1",
+  "1k4K1/r7/5P2/5Q2/8/5q2/8/7N w - - 0 1",
+  "7k/2b5/2KP4/8/5n2/8/7p/8 w - - 0 1",
+  "5n2/1k6/6B1/7b/8/6Kp/8/5b2 w - - 0 1",
+  "8/3P4/8/8/8/3K4/8/3n3k w - - 0 1",
+  "8/r7/8/4r3/6k1/1B6/1K6/8 w - - 0 1",
+  "6k1/8/4K3/5rP1/8/8/3q4/8 w - - 0 1",
+  "2N3N1/8/8/k7/1NK5/8/8/7n w - - 0 1",
+  "5B2/k7/8/8/1K3P2/8/8/8 w - - 0 1",
+  "2K3n1/2Q5/8/8/3R4/8/8/5k2 w - - 0 1",
+  "K4nB1/8/8/B5R1/8/8/3pk3/8 w - - 0 1",
+  "1n6/5kp1/8/7b/8/8/1q1Q4/5K2 w - - 0 1",
+  "7k/2r5/5R2/4K2N/8/8/8/4nr2 w - - 0 1",
+  "5k2/8/8/3K2p1/8/8/8/6R1 w - - 0 1",
+  "8/7k/8/1B3K2/4P3/8/q7/2N5 w - - 0 1",
+  "3N4/8/3k4/5q1p/K2p4/3B4/8/8 w - - 0 1",
+  "7n/p2b4/8/4k1K1/1Q6/8/8/8 w - - 0 1",
+  "8/8/4Q3/k7/4BKB1/8/5n2/8 w - - 0 1",
+  "8/8/8/8/B7/3kBP2/8/R5K1 w - - 0 1",
+  "8/p1P5/8/8/2p1K2k/8/8/8 w - - 0 1",
+  "6N1/7K/p2k4/8/8/8/8/8 w - - 0 1",
+  "8/p4pK1/8/8/8/3Q4/8/k4n2 w - - 0 1"
+ ],
+ "mismatch_detail": [],
+ "mismatches": 0,
+ "moves_mating_within_cap": 139,
+ "moves_requested": 1500,
+ "moves_tested": 1500,
+ "oracle_path": "C:\\Users\\44777\\einstellung-chess\\oracle.py",
+ "oracle_sha256": "c89dbbaf58e401b02e4c4c3c527800cbcd80af0351b89f58aee745030c00ec36",
+ "platform": "Windows-11-10.0.26100-SP0",
+ "positions_accepted": 85,
+ "positions_rejected": 0,
+ "positions_requested": 1200,
+ "python": "3.14.5",
+ "python_chess": "1.11.2",
+ "scope_note": "first moves only; cap 3; no castling rights; engine path not exercised",
+ "script_sha256": "c4f8916f0392e6154a7aa52aec6598eeda60bdea64ca74632cbb2fefac7e8aea",
+ "seed": 1,
+ "solver_api_form": "Solver().len_after(board, move, cap)",
+ "tool": "oracle_differential.py",
+ "utc": "2026-12-29T13:27:54Z"
+}
