@@ -1,0 +1,871 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{placeins}
+\usepackage{chessboard}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\duelboard}[1]{%
+  \chessboard[setfen={#1}, showmover=false]}
+
+\newcommand{\fenline}[1]{%
+  \par\vspace{0.3em}{\footnotesize\texttt{#1}}}
+
+\newcommand{\miniboard}[1]{%
+  \chessboard[maxfield=d4, setfen={#1}, showmover=false, boardfontsize=28pt, label=true]}
+
+\title{Einstellung duels: inefficient chess mates that survive\\ because the obvious move works too well}
+\author{Ian Kubath}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A \emph{strict duel} is a chess position in which the quickest mate is quiet,
+while a checking move also mates, one move slower. Throughout, ``quiet'' is
+taken to be hard to see and a check to be obvious; that identification is an
+assumption about human play, not a feature of the position.
+We define the predicate exactly, measure how often such positions occur in
+real games (333 in 795{,}149 eligible positions: 41.9 per 100{,}000, about
+one position in 2{,}400; 0.0278 duel positions per game, and at least one
+duel in 254 of 12{,}000 games, 2.1\%, about one game in 47), and then study
+them in a controlled setting: pawnless positions on small boards, enumerated
+exhaustively and placed on larger empty boards. Three findings emerge.
+(1)~In pawnless mini-worlds the board walls are load-bearing. For the 6{,}008
+two-piece duels of the $4\times4$ census, transplantation to an $8\times8$
+board succeeds in a corner about 30\% of the time, on an edge about 9\%, and
+in the interior about 1\%. (2)~The gradient replicates on two confirmatory
+seeds, all six pre-registered predictions holding on each; a third seed was
+exploratory, with its predictions set from it. (3)~Replacing the
+checking-mate clause with a stalemate clause (a \emph{stalemate-variant
+duel}) produces a distinct population. We read its survival pattern as
+needing only one wall rather than two (an interpretation, not a tested
+claim): it survives at edges at 2.3 times ($4\times4$, $k=1$) and 3.2 times
+($5\times5$, $k=1$) the strict-duel rate, is never found in the interior, and
+survives at corners at 21.4\% against 21.6\% in the $4\times4$ one-piece pool
+and 31.4\% against 24.1\% in the $5\times5$. A piece-deletion analysis shows
+the structure is not merely inherited from
+smaller duels: 17.9\% of two-piece duels collapse to a
+one-piece duel when a piece is removed, rising to 45.7\% at three pieces
+(per individual deletion, 9.1\% and 18.1\%). Deleting a queen or rook almost
+always destroys the duel; deleting a bishop or knight sometimes preserves it.
+
+We make no claim that players fall for these positions. The positions are
+stimulus candidates with a certified logical structure.
+\end{abstract}
+
+\section{Introduction}
+
+Chess is full of positions where the right move is not the obvious one. The
+Einstellung effect, in the classical sense described by Luchins
+\cite{luchins1942}, is the tendency for a familiar solution pattern to crowd
+out a better one: the solver applies a known method even when a shorter path
+exists.
+
+The project asks a narrow, formal question. Can we define, precisely and
+computably, a class of positions in which
+\begin{enumerate}
+\item a fast mate exists, and
+\item a slower mate is available via a checking move,
+\end{enumerate}
+and then measure how common those positions are, what makes them work, and
+whether they survive transplantation onto a full board?
+
+Call such a position a \textbf{strict duel}. Section~\ref{sec:definition}
+gives the definition. The rest of the paper reports the measurements: the
+base rate in real games, the exhaustive small-board censuses and the
+transplantation experiment, the stalemate variant, and the piece-deletion
+analysis that tests how much of a duel is load-bearing.
+
+\subsection*{The Einstellung effect: the surrounding literature}
+
+The water-jar experiments of Luchins \cite{luchins1942} remain the canonical
+demonstration: participants who had learned a three-jar procedure went on
+applying it on problems where a shorter two-jar method existed. Luchins and
+Luchins \cite{luchins1959} surveyed the subsequent work, and McKelvie
+\cite{mckelvie1990} and Lippman \cite{lippman1996} returned to the paradigm
+decades later. Replications in problem-solving settings include Atwood and
+Polson \cite{atwood1976}, Lovett and Anderson \cite{lovett1996}, Chen and Mo
+\cite{chen2004} and Delaney, Ericsson and Knowles \cite{delaney2004}.
+
+In chess the phenomenon was demonstrated by Saariluoma
+\cite{saariluoma1990}: players who had a familiar smothered-mate pattern
+available frequently missed a shorter mating line. Bilalić, McLeod and Gobet
+\cite{bilalic2008a} quantified the effect in strong players, showing that the
+presence of a familiar but non-optimal solution reduced the problem-solving
+performance of ordinary experts to about that of players three standard
+deviations weaker, while the strongest players were largely resistant; a
+companion paper \cite{bilalic2008b} used eye-movement recording to show that
+players looked for a better move while their gaze stayed on the squares of
+the familiar one.
+
+Related findings exist outside chess: negative transfer in sequential skill
+learning \cite{woltz2000}, expertise effects on the water-level task
+\cite{hecht1995}, domain knowledge producing mental set in creative problem
+solving \cite{wiley1998}, and the general argument that expertise carries
+costs as well as benefits \cite{frensch1989}. Singley and Anderson
+\cite{singley1989} studied transfer between text editors; Reason \cite{reason1990} linked stuck routines to
+accidents; Lewandowsky and Kirsner \cite{lewandowsky2000} found
+context-dependent knowledge partitioning in bushfire fighters.
+
+These references describe the phenomenon that the strict-duel class is meant
+to model. Nothing in this paper tests that model: it is a machine-checked
+study of a formal position class.
+
+The epistemology of this project is unusual and is worth stating up front.
+Every claim carries a \textbf{tier}: A (project machine, oracle and two
+independent engines), B (project machine, project oracle plus a pure-Python
+solver), C (sandbox only, hypothesis), D (relayed, receipts unseen). Only A
+and B count as findings. Predictions are written down before the data they
+concern exist --- committed to the public repository before the run for most
+runs, and to the project ledger before the run for the rest; Section~11 says
+which. Analyses written after the data are labelled post-hoc and are never
+called pre-registered; evidence folders are never overwritten. Several
+predictions below were refuted, and are reported as refuted.
+
+\section{The strict-duel definition}
+\label{sec:definition}
+
+The board is assumed legal, White to move, neither king in check. A first move
+is \textbf{loud} if it gives check or captures; otherwise \textbf{quiet}.
+
+A position is a \textbf{strict duel} if and only if:
+\begin{enumerate}
+\item there is no mate in 1;
+\item no loud first move forces mate in at most 2;
+\item at least one quiet first move forces mate in exactly 2;
+\item at least one checking first move forces mate in exactly 3.
+\end{enumerate}
+Stalemate is not a win.
+
+The structure is deliberate. Clause 2 removes the \emph{trivially} fast
+solutions (a check or capture that mates immediately). Clause 3 requires a
+faster mate that is quiet. Clause 4 guarantees that the familiar checking
+route still works, one move slower. A duel is therefore not a puzzle with a
+trap that fails; it is a position in which the obvious move succeeds, but
+slowly.
+
+\paragraph{Two assumptions, stated.}
+The predicate identifies loud with obvious and quiet with hard to see. Those
+are assumptions about human play, not features of the position: the definition
+says nothing about what a player would notice. A participant study would be
+designed to test them. Everything in this paper is a statement about the
+certified structure only.
+
+\paragraph{Definition of ``S-duel'' (stalemate variant).}
+Retained clauses 1--3, clause 4 replaced by \emph{no} checking first move
+forcing mate in 3, and clause 5 added: at least one checking first move forces
+\textbf{stalemate} in exactly 3. ``Forces $X$ in exactly $k$'' is minimal $k$
+such that, against every legal Black defence, White reaches $X$ within $k$
+White moves. A primitive ``mixed'' variant $S'$ replaces clause 5 with ``at
+least one checking first move after which every defence ends within three
+White moves in mate or stalemate, with at least one defence ending in
+stalemate''.
+
+Strict duels and S-duels are disjoint by construction: strict clause 4
+requires a checking mate in 3, S-duel clause 4 forbids it.
+
+\section{Base rate in real games}
+
+\paragraph{Material.}
+Lichess standard rated games, January to June 2025, the first 2{,}000 games
+of each month's file, both players rated 1500 or higher. Twelve thousand
+games; 795{,}149 eligible positions (positions in which the mover is in check
+are excluded). Verified by two implementations: the project oracle and an
+independent pawn-capable pure-Python solver.
+
+\paragraph{Result.}
+333 strict duels, \textbf{41.9 per 100{,}000 eligible positions} (about 1 in
+2{,}400); 0.0278 duel positions per game; 254 of 12{,}000 games (2.1\%, about
+1 in 47) contain at least one.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Month & Duels & Eligible positions & Rate per 100{,}000 \\
+\midrule
+January  & 57 & 131{,}825 & 43.2 \\
+February & 58 & 133{,}445 & 43.5 \\
+March    & 62 & 133{,}478 & 46.4 \\
+April    & 48 & 134{,}135 & 35.8 \\
+May      & 48 & 130{,}677 & 36.7 \\
+June     & 60 & 131{,}589 & 45.6 \\
+\bottomrule
+\end{tabular}
+\caption{Strict duels by month, Lichess standard rated games January--June
+2025, first 2{,}000 games per month, both players rated 1500 or higher.}
+\label{tab:baserate}
+\end{table}
+
+Approximate 95\% intervals for the pooled rate: 37.6--46.6 (Wilson, treating
+positions as independent) and about 37--47 (t-based spread of the six monthly
+rates, 5 df). The monthly counts vary \emph{less} than a Poisson count with
+mean 55.5 would (variance 36.7 against 55.5), so these runs show no sign of
+month-to-month heterogeneity. That comparison is a rough heuristic rather than
+a test: the design fixes 2{,}000 games per month, not a fixed number of
+positions or of independent opportunities, and positions within a game are
+correlated, so six monthly counts can show a sample variance below the mean by
+chance alone. It should be read as an absence of evidence for heterogeneity,
+not as evidence of homogeneity. Positions within a game are correlated, so the
+position-level interval is too narrow; the per-game figure is the one to use.
+
+\paragraph{Where they occur.}
+The pilot month (January: 57 of 131{,}825, 43.2 per 100{,}000; 43 of 2{,}000
+games, 0.0285 per game, bootstrap 95\% 0.0200--0.0385) gives the piece-count
+profile: 0 of 67{,}416 positions with 25--32 pieces; 2 of 37{,}189 with
+17--24; 12 of 17{,}517 with 11--16; 30 of 6{,}719 with 7--10 (about 447 per
+100{,}000); 13 of 2{,}984 with six or fewer. Fifty-four of the 57 lie at ply
+61 or later; none before ply 41. Duels are an endgame phenomenon.
+
+\paragraph{Verification.}
+331 of the 333 duels are strict duels under the independent solver as well as
+the oracle (12{,}740 root moves compared, 0 disagreements). The two
+exceptions, D16 and D19, carry castling rights; the independent solver has no
+castling and refuses them. The oracle and one engine (Stockfish 19) agree they
+are duels --- both probe outputs record the engine as Stockfish 19 and all
+four clauses pass --- which is tier B, not tier A (tier A needs two engines).
+
+\paragraph{Limits.}
+First 2{,}000 games of each month only; one site; players rated 1500 or
+higher; a duel on the board is not a duel found or played.
+
+\section{Pawnless mini-worlds: the census and the wall effect}
+\label{sec:miniworlds}
+
+To study structure rather than incidence, we enumerated small pawnless boards
+exhaustively. The material is White's king, Black's king, and one extra piece
+drawn from queen, rook, bishop and knight of either colour; the pieces occupy
+distinct squares, the kings are not adjacent, neither king is in check, and
+there are no pawns and no castling rights.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{llrr}
+\toprule
+Board & Extra pieces & Legal positions & Strict duels \\
+\midrule
+$4\times4$ & 1 & 11{,}184 & 116 \\
+$5\times5$ & 1 & 58{,}656 & 232 \\
+$4\times4$ & 2 & 386{,}176 & 6{,}008 \\
+$4\times4$ & 3 & 37{,}998 (sampled, seed 2) & 363$^{a}$ \\
+\bottomrule
+\end{tabular}
+\caption{Exhaustive small-board censuses of strict duels. $^{a}$The sampled
+$k=3$ list held 366 lines; three exact duplicates were identified by the
+script's own check and dropped under a dated addendum before any result
+existed, leaving 363 distinct duels. The transplantation run in
+Table~\ref{tab:transplant} used the 366-line list as sampled
+($366\times25=9{,}150$ placements), and its $k=3$ rates therefore count three
+repeats twice. The $k=3$ numbers there are reported as run and flagged
+accordingly.}
+\label{tab:census}
+\end{table}
+
+About half of the 11{,}184 one-extra-piece positions have a \emph{black} extra
+piece; none is a duel, because White then has only a king and cannot give
+check at all. All 116 duels therefore carry a white piece, and the density
+below is over a pool about half of which is structurally ineligible.
+
+Duels are 1.0\% of legal positions at $4\times4$ with one extra piece, 1.6\% at
+two, and about 1\% at three; the $5\times5$ one-piece board is the sparsest at
+0.4\%. On $8\times8$ the census thins out rapidly as material is added, from 1
+in 119 at four pieces to 1 in 3{,}064 at twelve (sampled; a tier C figure from
+Claude's sandbox, reported as a pointer, not a finding).
+
+\paragraph{Transplantation.}
+Each small-board duel is placed rigidly at every offset on an empty $8\times8$
+board and re-judged under the same predicate. An offset is \emph{corner} if
+the block touches two walls, \emph{edge} if one, \emph{interior} if none.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Pool & Placements & Survivors & Corner & Edge & Interior \\
+\midrule
+$4\times4$, $k=1$ & 2{,}900 & 140 & 21.6\% & 2.9\% & 0\% \\
+$5\times5$, $k=1$ & 3{,}712 & 280 & 24.1\% & 3.0\% & 0\% \\
+$4\times4$, $k=2$ (exact) & 150{,}200 & 14{,}616 & 30.9\% & 9.3\% & 0.9\% \\
+$4\times4$, $k=3$ (sampled) & 9{,}150 & 1{,}150 & 32.9\% & 12.2\% & 4.0\% \\
+\bottomrule
+\end{tabular}
+\caption{Survival of small-board duels placed at every offset on an empty
+$8\times8$ board, by offset class. The $k=3$ row used the 366-line list; see
+Table~\ref{tab:census}. Offset counts are 4 corner, 12 edge and 9 interior for
+a $4\times4$ block, and 4 corner, 8 edge and 4 interior for a $5\times5$ block.}
+\label{tab:transplant}
+\end{table}
+
+In pawnless mini-worlds the walls are load-bearing. The gradient is steepest in
+the exact two-piece census, where a duel survives in a corner about
+thirty-four times more often than in the interior (30.9\% against 0.9\%); at
+three extra pieces the corner-to-interior ratio is about eight (32.9\% against
+4.0\%), and at one extra piece interior survival is zero. Survival in the
+corner rises with material (21.6\% $\to$ 30.9\% $\to$ 32.9\%), and so does
+survival in the interior (0 $\to$ 0.9\% $\to$ 4.0\%), so the corner advantage
+narrows rather than widens as pieces are added.
+
+\paragraph{Does this hold in real positions? Not shown.}
+On the real, pawn-bearing corpus (41 strict-certified positions) the
+corner-window test found no detectable wall gradient. The ledger lists 15
+pawnless cores in the 41-position run; only 2 of the 11 pawn-bearing cores
+survive any translation. The effective $n$ of the test is about three, from the
+earlier 28-position run (196 of 408 placements untestable). The honest
+statement is that the mini-world result is a result about pawnless positions,
+that the test in the real corpus is underpowered, and that the question is not
+shown either way.
+
+\FloatBarrier
+
+\section{Board size: the wall is a boundary, not a margin}
+
+If walls are what make duels survive, then moving the wall should change the
+answer. We placed the same duels on empty boards from $6\times6$ to
+$12\times12$.
+
+\paragraph{One extra piece.}
+With $4\times4$, $k=1$ the corner count is a constant 100 survivors in total
+across the four corner offsets (25 at each, 21.6\%) from $7\times7$ upward;
+the edge count follows $4\times(\text{number of edge offsets})-8$, and interior
+offsets keep nothing. The $5\times5$, $k=1$ pool behaves the same way: a constant
+56 at each corner offset from $7\times7$ up (24.1\%), edge $8\times(\text{number
+of edge offsets})-8$, and zero interior even on $12\times12$, where the most
+interior offset sits three squares from the nearest wall. A margin of three
+empty squares does not rescue an interior placement.
+
+\paragraph{Two extra pieces, sampled.}
+Three samples of the $4\times4$, $k=2$ pool (200{,}000 raw positions each) show
+the gradient. Seeds 4 and 5 are the confirmatory samples, with all six
+pre-registered predictions held on each; seed 3 is where the gradient was first
+seen and the predictions were set from it, so it is not an independent test.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Seed & Role & Duels & Corner survivors & $8\times8$ corner & $8\times8$ edge \\
+ & & & ($9\times9$ to $12\times12$) & & \\
+\midrule
+3 & exploratory  & 847 & 1{,}048 & 31.0\% & 9.6\% \\
+4 & confirmatory & 870 & 1{,}058 & 30.4\% & 8.6\% \\
+5 & confirmatory & 873 & 1{,}090 & 31.3\% & 10.1\% \\
+\bottomrule
+\end{tabular}
+\caption{Board-size runs on three independent samples of the $4\times4$, $k=2$
+pool (200{,}000 raw positions each). Seed 3 is exploratory: the predictions
+were set from it. Seeds 4 and 5 are confirmatory. $8\times8$ interior survival:
+1.1\%, 0.8\% and 1.4\%.}
+\label{tab:seeds}
+\end{table}
+
+The six pre-registered predictions held on both confirmatory seeds ($8\times8$
+corner in 29--33\%, $8\times8$ interior in 0.6--1.6\%, corner counts identical
+on $9\times9$, $10\times10$ and $12\times12$, $7\times7$ and $8\times8$ within
+10 of $9\times9$, $8\times8$ edge in 8.5--10.5\%, and the gate re-validating the
+pure-Python solver against the project oracle on $8\times8$).
+
+\paragraph{The small excess on $7\times7$ and $8\times8$ is explained at trial
+level.}
+Each seed shows a handful of corner trials whose verdict changes with board
+size --- 6 of 3{,}388 (seed 3), 1 of 3{,}480 (seed 4), 3 of 3{,}492 (seed 5) ---
+in two directions. Some duels survive only while the board is \emph{too small}
+for a long slider mate: on $9\times9$ and up a rook or queen reaches a square it
+could not reach before and a loud mate in 2 appears. Others are duels only from
+$8\times8$ up. The count on $9\times9$ and larger is stable; the small-board
+numbers are not. The best-supported reading is that long slider moves requiring
+four or five empty squares are responsible --- an interpretation, not a test;
+the project oracle agrees with the pure-Python solver on every affected
+position.
+
+\FloatBarrier
+
+\section{Worked examples}
+\label{sec:worked}
+
+Each diagram shows a chess position with White to move that satisfies the
+strict-duel definition of Section~\ref{sec:definition}: neither king is in
+check; White has no mate in one; no capturing or checking first move forces
+mate in two; at least one quiet first move forces mate in exactly two; and at
+least one checking first move forces mate in exactly three. The keys were
+checked with python-chess (tier C) and match the \texttt{quiet\_keys} and
+\texttt{check\_keys} columns of the run's \texttt{duels.csv}. The positions
+are examples of the definition; nothing in this section is a claim about what
+any player saw or chose.
+
+\begin{table}[ht!]
+\centering
+\small
+\begin{tabular}{@{}c p{0.26\textwidth} p{0.24\textwidth} p{0.30\textwidth}@{}}
+\toprule
+Example & Quiet mate in 2 & Checking mate in 3 & Source \\
+\midrule
+1 & Qd8, Qe7 & Rf4+, Re4+ & lichess.org/EVJcSLAU, ply 83 \\
+2 & Rd7      & Rd8+       & lichess.org/ppoJjSoc, ply 52 \\
+3 & Qg2      & Rxg7+      & lichess.org/b0rTtSAP, ply 43 \\
+\bottomrule
+\end{tabular}
+\caption{Keys of the three worked examples. In Example~3 the checking key is a
+capture-check, so it is ``loud'' by the definition; it is listed because the
+definition only requires the mate-in-3 key to be checking.}
+\label{tab:keys}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\duelboard{5Q2/5p2/p4R2/3P2pp/1PP4k/P6P/4R2K/8 w - - 0 1}
+\fenline{5Q2/5p2/p4R2/3P2pp/1PP4k/P6P/4R2K/8 w - - 0 1}\\[1.2em]
+\duelboard{7k/p4Qp1/1p5p/2p1p3/8/2P1b3/PP4PP/3R3K w - - 0 1}
+\fenline{7k/p4Qp1/1p5p/2p1p3/8/2P1b3/PP4PP/3R3K w - - 0 1}\\[1.2em]
+\duelboard{r2q1rk1/5pb1/p4p2/1p5p/2p2B1P/3P4/PPP1Q3/2K3RR w - - 0 1}
+\fenline{r2q1rk1/5pb1/p4p2/1p5p/2p2B1P/3P4/PPP1Q3/2K3RR w - - 0 1}
+\caption{Examples 1--3 (top to bottom), White to move, with the FEN of each
+position printed below the board. Keys in Table~\ref{tab:keys}. The FENs for
+Examples~1 and~3 are the reflected white-to-move forms (see the Provenance
+paragraph). Any of the three can be pasted into the Lichess analysis board
+(\url{https://lichess.org/analysis}) to play the position out.}
+\label{fig:examples}
+\end{figure}
+
+\paragraph{Examples 1--3.}
+Example~1 has two quiet keys (Qd8, Qe7) and two checking keys (Rf4+, Re4+).
+Examples~2 and~3 each have a single key of each kind (Rd7 / Rd8+ and Qg2 /
+Rxg7+).
+
+\paragraph{Provenance.}
+The three positions are duels of the January 2025 base-rate run
+(\path{mini_worlds/base_rate_pilot_2025-01_2000g/duels.csv}), at plies 83, 52
+and 43 (lines 2--4 of the file). Examples~1 and~3 carried the black-to-move
+position in the game and were reflected before judging (\texttt{mirrored}
+column); the FENs shown are the \texttt{fen\_white\_to\_move} forms. Example~2
+was judged as played, White to move. Ply is the number of half-moves played
+before the position, so the odd plies are the black-to-move positions.
+
+\FloatBarrier
+
+\section{Mini-duel examples}
+\label{sec:miniduels}
+
+On the small pawnless boards every legal position was enumerated, so the duels
+below are taken from a complete census rather than from games. The notation is
+that of \path{small_duels.txt}: White's king and queen and the black king,
+written in lower case for Black. The boards are $4\times4$, files a--d and ranks
+1--4, White to move.
+
+The one-extra-piece census on $4\times4$ has 116 strict duels among 11{,}184
+legal positions, and the $5\times5$ one 232 among 58{,}656. The records are
+listed in \path{mini_worlds/embed_4x4_k1/small_duels.txt} and
+\path{mini_worlds/embed_5x5_k1/small_duels.txt}; the full key sets for every
+record are in the mini-duel export bundle (\path{mini_duels_bundle.json},
+6{,}356 records).
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Record & Position & FEN (4 files) & Quiet key & Checking key \\
+\midrule
+m4k1-0001 & Kb1 Qa3 kd2 & \texttt{4/Q3/3k/1K2 w} & Kb2 & Qc1+ \\
+m4k1-0002 & Kb1 Qd4 ka3 & \texttt{3Q/k3/4/1K2 w} & Kc2 & Qd3+ \\
+m4k1-0003 & Kb1 Qc1 kd3 & \texttt{4/3k/4/1KQ1 w} & Kb2 & Qa3+ \\
+\bottomrule
+\end{tabular}
+\caption{Records 1--3 of the $4\times4$, one-extra-piece strict-duel census
+(\path{mini_worlds/embed_4x4_k1/small_duels.txt}) with their keys from the
+export bundle \path{mini_worlds/mini_duels_export/mini_duels_bundle.json}. Each
+has one quiet mate-in-2 key and one checking mate-in-3 key. Legal first moves:
+12, 12 and 10 respectively. An independent $4\times4$ solver (tier C)
+reproduces the keys, the legal-move counts and the strict-duel verdicts for all
+three.}
+\label{tab:miniduels}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\miniboard{4/Q3/3k/1K2 w - - 0 1}\par\vspace{1.5em}
+\miniboard{3Q/k3/4/1K2 w - - 0 1}\par\vspace{1.5em}
+\miniboard{4/3k/4/1KQ1 w - - 0 1}
+\caption{Records 1--3 (top to bottom): Kb1 Qa3 kd2, Kb1 Qd4 ka3 and Kb1 Qc1 kd3,
+White to move, rank 4 at the top. Keys in Table~\ref{tab:miniduels}. These 116
+positions are the one-piece census against which deletions from the two-piece
+duels are tested (Section~\ref{sec:deletion}).}
+\label{fig:miniduels}
+\end{figure}
+
+\FloatBarrier
+
+\section{Stalemate-variant duels}
+\label{sec:stalemate}
+
+Replacing strict clause 4 with its negation and adding a stalemate condition
+yields a different animal.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Pool & Strict duels & S-duels & \mbox{$S'$-duels} \\
+\midrule
+$4\times4$, $k=1$ & 116 & 168 & 168 \\
+$5\times5$, $k=1$ & 232 & 452 & 524 \\
+$4\times4$, $k=2$ & 6{,}008 & 3{,}224 & 4{,}328 \\
+\bottomrule
+\end{tabular}
+\caption{Strict duels, stalemate-variant duels (S-duels) and the mixed variant
+$S'$ in the three small pools.}
+\label{tab:sduels}
+\end{table}
+
+S-duels exist in quantity, and they are disjoint from strict duels by
+construction (Section~\ref{sec:definition}): the 168, 452 and 3{,}224 are not
+drawn from the 116, 232 and 6{,}008. Post-hoc, 80, 112 and 4{,}104 strict
+duels (68\% of the 6{,}008) also possess a checking root that forces stalemate.
+
+\paragraph{The corner prediction was wrong.}
+The pre-registered guess was that S-duels favour the corner \emph{more} than
+strict duels do. (In the S4 prediction, ``corner'' refers to the square
+occupied by the Black king; in the embedding tables it refers to the block's
+offset on the board.) In fact the corner share of S-duels is lower in every
+pool: 23.8\% against 37.9\% ($4\times4$, $k=1$), 31.9\% against 37.9\%
+($5\times5$, $k=1$), 21.8\% against 30.9\% ($4\times4$, $k=2$). Refuted.
+
+\paragraph{But they survive on a full board, and they need only one wall.}
+Only the two one-piece pools were embedded: the $4\times4$, $k=1$ S-duels and
+the $5\times5$, $k=1$ S-duels. On an empty $8\times8$ board (11{,}432 trials:
+$168\times25$ and $452\times16$), judged by the same S-duel definition:
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Pool & Trials & Survivors & Corner & Edge & Interior \\
+\midrule
+$4\times4$, $k=1$ & 4{,}200 & 280 & 144/672 = 21.4\% & 136/2{,}016 = 6.7\% & 0/1{,}512 = 0\% \\
+$5\times5$, $k=1$ & 7{,}232 & 920 & 568/1{,}808 = 31.4\% & 352/3{,}616 = 9.7\% & 0/1{,}808 = 0\% \\
+\bottomrule
+\end{tabular}
+\caption{Stalemate-variant duels placed at every offset on an empty $8\times8$
+board.}
+\label{tab:sduel-embed}
+\end{table}
+
+Corner survival is comparable to strict duels in pool A (21.4\% against 21.6\%)
+and higher in pool B (31.4\% against 24.1\%); edge survival is 2.3 times higher
+in pool A and 3.2 times in pool B (6.7\% and 9.7\% against 2.9\% and 3.0\%);
+interior is zero. A pre-registered prediction that every survivor would be at a
+corner was refuted by 488 edge survivors. The reading --- offered as
+interpretation, not as a tested claim --- is that a stalemate net needs
+confinement rather than an absolute corner: one wall is enough to trap a
+defending king, where a mate-in-3 line needs the geometry of two.
+
+\begin{figure}[ht]
+\centering
+\miniboard{2Q1/4/4/K2k w - - 0 1}\par\vspace{1.5em}
+\miniboard{4/Q3/3k/K3 w - - 0 1}\par\vspace{1.5em}
+\miniboard{2Q1/4/3k/K3 w - - 0 1}
+\caption{Three stalemate-variant duels of the $4\times4$, one-extra-piece
+census (records 1--3 of
+\path{mini_worlds/h1_sdual_4x4_k1/s_duels.txt}): Ka1 Qc4 kd1, Ka1 Qa3 kd2 and
+Ka1 Qc4 kd2, White to move, rank 4 at the top. Each satisfies clauses 1--3 of
+the strict definition, has no checking first move that mates in three, and has a
+checking first move that forces stalemate within three (checked in tier C; see
+the technical note below). Compare the strict duels of
+Figure~\ref{fig:miniduels} on the same board.}
+\label{fig:sduels}
+\end{figure}
+
+\paragraph{Technical note.}
+The S-duel verdicts rest on a single pure-Python solver, because the project
+oracle cannot judge stalemate. Its move generator is a copy of Claude's
+(disclosed). The strict clause is cross-checked against the oracle (1{,}144
+trials, 0 disagreements) and the mate and stalemate recursions against a
+python-chess recursion (243 each, 0 mismatches). The independent-solver tier is
+therefore reduced for this result, and it is recorded as such. The three boards
+of Figure~\ref{fig:sduels} were subsequently re-checked with an independent
+$4\times4$ solver (tier C): all three satisfy the S-duel definition, with
+checking first moves that force stalemate within three moves: Qd4+, Qa4+, Qd3+
+and Qb3+ (Ka1 Qc4 kd1), Qb2+ (Ka1 Qa3 kd2) and Qd4+ (Ka1 Qc4 kd2). That check
+accepts stalemate within three rather than exactly three; it does not weaken
+the claim, since none of the three has a mate in 1 or a loud mate in 2.
+
+\FloatBarrier
+
+\section{What is load-bearing? Piece deletion}
+\label{sec:deletion}
+
+A duel with two extra pieces might simply be a duel with one extra piece and a
+spectator. We tested this by deleting each non-king piece in turn and asking
+whether the remainder is itself a duel of the smaller census. This is a pure set
+operation: membership in the complete smaller census is the test, and no search
+runs.
+
+\paragraph{Two extra pieces $\to$ one (exact).}
+6{,}008 duels $\times$ 2 deletions = 12{,}016 reduced positions. 1{,}076 duels
+(17.9\%) have at least one deletion that leaves a valid one-extra-piece duel;
+16 have both; 4{,}932 (82.1\%) have none. All 116 one-extra-piece duels of the
+$4\times4$, $k=1$ census are reached by at least one deletion. Per deletion,
+1{,}092 of 12{,}016 reduced positions (9.1\%) are inherited duels.
+
+By the type of piece deleted (inherited / occurrences):
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & Q & R & B & N & b & n & r \\
+\midrule
+Inherited   & 8  & 48  & 480 & 492 & 40 & 24 & 0 \\
+Occurrences & 2{,}788 & 4{,}700 & 1{,}760 & 2{,}120 & 376 & 248 & 24 \\
+\bottomrule
+\end{tabular}
+\caption{Deletions from the 6{,}008 two-piece duels by type of piece deleted:
+reductions that leave a valid one-piece duel (inherited) against occurrences.}
+\label{tab:deletion-k2}
+\end{table}
+
+\paragraph{Three extra pieces $\to$ two (sampled).}
+363 duels (from 366 sampled lines; three exact duplicates dropped under a dated
+addendum before any result existed) $\times$ 3 deletions = 1{,}089 reduced
+positions. 166 duels (45.7\%) have at least one inherited reduction; none
+inherit all three; 197 have none; 195 of the 6{,}008 two-piece duels are
+reached. Per deletion, 197 of 1{,}089 (18.1\%). By deleted piece: white Q 2/193
+(1.0\%), R 10/285 (3.5\%), B 79/227 (34.8\%), N 79/246 (32.1\%), black b 14/65,
+n 10/64, q 0/1, r 3/8.
+
+\paragraph{Two things follow.}
+\begin{enumerate}
+\item \textbf{The census is not mostly inherited.} About four in five
+two-extra-piece duels are not a smaller duel plus a passenger. The inheritance
+rate rises with pieces, but the comparison needs care: ``at least one'' over
+two deletions is being compared with ``at least one'' over three, and an exact
+census with a sample. Per-deletion rates roughly double (9.1\% $\to$ 18.1\%),
+so the direction holds; the 17.9\% $\to$ 45.7\% contrast overstates the size.
+The pre-registered prediction that inheritance would stay inside 5--40\% was
+refuted upward --- the band had been copied from the two-piece case rather than
+fitted.
+\item \textbf{Heavy versus minor is a sharp split.} Deleting a white queen or
+rook almost never leaves a duel (0.3\% and 1.0\% at two extra pieces; 1.0\% and
+3.5\% at three). Deleting a white bishop or knight leaves a duel in 23--35\% of
+cases (27.3\% and 23.2\%; 34.8\% and 32.1\%). That the heavy pieces supply the
+slow checking mate and the minor pieces are the quiet-mate specialists is a
+reading, not a tested claim; a simpler reading is that a position without a
+heavy piece rarely has any forced mate at all, and testing it needs a baseline
+of non-duel positions that has not been computed.
+\end{enumerate}
+
+\FloatBarrier
+
+\section{What is not claimed}
+\label{sec:notclaimed}
+
+\begin{itemize}
+\item \textbf{Nothing about human play.} We have not shown that players choose
+the slow move. Certification proves a logical structure: a shorter mate exists
+and a longer checking line is available. Whether that structure catches anyone
+is an empirical question needing data we do not have analysed. A participant
+study is not reported here; no session data are analysed, and nothing is
+claimed.
+\item \textbf{Nothing transferable from pawnless to pawn-bearing positions.}
+The wall gradient is a pawnless phenomenon; in the real corpus the test is
+underpowered and shows nothing either way.
+\item \textbf{No general theory of duels.} ``Corner'', ``edge'' and ``interior''
+are defined by offsets and walls; the survival rates are descriptive. No
+formula is asserted.
+\item \textbf{Sensitivity to the predicate is untested.} One definition of loud
+and quiet is used throughout. Other readings are unexamined.
+\end{itemize}
+
+\section{Methods, provenance and reproducibility}
+\label{sec:methods}
+
+\paragraph{Judging and tiers.}
+Small boards are judged by a pure-Python solver; $8\times8$ by the project
+oracle (python-chess) with the pure-Python solver, cross-checked. Two
+independent engines appear only on a sample of eight positions (tier A); the
+two castling exceptions in the base-rate set are oracle plus one engine
+(tier B).
+
+\paragraph{Pre-registration.}
+Predictions were written down before the runs. For seeds 4 and 5, D3 and
+H1-8x8, the pre-registrations were committed to the public repository before
+the runs (4c5cd79/46ef87b, 58e68bd, 36c1b53). For the S-duel run (H1) and for
+D1, the predictions were registered in the project ledger document (revs 94 and
+102) before the runs; the repository copies were committed later. Refuted
+predictions are reported as refuted: the corner-preference prediction for
+S-duels, the 5--40\% band for three-piece inheritance, and the ``corner only''
+prediction for $8\times8$ S-duel survival.
+
+\paragraph{Evidence discipline.}
+Every run writes a new folder that is never overwritten; most carry their own
+SHA-256 manifest, inputs are hash-checked before use, and scripts are hashed
+before running. The \texttt{h1\_sdual\_*} output folders are the exception ---
+they carry no SHA256SUMS. Runs stopped by their own self-tests are recorded as
+reported.
+
+\paragraph{Limits of the corpus.}
+The 41 strict-certified positions (28 recovered, 13 batch-certified on
+2026-11-28) are the real-position reference set. An independent solver agrees
+on all 41 (1{,}945 root moves, 0 disagreements). The adjudicator and the
+corner-window tool share one solver, so their agreement is not itself an
+independent check; the independent solver covers the 41 and the base-rate set.
+
+\paragraph{Differential check of the oracle solver.}
+\texttt{oracle.py} (v0.4, SHA-256 \texttt{c89dbbaf\ldots ec36}) was additionally
+checked against a mate-in-$n$ recursion written from scratch for the purpose
+(\texttt{oracle\_differential.py}, \texttt{c4f8916f\ldots 8aea}). The check
+covered 1{,}500 first moves drawn from 85 random legal positions of 4--7
+pieces (pawns included), of which 139 had a forced mate within the cap: 0
+mismatches and 0 errors (seed 1, Python 3.14.5, python-chess 1.11.2; results
+\texttt{54d73f51\ldots 6a77}, commit \texttt{0dd784f}). This is tier B, run on
+the project machine; the recursion was written in the same audit as the oracle
+it checks, so it establishes agreement between two implementations rather than
+independent certification. The built-in fixture suite also passes
+(\texttt{python oracle.py corpus}). The engine and castling paths, and the
+loud/quiet wrappers, are not exercised by either check.
+
+\paragraph{Reproduction pointers.}
+Census folders, embedding runs, board-size runs (seeds 3--5), stalemate scans
+(small board and $8\times8$), piece-deletion counters, and the mini-duel export
+bundle (6{,}356 records, re-judged by a second pure-Python implementation with
+all fields matching) are all in the repository with hashes recorded.
+
+\paragraph{Data availability.}
+The manuscript source, the claims ledger (Doc revision 169) and every evidence
+folder cited here are in
+\url{https://github.com/iankubath-cell/einstellung-chess} at commit
+\texttt{[COMMIT]}. File hashes are recorded in the ledger and in each folder's
+\texttt{SHA256SUMS.txt}. The manuscript source is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0); the code and evidence folders are released under the GNU General Public License, version 3.
+
+\section{Open questions}
+\label{sec:open}
+
+\begin{enumerate}
+\item \textbf{Do the walls matter in pawn-bearing positions?} Needs a larger
+pawnless subset or a different design; currently underpowered at $n\approx3$
+effective cores.
+\item \textbf{Re-judge the roughly 341 E-u1 survivors with two engines.} Those
+are the survivors of an earlier experiment, judged so far at the
+oracle/pure-Python tier only; a sample of eight has the two-engine pass.
+\item \textbf{Wider pools.} Nothing beyond three extra pieces on $4\times4$,
+nothing on larger small boards, nothing above $12\times12$.
+\item \textbf{Does the structure catch humans?} A participant study is described
+but not run here; no analysis exists, and nothing is claimed about human play
+(Section~\ref{sec:notclaimed}).
+\end{enumerate}
+
+\begin{thebibliography}{99}
+
+\bibitem{atwood1976}
+M.~E. Atwood and P.~G. Polson.
+\newblock A process model for water jug problems.
+\newblock \emph{Cognitive Psychology}, 8:191--216, 1976.
+
+\bibitem{bilalic2008a}
+M. Bilalić, P. McLeod, and F. Gobet.
+\newblock Inflexibility of experts---reality or myth? Quantifying the
+  Einstellung effect in chess masters.
+\newblock \emph{Cognitive Psychology}, 56(2):73--102, 2008.
+
+\bibitem{bilalic2008b}
+M. Bilalić, P. McLeod, and F. Gobet.
+\newblock Why good thoughts block better ones: the mechanism of the pernicious
+  Einstellung (set) effect.
+\newblock \emph{Cognition}, 108(3):652--661, 2008.
+
+\bibitem{chen2004}
+Z. Chen and L. Mo.
+\newblock Schema induction in problem solving: a multidimensional analysis.
+\newblock \emph{Journal of Experimental Psychology: Learning, Memory, and
+  Cognition}, 30:583--600, 2004.
+
+\bibitem{delaney2004}
+P.~F. Delaney, K.~A. Ericsson, and M.~E. Knowles.
+\newblock Immediate and sustained effects of planning in a problem-solving task.
+\newblock \emph{Journal of Experimental Psychology: Learning, Memory, and
+  Cognition}, 30:1219--1234, 2004.
+
+\bibitem{frensch1989}
+P.~A. Frensch and R.~J. Sternberg.
+\newblock Expertise and intelligent thinking: when is it worse to know better?
+\newblock In R.~J. Sternberg, editor, \emph{Advances in the Psychology of Human
+  Intelligence}, volume 5, pages 157--188. Lawrence Erlbaum, Hillsdale, NJ,
+  1989.
+
+\bibitem{hecht1995}
+H. Hecht and D.~R. Proffitt.
+\newblock The price of expertise: effects of experience on the water-level
+  task.
+\newblock \emph{Psychological Science}, 6(2):90--95, 1995.
+
+\bibitem{lewandowsky2000}
+S. Lewandowsky and K. Kirsner.
+\newblock Knowledge partitioning: context-dependent use of expertise.
+\newblock \emph{Memory \& Cognition}, 28(2):295--305, 2000.
+
+\bibitem{lippman1996}
+L.~G. Lippman.
+\newblock A short report concerning the Einstellung effect.
+\newblock \emph{Journal of General Psychology}, 123(3), 1996.
+
+\bibitem{lovett1996}
+M.~C. Lovett and J.~R. Anderson.
+\newblock History of success and current context in problem solving: combined
+  influences on operator selection.
+\newblock \emph{Cognitive Psychology}, 31:168--217, 1996.
+
+\bibitem{luchins1942}
+A.~S. Luchins.
+\newblock Mechanization in problem solving---the effect of Einstellung.
+\newblock \emph{Psychological Monographs}, 54(6):i--95, 1942.
+
+\bibitem{luchins1959}
+A.~S. Luchins and E.~H. Luchins.
+\newblock \emph{Rigidity of Behavior: A Variational Approach to the Effect of
+  Einstellung}.
+\newblock University of Oregon Press, Eugene, OR, 1959.
+
+\bibitem{mckelvie1990}
+S.~J. McKelvie.
+\newblock Einstellung: Luchins' effect lives on.
+\newblock \emph{Journal of Social Behavior and Personality}, 5:105--121, 1990.
+
+\bibitem{reason1990}
+J. Reason.
+\newblock \emph{Human Error}.
+\newblock Cambridge University Press, Cambridge, 1990.
+
+\bibitem{saariluoma1990}
+P. Saariluoma.
+\newblock Apperception and restructuring in chess players' problem solving.
+\newblock In K.~J. Gilhooly, M.~T. Keane, R.~H. Logie, and G. Erdos, editors,
+  \emph{Lines of Thinking: Reflections on the Psychology of Thought},
+  volume~2, pages 41--57. John Wiley \& Sons, Oxford, 1990.
+
+\bibitem{singley1989}
+M.~K. Singley and J.~R. Anderson.
+\newblock \emph{The Transfer of Cognitive Skill}.
+\newblock Harvard University Press, Cambridge, MA, 1989.
+
+\bibitem{wiley1998}
+J. Wiley.
+\newblock Expertise as mental set: the effects of domain knowledge in creative
+  problem solving.
+\newblock \emph{Memory \& Cognition}, 26(4):716--730, 1998.
+
+\bibitem{woltz2000}
+D.~J. Woltz, M.~K. Gardner, and B.~G. Bell.
+\newblock Negative transfer errors in sequential cognitive skills:
+  strong-but-wrong sequence application.
+\newblock \emph{Journal of Experimental Psychology: Learning, Memory, and
+  Cognition}, 26(3):601--625, 2000.
+
+\end{thebibliography}
+
+\end{document}

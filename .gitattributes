@@ -62,3 +62,6 @@ docs/preregistration/duel-study-1.0.1.md -text
 docs/CLAIMS_LEDGER.md -text
 mini_worlds/oracle_differential/** -text
 mini_worlds/retrograde_kq_4x4_v2/** -text
+paper/main.tex -text
+paper/LICENSE -text
+LICENSE-NOTE.md -text
