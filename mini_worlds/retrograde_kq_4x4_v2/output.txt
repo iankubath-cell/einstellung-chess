@@ -1,0 +1,4 @@
+legal states: 3308
+distance counts: [(0, 108), (1, 352), (2, 480), (3, 944), (4, 368), (None, 1056)]
+KQvK strict duels on 4x4: 56
+m4k1-0001 (Kb1 Qa3 kd2) is strict duel: True
