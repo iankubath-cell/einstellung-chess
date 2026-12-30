@@ -17,7 +17,7 @@
 \newcommand{\miniboard}[1]{%
   \chessboard[maxfield=d4, setfen={#1}, showmover=false, boardfontsize=28pt, label=true]}
 
-\title{Einstellung duels: inefficient chess mates that survive\\ because the obvious move works too well}
+\title{Einstellung duels: a formal class of chess positions\\ with a quiet short mate and a slower checking mate}
 \author{Ian Kubath}
 \date{December 2026}
 
@@ -205,7 +205,7 @@ June     & 60 & 131{,}589 & 45.6 \\
 Approximate 95\% intervals for the pooled rate: 37.6--46.6 (Wilson, treating
 positions as independent) and about 37--47 (t-based spread of the six monthly
 rates, 5 df). The monthly counts vary \emph{less} than a Poisson count with
-mean 55.5 would (variance 36.7 against 55.5), so these runs show no sign of
+mean 55.5 would (variance 36.7 against 55.5; dispersion statistic 3.3 on 5 degrees of freedom, inside the 0.8--12.8 range expected under a Poisson model at 95\%), so these runs show no sign of
 month-to-month heterogeneity. That comparison is a rough heuristic rather than
 a test: the design fixes 2{,}000 games per month, not a fixed number of
 positions or of independent opportunities, and positions within a game are
@@ -291,7 +291,7 @@ Pool & Placements & Survivors & Corner & Edge & Interior \\
 $4\times4$, $k=1$ & 2{,}900 & 140 & 21.6\% & 2.9\% & 0\% \\
 $5\times5$, $k=1$ & 3{,}712 & 280 & 24.1\% & 3.0\% & 0\% \\
 $4\times4$, $k=2$ (exact) & 150{,}200 & 14{,}616 & 30.9\% & 9.3\% & 0.9\% \\
-$4\times4$, $k=3$ (sampled) & 9{,}150 & 1{,}150 & 32.9\% & 12.2\% & 4.0\% \\
+$4\times4$, $k=3$ (sampled, 366-line list) & 9{,}150 & 1{,}150 & 32.9\% & 12.2\% & 4.0\% \\
 \bottomrule
 \end{tabular}
 \caption{Survival of small-board duels placed at every offset on an empty
@@ -453,8 +453,7 @@ before the position, so the odd plies are the black-to-move positions.
 
 On the small pawnless boards every legal position was enumerated, so the duels
 below are taken from a complete census rather than from games. The notation is
-that of \path{small_duels.txt}: White's king and queen and the black king,
-written in lower case for Black. The boards are $4\times4$, files a--d and ranks
+that of \path{small_duels.txt}: White's king, the extra white piece (a queen in 56 records and a rook in the other 60) and the black king, written in lower case for Black; the three records shown are king-and-queen duels. The boards are $4\times4$, files a--d and ranks
 1--4, White to move.
 
 The one-extra-piece census on $4\times4$ has 116 strict duels among 11{,}184
@@ -737,10 +736,10 @@ bundle (6{,}356 records, re-judged by a second pure-Python implementation with
 all fields matching) are all in the repository with hashes recorded.
 
 \paragraph{Data availability.}
-The manuscript source, the claims ledger (Doc revision 169) and every evidence
+The manuscript source, the claims ledger (Doc revision 175) and every evidence
 folder cited here are in
 \url{https://github.com/iankubath-cell/einstellung-chess} at commit
-\texttt{ba1176a}. File hashes are recorded in the ledger and in each folder's
+\texttt{[COMMIT]}. File hashes are recorded in the ledger and in each folder's
 \texttt{SHA256SUMS.txt}. The manuscript source is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0); the code and evidence folders are released under the GNU General Public License, version 3.
 
 \section{Open questions}
