@@ -1,13 +1,13 @@
 {
- "bytes": 120606,
- "bytes_lf": 120606,
- "doc_rev": 176,
+ "bytes": 122869,
+ "bytes_lf": 122869,
+ "doc_rev": 177,
  "final_newline": true,
  "ledger_file": "CLAIMS_LEDGER.md",
  "line_endings": "LF",
  "note": "The commit that holds this file and the ledger is recorded in the next ledger revision, not here.",
- "sha256": "2abb4252f608197e944d738bf22ce6e23ab1dda055e9511984677ab4df43d31e",
- "sha256_lf": "2abb4252f608197e944d738bf22ce6e23ab1dda055e9511984677ab4df43d31e",
+ "sha256": "da9f46cda504fe11387774a2b907a857a5a62c7df21e18ededab09e579cf038e",
+ "sha256_lf": "da9f46cda504fe11387774a2b907a857a5a62c7df21e18ededab09e579cf038e",
  "tool": "ledger_sidecar.py v1.0",
- "written_utc": "2026-12-30T11:20:45Z"
+ "written_utc": "2026-12-30T11:48:38Z"
 }
